@@ -369,6 +369,23 @@ def extract_image(el: ET.Element, desc_html: str) -> str:
 
 BREAKING_RE = re.compile(r"(\[속보\]|\[긴급\]|\[1보\]|\[2보\]|속보\s*[:：]|긴급\s*속보|breaking)", re.I)
 
+# 일본어판 기사 판별 ---------------------------------------------------------
+# 조선일보 RSS는 한국어판과 일본어판(/jp/) 기사를 함께 내보낸다.
+# 일본어판은 한국어 기사와 중복되거나 상위에 섞이므로 걸러낸다.
+KANA_RE = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u30fc\u31f0-\u31ff\uff66-\uff9d]")
+JP_PATH_RE = re.compile(r"/jp/", re.I)
+
+
+def is_japanese_article(title: str, link: str = "") -> bool:
+    """링크에 /jp/ 경로가 있거나 제목에 일본어 가나(히라가나·가타카나)가 있으면 True."""
+    if link and JP_PATH_RE.search(link):
+        return True
+    return bool(KANA_RE.search(title or ""))
+
+
+def drop_japanese_articles(articles: list["Article"]) -> list["Article"]:
+    return [a for a in articles if not is_japanese_article(a.title, a.link)]
+
 
 def parse_rss(source: dict, raw: str) -> list[Article]:
     out: list[Article] = []
@@ -413,6 +430,10 @@ def parse_rss(source: dict, raw: str) -> list[Article]:
             desc_html = ""
         else:
             title = clean_title(title)
+
+        # 일본어판 기사(조선일보 /jp/ 등) 제외
+        if is_japanese_article(title, link):
+            continue
 
         is_breaking = bool(BREAKING_RE.search(title))
         art = Article(
@@ -1170,8 +1191,12 @@ def build(hours: int = 48, limit: int = 140, verbose: bool = True) -> dict:
     # 시각 파싱 실패/오래된 기사 제외
     window_start = now - timedelta(hours=hours)
     valid = [a for a in all_arts if a.published and window_start <= a.published <= now + timedelta(minutes=10)]
+    # 일본어판 기사 제외 (제목 가나 / 링크 /jp/)
+    before_jp = len(valid)
+    valid = drop_japanese_articles(valid)
     if verbose:
-        print(f"  수집 원본 {len(all_arts)}건 → 시간창({hours}h) 통과 {len(valid)}건")
+        print(f"  수집 원본 {len(all_arts)}건 → 시간창({hours}h) 통과 {len(valid)}건"
+              + (f" (일본어판 {before_jp - len(valid)}건 제외)" if before_jp != len(valid) else ""))
 
     # 중복 제거 (언론사 내)
     valid = dedupe(valid)
@@ -1208,6 +1233,8 @@ def build(hours: int = 48, limit: int = 140, verbose: bool = True) -> dict:
     scored = sorted(valid, key=lambda a: (-a.score, -(a.published or now).timestamp()))
     scored = collapse_stories(scored)
     top = select_balanced(scored, limit)
+    # 구글뉴스 링크 해석 등으로 뒤늦게 드러난 일본어판 기사까지 최종 제외
+    top = drop_japanese_articles(top)
 
     # 최종 출력에 남은 기사는 링크·요약을 끝까지 보강
     rest = [a for a in top if "news.google.com" in a.link or not a.summary]
