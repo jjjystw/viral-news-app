@@ -76,7 +76,10 @@ SOURCES = [
     {"id": "ynasoc", "name": "연합뉴스 사회", "kind": "rss",   "url": "https://www.yna.co.kr/rss/society.xml", "publisher": "연합뉴스"},
     {"id": "khan",   "name": "경향신문",     "kind": "rss",   "url": "https://www.khan.co.kr/rss/rssdata/total_news.xml", "publisher": "경향신문"},
     {"id": "chosun", "name": "조선일보",     "kind": "rss",   "url": "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "publisher": "조선일보"},
-    {"id": "nocut",  "name": "노컷뉴스",     "kind": "rss",   "url": "https://rss.nocutnews.co.kr/nocutnews.xml", "publisher": "노컷뉴스"},
+    # 노컷뉴스는 dc:date를 KST 벽시계 시각으로 적으면서 시간대를 'GMT'로 잘못 표기한다
+    # (예: <dc:date>Sat, 12 Dec 2026 18:56:53 GMT</dc:date> — 기사 페이지 표기는 같은 시각).
+    # utc_label_is_kst: GMT/UTC 표기를 KST로 읽으라는 뜻.
+    {"id": "nocut",  "name": "노컷뉴스",     "kind": "rss",   "url": "https://rss.nocutnews.co.kr/nocutnews.xml", "publisher": "노컷뉴스", "utc_label_is_kst": True},
     {"id": "ohmy",   "name": "오마이뉴스",   "kind": "rss",   "url": "https://rss.ohmynews.com/rss/ohmynews.xml", "publisher": "오마이뉴스"},
     {"id": "mt",     "name": "머니투데이",   "kind": "rss",   "url": "https://rss.mt.co.kr/mt_news.xml", "publisher": "머니투데이"},
     {"id": "sbs",    "name": "SBS 뉴스",     "kind": "gnews", "q": "site:news.sbs.co.kr", "publisher": "SBS 뉴스"},
@@ -316,15 +319,28 @@ NS = {
 }
 
 
-def parse_date(value: str | None) -> datetime | None:
+def parse_date(value: str | None, utc_label_is_kst: bool = False) -> datetime | None:
+    """피드의 날짜 문자열을 KST datetime으로 바꾼다.
+
+    utc_label_is_kst=True 이면 'GMT'/'UTC'(+0000)로 적힌 시각을 실제 KST 벽시계 시각으로
+    되돌린다. 노컷뉴스처럼 표기 시간대가 틀린 피드에만 쓰고, 표기가 맞는 피드
+    (연합뉴스 +0900, 조선일보 +0000 등)에는 쓰지 않는다.
+    """
     if not value:
         return None
     v = value.strip()
+
+    def _to_kst(dt: datetime) -> datetime:
+        if utc_label_is_kst and dt.tzinfo is not None and dt.utcoffset() == timedelta(0):
+            # 'GMT'라고 적혀 있지만 값 자체는 KST 시각 → 같은 벽시계 시각의 KST로 읽는다
+            dt = dt.replace(tzinfo=KST)
+        return dt.astimezone(KST) if dt.tzinfo else dt.replace(tzinfo=KST)
+
     # RFC 822
     try:
         dt = parsedate_to_datetime(v)
         if dt:
-            return dt.astimezone(KST) if dt.tzinfo else dt.replace(tzinfo=KST)
+            return _to_kst(dt)
     except (TypeError, ValueError, IndexError):
         pass
     # ISO 8601
@@ -332,7 +348,7 @@ def parse_date(value: str | None) -> datetime | None:
     iso = re.sub(r"\.\d+", "", iso)
     try:
         dt = datetime.fromisoformat(iso)
-        return dt.astimezone(KST) if dt.tzinfo else dt.replace(tzinfo=KST)
+        return _to_kst(dt)
     except ValueError:
         pass
     # 2026.11.22 21:05 / 2026-11-22 21:05
@@ -415,7 +431,7 @@ def parse_rss(source: dict, raw: str) -> list[Article]:
             continue
         desc_html = first_nonempty(it, ["description", "content:encoded", "atom:summary", "atom:content"])
         date_txt = first_nonempty(it, ["pubDate", "dc:date", "published", "updated", "atom:published", "atom:updated"])
-        published = parse_date(date_txt)
+        published = parse_date(date_txt, utc_label_is_kst=bool(source.get("utc_label_is_kst")))
 
         publisher = source.get("publisher") or ""
         if is_gnews:
