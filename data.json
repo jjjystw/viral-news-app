@@ -1,31 +1,36 @@
 {
- "generated_at": "2026-12-27T23:13:57.326669+09:00",
- "generated_at_label": "12월 27일 (일) 23:13",
+ "generated_at": "2026-12-28T00:13:53.791883+09:00",
+ "generated_at_label": "12월 28일 (월) 00:13",
  "window_hours": 48,
- "elapsed_sec": 32.4,
+ "elapsed_sec": 31.4,
  "counts": {
-  "전체": 157,
+  "전체": 156,
   "속보": 2,
   "사건사고": 40,
-  "얼탱없음": 4,
-  "감동": 6,
-  "이슈": 107,
-  "1시간이내": 27,
-  "오늘": 154
+  "얼탱없음": 3,
+  "감동": 8,
+  "이슈": 105,
+  "1시간이내": 26,
+  "오늘": 6
  },
  "sources": [
-  {
-   "name": "연합뉴스",
-   "status": "ok",
-   "count": 120
-  },
   {
    "name": "연합뉴스 사회",
    "status": "ok",
    "count": 120
   },
   {
+   "name": "연합뉴스",
+   "status": "ok",
+   "count": 120
+  },
+  {
    "name": "머니투데이",
+   "status": "ok",
+   "count": 100
+  },
+  {
+   "name": "SBS 뉴스",
    "status": "ok",
    "count": 100
   },
@@ -36,11 +41,6 @@
   },
   {
    "name": "MBC 뉴스",
-   "status": "ok",
-   "count": 100
-  },
-  {
-   "name": "SBS 뉴스",
    "status": "ok",
    "count": 100
   },
@@ -57,7 +57,7 @@
   {
    "name": "조선일보",
    "status": "ok",
-   "count": 59
+   "count": 68
   },
   {
    "name": "경향신문",
@@ -87,8 +87,8 @@
    "category": "이슈",
    "title": "[속보] '조희대 탄핵규탄' 중고생집회 주최측 \"2천100명 집결\"",
    "summary": "'조희대 탄핵규탄' 중고생집회 주최측 \"2천100명 집결\" — 관련 보도가 이어지고 있다.",
-   "viral_point": "9개 매체가 동시에 받아쓴 확산형 이슈 · 속보로 번지는 중 · ‘탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 9곳) · 속보성 81 (경과 559분, 속보) · 화제성 52",
+   "viral_point": "8개 매체가 동시에 받아쓴 확산형 이슈 · 속보로 번지는 중 · ‘탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 100 (매체 8곳) · 속보성 81 (경과 619분, 속보) · 화제성 52",
    "tags": [
     "속보",
     "확산",
@@ -99,12 +99,11 @@
     "조선일보",
     "경향신문",
     "머니투데이",
-    "KBS 뉴스",
+    "SBS 뉴스",
     "연합뉴스",
+    "KBS 뉴스",
     "한겨레",
-    "MBC 뉴스",
-    "한국일보",
-    "SBS 뉴스"
+    "MBC 뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227032700004",
    "published_at": "2026-12-27T13:54:27+09:00",
@@ -119,115 +118,45 @@
   },
   {
    "rank": 2,
-   "score": 74,
+   "score": 75,
    "category": "이슈",
-   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-   "summary": "삼성전자 반도체 사업을 맡는 디바이스솔루션(DS) 부문의 외부 협력사가 해킹 당해 삼성전자가 사용하는 업무용 클라우드에 있던 임직원 개인정보 1600여건이 유출된 것으로 확인됐다.",
-   "viral_point": "6개 매체가 동시에 받아쓴 확산형 이슈 · 게시 2시간 이내 신선한 이슈 · ‘반도체’ 키워드로 화제성 상승",
-   "reason": "확산도 96 (매체 6곳) · 속보성 45 (경과 59분) · 화제성 52",
+   "title": "\"LG에서 잊지 못할 시간, 아내도 많이 울고 채이는 이해 못해\"...눈물 펑펑 우승 포수의 진심, LG 향한 마지막 작별 인사",
+   "summary": "[OSEN=조형래 기자] 이제는 LG 트윈스가 아닌, 두산 베어스의 박동원이다. 박동원이 눈시울을 붉히면서 LG 팬들에게 마지막 인사를 건넸다.박동원은 27일 LG 트윈스 공식 유튜브 계정 영상을 통해 LG에서…",
+   "viral_point": "6개 매체가 동시에 받아쓴 확산형 이슈 · 게시 2시간 이내 신선한 이슈 · ‘눈물’ 키워드로 화제성 상승",
+   "reason": "확산도 100 (매체 6곳) · 속보성 48 (경과 12분) · 화제성 47",
    "tags": [
     "확산",
     "방금",
-    "반도체"
+    "눈물"
    ],
-   "publisher": "한겨레",
+   "publisher": "조선일보",
    "outlets": [
-    "경향신문",
-    "KBS 뉴스",
-    "연합뉴스",
-    "노컷뉴스",
+    "조선일보",
+    "머니투데이",
     "SBS 뉴스",
+    "연합뉴스",
+    "국제신문",
     "한겨레"
    ],
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-   "published_at": "2026-12-27T22:14:00+09:00",
-   "published_ts": 1798377240000,
+   "link": "https://www.chosun.com/sports/baseball/2026/12/28/GQ3GGMZUHFSWMOBYGY2DCMZRGE/",
+   "published_at": "2026-12-28T00:01:00+09:00",
+   "published_ts": 1798383660000,
    "is_breaking": false,
    "metrics": {
-    "spread": 96,
-    "breaking": 45,
-    "buzz": 52
+    "spread": 100,
+    "breaking": 48,
+    "buzz": 47
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/558/347/imgdb/child/2026/1227/17983550005285_20261227501398.webp"
+   "image": "https://www.chosun.com/resizer/v2/MMYGCZJRGA2DGYZVMJSTQZTBMM.png?auth=3c4d26333e8389bd1cde009c4097ed21c49555f2467cf66ebc23c0238adcc484&smart=true&width=650&height=364"
   },
   {
    "rank": 3,
    "score": 74,
    "category": "이슈",
-   "title": "이 대통령 \"한은 노조위원장, 선비정신으로 이전 앞장서길\"",
-   "summary": "이재명 대통령은 오늘 정부의 한국은행 세종 이전 계획에 반발하고 있는 강영대 한은 노조위원장에게 \"공공기관 지방 이전의 맨 앞장에서 모범을 보여주시길 당부드린다\"고 말했습다.",
-   "viral_point": "9개 매체가 동시에 받아쓴 확산형 이슈 · 게시 2시간 이내 신선한 이슈 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 9곳) · 속보성 41 (경과 91분) · 화제성 48",
-   "tags": [
-    "확산",
-    "3시간",
-    "대통령"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "조선일보",
-    "경향신문",
-    "머니투데이",
-    "KBS 뉴스",
-    "연합뉴스",
-    "노컷뉴스",
-    "MBC 뉴스",
-    "한겨레",
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911534&plink=RSSLINK&cooper=GSTAND",
-   "published_at": "2026-12-27T21:42:46+09:00",
-   "published_ts": 1798375366000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 100,
-    "breaking": 41,
-    "buzz": 48
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253867_1280.jpg"
-  },
-  {
-   "rank": 4,
-   "score": 74,
-   "category": "이슈",
-   "title": "'26.5m'…역대 최장거리 버저비터!",
-   "summary": "오늘 국내 프로농구에서 무려 26.5미터짜리, 역대 최장거리 버저비터가 나왔습니다. 반대편 골대에서 힘차게 던진 슛이 들어간건데요. 서대원 기자가 취재했습니다.",
-   "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘역대’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 7곳) · 속보성 37 (경과 150분) · 화제성 54",
-   "tags": [
-    "확산",
-    "3시간",
-    "역대"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "조선일보",
-    "머니투데이",
-    "KBS 뉴스",
-    "연합뉴스",
-    "MBC 뉴스",
-    "SBS 뉴스",
-    "한겨레"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=RSSLINK&cooper=GSTAND",
-   "published_at": "2026-12-27T20:43:37+09:00",
-   "published_ts": 1798371817000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 100,
-    "breaking": 37,
-    "buzz": 54
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253857_1280.jpg"
-  },
-  {
-   "rank": 5,
-   "score": 74,
-   "category": "이슈",
    "title": "수도권에 최고 7cm 눈 쌓여‥서울시 비상근무 돌입",
    "summary": "지금 폭설이 내리고 있는 곳이 많습니다. 성탄절부터 호남 서해안을 중심으로 쏟아지던 폭설이 오늘은 수도권으로 확대됐는데요. 밤사이에 시간당 최대 3cm의 눈이 더 내릴 것으로 예보.",
    "viral_point": "8개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘최고·최고’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 8곳) · 속보성 33 (경과 195분) · 화제성 54",
+   "reason": "확산도 100 (매체 8곳) · 속보성 33 (경과 255분) · 화제성 54",
    "tags": [
     "확산",
     "최고"
@@ -235,13 +164,13 @@
    "publisher": "MBC 뉴스",
    "outlets": [
     "머니투데이",
-    "KBS 뉴스",
+    "SBS 뉴스",
     "연합뉴스",
+    "KBS 뉴스",
     "노컷뉴스",
     "MBC 뉴스",
-    "조선일보",
-    "SBS 뉴스",
-    "한겨레"
+    "한겨레",
+    "조선일보"
    ],
    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003429_37004.html",
    "published_at": "2026-12-27T19:58:34+09:00",
@@ -255,47 +184,148 @@
    "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_195809_1_1_Large.jpg"
   },
   {
-   "rank": 6,
-   "score": 74,
+   "rank": 4,
+   "score": 73,
    "category": "이슈",
-   "title": "곽상언, 조희대 탄핵 취소 촉구…\"민심의 칼에 민주당 베일 수도\"",
-   "summary": "[the300]민주당 유일 탄핵 '반대표' 던진 곽상언, 당 지도부에 공개 건의 \"헌재 결정 이후엔 민주당 회복 못할 지경에 이를 것\" 조희대 대법원장 탄핵소추안 표결에서 더불어민주당 의원 중 유일하게 반대표를…",
-   "viral_point": "8개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘민주당·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 8곳) · 속보성 33 (경과 359분) · 화제성 54",
+   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+   "summary": "삼성전자 반도체 사업을 맡는 디바이스솔루션(DS) 부문의 외부 협력사가 해킹 당해 삼성전자가 사용하는 업무용 클라우드에 있던 임직원 개인정보 1600여건이 유출된 것으로 확인됐다.",
+   "viral_point": "6개 매체가 동시에 받아쓴 확산형 이슈 · 게시 2시간 이내 신선한 이슈 · ‘반도체’ 키워드로 화제성 상승",
+   "reason": "확산도 96 (매체 6곳) · 속보성 41 (경과 119분) · 화제성 52",
    "tags": [
     "확산",
-    "민주당"
+    "3시간",
+    "반도체"
    ],
-   "publisher": "머니투데이",
+   "publisher": "한겨레",
+   "outlets": [
+    "경향신문",
+    "SBS 뉴스",
+    "연합뉴스",
+    "KBS 뉴스",
+    "노컷뉴스",
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+   "published_at": "2026-12-27T22:14:00+09:00",
+   "published_ts": 1798377240000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 96,
+    "breaking": 41,
+    "buzz": 52
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/558/347/imgdb/child/2026/1227/17983550005285_20261227501398.webp"
+  },
+  {
+   "rank": 5,
+   "score": 73,
+   "category": "이슈",
+   "title": "'26.5m'…역대 최장거리 버저비터!",
+   "summary": "오늘 국내 프로농구에서 무려 26.5미터짜리, 역대 최장거리 버저비터가 나왔습니다. 반대편 골대에서 힘차게 던진 슛이 들어간건데요. 서대원 기자가 취재했습니다.",
+   "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘역대’ 키워드로 화제성 상승",
+   "reason": "확산도 100 (매체 7곳) · 속보성 33 (경과 210분) · 화제성 54",
+   "tags": [
+    "확산",
+    "역대"
+   ],
+   "publisher": "SBS 뉴스",
    "outlets": [
     "조선일보",
     "머니투데이",
+    "SBS 뉴스",
     "KBS 뉴스",
-    "노컷뉴스",
     "연합뉴스",
     "MBC 뉴스",
-    "SBS 뉴스",
     "한겨레"
    ],
-   "link": "https://www.mt.co.kr/politics/2026/12/27/2026122716361875297",
-   "published_at": "2026-12-27T17:14:20+09:00",
-   "published_ts": 1798359260000,
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T20:43:37+09:00",
+   "published_ts": 1798371817000,
    "is_breaking": false,
    "metrics": {
     "spread": 100,
     "breaking": 33,
     "buzz": 54
    },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122716361875297_1.jpg"
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253857_1280.jpg"
+  },
+  {
+   "rank": 6,
+   "score": 73,
+   "category": "이슈",
+   "title": "이 대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+   "summary": "이재명 대통령은 오늘 \"집값이 연착륙해 안정되길 바라지만, 경착륙을 하는 경우라도 실질가치 이하로 떨어질 때까지는 정부는 시장에 개입하지 않을 것\"이라며 \" 집값 거품이 유지되도록 시장 가격을 왜곡하는 결과가 되기…",
+   "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘대통령·집값’ 키워드로 화제성 상승",
+   "reason": "확산도 96 (매체 7곳) · 속보성 33 (경과 294분) · 화제성 59",
+   "tags": [
+    "확산",
+    "대통령"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "경향신문",
+    "SBS 뉴스",
+    "연합뉴스",
+    "동아일보",
+    "노컷뉴스",
+    "한겨레",
+    "MBC 뉴스"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911479",
+   "published_at": "2026-12-27T19:19:12+09:00",
+   "published_ts": 1798366752000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 96,
+    "breaking": 33,
+    "buzz": 59
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253767_1280.jpg"
   },
   {
    "rank": 7,
    "score": 72,
    "category": "이슈",
+   "title": "이 대통령 \"한은 노조위원장, 선비정신으로 이전 앞장서길\"",
+   "summary": "이재명 대통령은 오늘 정부의 한국은행 세종 이전 계획에 반발하고 있는 강영대 한은 노조위원장에게 \"공공기관 지방 이전의 맨 앞장에서 모범을 보여주시길 당부드린다\"고 말했습다.",
+   "viral_point": "9개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
+   "reason": "확산도 99 (매체 9곳) · 속보성 37 (경과 151분) · 화제성 48",
+   "tags": [
+    "확산",
+    "3시간",
+    "대통령"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "조선일보",
+    "경향신문",
+    "머니투데이",
+    "SBS 뉴스",
+    "KBS 뉴스",
+    "연합뉴스",
+    "노컷뉴스",
+    "MBC 뉴스",
+    "한겨레"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911534&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T21:42:46+09:00",
+   "published_ts": 1798375366000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 99,
+    "breaking": 37,
+    "buzz": 48
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253867_1280.jpg"
+  },
+  {
+   "rank": 8,
+   "score": 72,
+   "category": "이슈",
    "title": "이 대통령 “핵잠 건조 절차 시작”…연료 공급 논의는 지지부진",
    "summary": "SNS에 범정부 TF 회의 관련 보도 공유…“상세 설계 착수 단계로”대미 투자 문제 등 갈등 속…농축 우라늄 확보 협의 반년 넘게 정체이재명 대통령이 “한국군의 핵추진잠수함 확보 과정에서 가장 중요한 것은 한·미…",
    "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 100 (매체 7곳) · 속보성 33 (경과 181분) · 화제성 53",
+   "reason": "확산도 100 (매체 7곳) · 속보성 33 (경과 241분) · 화제성 53",
    "tags": [
     "확산",
     "대통령"
@@ -304,11 +334,11 @@
    "outlets": [
     "경향신문",
     "머니투데이",
+    "SBS 뉴스",
     "KBS 뉴스",
     "연합뉴스",
     "MBC 뉴스",
-    "한겨레",
-    "SBS 뉴스"
+    "한겨레"
    ],
    "link": "https://www.khan.co.kr/article/202612272012005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
    "published_at": "2026-12-27T20:12:00+09:00",
@@ -322,79 +352,46 @@
    "image": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg"
   },
   {
-   "rank": 8,
-   "score": 71,
-   "category": "사건사고",
-   "title": "노동자 2명 추락해 사망…\"임시 계단 고정 안돼 무너져\"",
-   "summary": "충남 천안의 한 반도체 검사 공장을 짓는 공사 현장에서 철제 계단이 무너지면서 노동자 2명이 숨졌습니다. 4층 높이에서 작업을 하다 추락한 것으로 파악됐습니다.",
-   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 91 (매체 5곳) · 속보성 37 (경과 167분) · 화제성 56",
-   "tags": [
-    "확산",
-    "3시간",
-    "추락",
-    "사망"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "KBS 뉴스",
-    "연합뉴스",
-    "MBC 뉴스",
-    "조선일보",
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911429",
-   "published_at": "2026-12-27T20:26:05+09:00",
-   "published_ts": 1798370765000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 91,
-    "breaking": 37,
-    "buzz": 56
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253817_1280.jpg"
-  },
-  {
    "rank": 9,
-   "score": 70,
+   "score": 71,
    "category": "이슈",
-   "title": "멈추는 법 배운 19살 안드레예바…세계 2위 이어 인천까지 접수",
-   "summary": "경기가 뜻대로 풀리지 않을 때면 머릿속에 커다란 빨간색 ‘정지’(STOP) 표지판을 그린다. 노래를 흥얼거리기도 하고, 호흡을 가다듬기도 한다.",
-   "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 100 (매체 7곳) · 속보성 37 (경과 170분) · 화제성 41",
+   "title": "곽상언, 조희대 탄핵 취소 촉구…\"민심의 칼에 민주당 베일 수도\"",
+   "summary": "[the300]민주당 유일 탄핵 '반대표' 던진 곽상언, 당 지도부에 공개 건의 \"헌재 결정 이후엔 민주당 회복 못할 지경에 이를 것\" 조희대 대법원장 탄핵소추안 표결에서 더불어민주당 의원 중 유일하게 반대표를…",
+   "viral_point": "7개 매체가 동시에 받아쓴 확산형 이슈 · 오늘 낮부터 이어진 관심 · ‘민주당·탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 98 (매체 7곳) · 속보성 29 (경과 419분) · 화제성 54",
    "tags": [
     "확산",
-    "3시간"
+    "민주당"
    ],
-   "publisher": "한겨레",
+   "publisher": "머니투데이",
    "outlets": [
     "머니투데이",
-    "연합뉴스",
-    "노컷뉴스",
-    "동아일보",
-    "매일신문",
     "SBS 뉴스",
+    "연합뉴스",
+    "KBS 뉴스",
+    "노컷뉴스",
+    "MBC 뉴스",
     "한겨레"
    ],
-   "link": "https://www.hani.co.kr/arti/sports/sports_general/1293840.html",
-   "published_at": "2026-12-27T20:23:00+09:00",
-   "published_ts": 1798370580000,
+   "link": "https://www.mt.co.kr/politics/2026/12/27/2026122716361875297",
+   "published_at": "2026-12-27T17:14:20+09:00",
+   "published_ts": 1798359260000,
    "is_breaking": false,
    "metrics": {
-    "spread": 100,
-    "breaking": 37,
-    "buzz": 41
+    "spread": 98,
+    "breaking": 29,
+    "buzz": 54
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1227/20261227501739.webp"
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122716361875297_1.jpg"
   },
   {
    "rank": 10,
-   "score": 69,
+   "score": 70,
    "category": "이슈",
-   "title": "이 대통령 “집값 경착륙해도 실질가치 이하로 떨어질 때까지 개입 안 할 것”",
-   "summary": "이재명 대통령이 27일 “집값이 연착륙하며 안정되기를 바라지만, 경착륙 하는 경우라도 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않을 것”이라고 말했다.",
-   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · ‘대통령·집값’ 키워드로 화제성 상승",
-   "reason": "확산도 88 (매체 5곳) · 속보성 37 (경과 121분) · 화제성 54",
+   "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
+   "summary": "이재명 대통령이 “권한은 의사에 반하여 강제할 수 있는 힘으로, 선거를 통해 공직자에게 잠시 맡긴 것”이라며 “누군가 비난하고 반발해도, 그 과정이 괴롭고 힘들어도 국민에게 약속드린 일, 해야 할 일은 꼭 해내야…",
+   "viral_point": "5개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · ‘대통령’ 키워드로 화제성 상승",
+   "reason": "확산도 93 (매체 5곳) · 속보성 41 (경과 106분) · 화제성 48",
    "tags": [
     "확산",
     "3시간",
@@ -402,31 +399,63 @@
    ],
    "publisher": "한겨레",
    "outlets": [
+    "조선일보",
     "경향신문",
-    "연합뉴스",
-    "동아일보",
     "SBS 뉴스",
+    "MBC 뉴스",
     "한겨레"
    ],
-   "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293854.html",
-   "published_at": "2026-12-27T21:12:00+09:00",
-   "published_ts": 1798373520000,
+   "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293873.html",
+   "published_at": "2026-12-27T22:27:00+09:00",
+   "published_ts": 1798378020000,
    "is_breaking": false,
    "metrics": {
-    "spread": 88,
-    "breaking": 37,
-    "buzz": 54
+    "spread": 93,
+    "breaking": 41,
+    "buzz": 48
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/783/imgdb/original/2026/1227/20261227501807.webp"
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/868/585/imgdb/original/2026/1227/20261227502037.webp"
   },
   {
    "rank": 11,
+   "score": 69,
+   "category": "사건사고",
+   "title": "노동자 2명 추락해 사망…\"임시 계단 고정 안돼 무너져\"",
+   "summary": "충남 천안의 한 반도체 검사 공장을 짓는 공사 현장에서 철제 계단이 무너지면서 노동자 2명이 숨졌습니다. 4층 높이에서 작업을 하다 추락한 것으로 파악됐습니다.",
+   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 91 (매체 5곳) · 속보성 33 (경과 227분) · 화제성 56",
+   "tags": [
+    "확산",
+    "추락",
+    "사망"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스",
+    "연합뉴스",
+    "KBS 뉴스",
+    "MBC 뉴스",
+    "조선일보"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911429",
+   "published_at": "2026-12-27T20:26:05+09:00",
+   "published_ts": 1798370765000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 91,
+    "breaking": 33,
+    "buzz": 56
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253817_1280.jpg"
+  },
+  {
+   "rank": 12,
    "score": 69,
    "category": "이슈",
    "title": "‘업계 최초’ HBM4E 양산…SK하닉, AI 메모리 경쟁 선두",
    "summary": "SK하이닉스가 차세대 AI용 메모리인 HBM4E 8단 제품을 업계 처음으로 양산하기 시작했습니다. 전력 효율을 20% 이상 높였는데, 삼성전자도.",
    "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · ‘AI·최초’ 키워드로 화제성 상승",
-   "reason": "확산도 88 (매체 5곳) · 속보성 33 (경과 225분) · 화제성 57",
+   "reason": "확산도 88 (매체 5곳) · 속보성 33 (경과 285분) · 화제성 57",
    "tags": [
     "확산",
     "AI"
@@ -435,8 +464,8 @@
    "outlets": [
     "경향신문",
     "머니투데이",
-    "JTBC",
     "SBS 뉴스",
+    "JTBC",
     "한겨레"
    ],
    "link": "https://news.jtbc.co.kr/article/NB12335000",
@@ -451,22 +480,145 @@
    "image": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2026/12/27/20261227184512205001.jpg"
   },
   {
-   "rank": 12,
-   "score": 69,
+   "rank": 13,
+   "score": 67,
+   "category": "이슈",
+   "title": "[심찬구의 스포츠 르네상스] 축구는 전반전이 끝나면 진영을 바꾼다",
+   "summary": "2026년 우리 스포츠의 가장 큰 이슈는 대한축구협회장을 어떻게 뽑을 것인가에 대한 논쟁이었다. 정부 주도로 꾸려진 K-축구혁신위원회는 200명도 안 되던 선거인단을 2만명으로 늘릴 것을 권고했다.",
+   "viral_point": "4개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 87 (매체 4곳) · 속보성 47 (경과 29분) · 화제성 47",
+   "tags": [
+    "동시보도",
+    "방금"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보",
+    "연합뉴스",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://www.chosun.com/opinion/specialist_column/2026/12/27/XB7HZX3WBZBPZBZRZUEJL6LRX4/",
+   "published_at": "2026-12-27T23:44:00+09:00",
+   "published_ts": 1798382640000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 87,
+    "breaking": 47,
+    "buzz": 47
+   },
+   "image": "https://www.chosun.com/resizer/v2/KPQWOPUJSBHFZLOFYGGRG3MI7U.jpg?auth=a4f9d6d183ecd9487182b0dafd7a2961a76d805b3600ce05ec20b167625d6e01&smart=true&width=1707&height=2560"
+  },
+  {
+   "rank": 14,
+   "score": 67,
+   "category": "사건사고",
+   "title": "용인 가구 공장서 불…연소 확대 우려에 대응 1단계 발령",
+   "summary": "현재까지 인명피해 없어…소방 인력 59명 투입해 진화 중 경기 용인시 한 가구 공장에서 불이 나 소방당국이 대응 1단계를 발령했다.",
+   "viral_point": "5개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 89 (매체 5곳) · 속보성 41 (경과 85분) · 화제성 45",
+   "tags": [
+    "확산",
+    "3시간",
+    "불이",
+    "피해"
+   ],
+   "publisher": "머니투데이",
+   "outlets": [
+    "머니투데이",
+    "SBS 뉴스",
+    "연합뉴스",
+    "MBC 뉴스",
+    "KBS 뉴스"
+   ],
+   "link": "https://www.mt.co.kr/society/2026/12/27/2026122722424280840",
+   "published_at": "2026-12-27T22:47:56+09:00",
+   "published_ts": 1798379276000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 89,
+    "breaking": 41,
+    "buzz": 45
+   },
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122722424280840_1.jpg"
+  },
+  {
+   "rank": 15,
+   "score": 66,
+   "category": "이슈",
+   "title": "[SBS8뉴스] 2026년 12월 27일 - 클로징",
+   "summary": "제가 전해드리는 주말 8시 뉴스는 오늘이 마지막입니다. 말 한마디, 한마디의 무거움에 매번 조심스럽고 그만큼 치열하게 고민한 날들이었습니다.",
+   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 99 (매체 4곳) · 속보성 33 (경과 206분) · 화제성 41",
+   "tags": [
+    "동시보도",
+    "이슈"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "경향신문",
+    "SBS 뉴스",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911444",
+   "published_at": "2026-12-27T20:47:31+09:00",
+   "published_ts": 1798372051000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 99,
+    "breaking": 33,
+    "buzz": 41
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253862_1280.jpg"
+  },
+  {
+   "rank": 16,
+   "score": 65,
+   "category": "이슈",
+   "title": "근로자 데리러 갔다가…'인신매매 혐의' 캄보디아 구금",
+   "summary": "외국인 계절근로자를 데리러 캄보디아로 출장 갔던 경주시 공무원 등 2명이 현지에서 구금되는 일이 벌어졌습니다. '캄보디아 국민을 해외로 불법적으로 내보내려 했다'는 겁니다.",
+   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 91 (매체 5곳) · 속보성 33 (경과 234분) · 화제성 42",
+   "tags": [
+    "확산",
+    "이슈"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스",
+    "KBS 뉴스",
+    "연합뉴스",
+    "한겨레",
+    "조선일보"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911427&plink=PLAY&cooper=RSS&autoplay=Y",
+   "published_at": "2026-12-27T20:19:26+09:00",
+   "published_ts": 1798370366000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 91,
+    "breaking": 33,
+    "buzz": 42
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253811_1280.jpg"
+  },
+  {
+   "rank": 17,
+   "score": 65,
    "category": "사건사고",
    "title": "성탄절 비극... 화재 사망 3남매 사인 ‘유독가스 질식’ 추정",
    "summary": "성탄절에 일어난 화재로 숨진 3남매의 사인이 유독가스 흡입으로 추정된다는 부검 결과가 나왔다.",
-   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 90 (매체 5곳) · 속보성 33 (경과 281분) · 화제성 56",
+   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 84 (매체 4곳) · 속보성 33 (경과 341분) · 화제성 56",
    "tags": [
-    "확산",
+    "동시보도",
     "화재",
     "사망"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보",
-    "KBS 뉴스",
     "연합뉴스",
     "MBC 뉴스",
     "한겨레"
@@ -476,185 +628,124 @@
    "published_ts": 1798363947000,
    "is_breaking": false,
    "metrics": {
-    "spread": 90,
+    "spread": 84,
     "breaking": 33,
     "buzz": 56
    },
    "image": "https://www.chosun.com/resizer/v2/GU3DSYJSGMYDMMRUGI3GGYTFME.jpg?auth=66efd076196f3149fb24701d7158facb2d3791c535de8c508771b81e51a3d2f4&smart=true&width=3383&height=2338"
   },
   {
-   "rank": 13,
-   "score": 68,
-   "category": "이슈",
-   "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에",
-   "summary": "“엄마가 미안해…○○아. 엄마가 미안해…” 27일 낮 12시30분께 전남광주통합특별시 장흥군 장흥읍 한 장례식장 지하 입구.",
-   "viral_point": "5개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 88 (매체 5곳) · 속보성 45 (경과 59분) · 화제성 46",
-   "tags": [
-    "확산",
-    "방금"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "머니투데이",
-    "KBS 뉴스",
-    "연합뉴스",
-    "MBC 뉴스",
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/area/honam/1293830.html",
-   "published_at": "2026-12-27T22:14:00+09:00",
-   "published_ts": 1798377240000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 88,
-    "breaking": 45,
-    "buzz": 46
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/758/imgdb/child/2026/1227/17983593059364_20261227501572.webp"
-  },
-  {
-   "rank": 14,
-   "score": 65,
-   "category": "이슈",
-   "title": "[SBS8뉴스] 2026년 12월 27일 - 클로징",
-   "summary": "제가 전해드리는 주말 8시 뉴스는 오늘이 마지막입니다. 말 한마디, 한마디의 무거움에 매번 조심스럽고 그만큼 치열하게 고민한 날들이었습니다.",
-   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 94 (매체 4곳) · 속보성 37 (경과 146분) · 화제성 41",
-   "tags": [
-    "동시보도",
-    "3시간"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "경향신문",
-    "KBS 뉴스",
-    "MBC 뉴스",
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911444",
-   "published_at": "2026-12-27T20:47:31+09:00",
-   "published_ts": 1798372051000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 94,
-    "breaking": 37,
-    "buzz": 41
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253862_1280.jpg"
-  },
-  {
-   "rank": 15,
+   "rank": 18,
    "score": 64,
    "category": "사건사고",
-   "title": "용인 가구 공장서 불…연소 확대 우려에 대응 1단계 발령",
-   "summary": "현재까지 인명피해 없어…소방 인력 59명 투입해 진화 중 경기 용인시 한 가구 공장에서 불이 나 소방당국이 대응 1단계를 발령했다.",
-   "viral_point": "4개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 83 (매체 4곳) · 속보성 47 (경과 26분) · 화제성 45",
-   "tags": [
-    "동시보도",
-    "방금",
-    "불이",
-    "피해"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이",
-    "연합뉴스",
-    "MBC 뉴스",
-    "SBS 뉴스"
-   ],
-   "link": "https://www.mt.co.kr/society/2026/12/27/2026122722424280840",
-   "published_at": "2026-12-27T22:47:56+09:00",
-   "published_ts": 1798379276000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 83,
-    "breaking": 47,
-    "buzz": 45
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122722424280840_1.jpg"
-  },
-  {
-   "rank": 16,
-   "score": 64,
-   "category": "이슈",
-   "title": "수도권 많은 눈…내일 출근 시간대 전철 증편",
-   "summary": "수도권에 많은 눈이 예보된 월요일 출근 시간, 전동열차가 추가로 투입됩니다. 한국철도공사는 대설주의보 발령에 따라 내일 오전 출근 시간대에 수도권 전철 전동열차를 13회 추가 운행한다고 밝혔습니다.",
-   "viral_point": "5개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 88 (매체 5곳) · 속보성 41 (경과 96분) · 화제성 37",
-   "tags": [
-    "확산",
-    "3시간"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "조선일보",
-    "경향신문",
-    "연합뉴스",
-    "MBC 뉴스",
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911530",
-   "published_at": "2026-12-27T21:37:19+09:00",
-   "published_ts": 1798375039000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 88,
-    "breaking": 41,
-    "buzz": 37
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253866_1280.jpg"
-  },
-  {
-   "rank": 17,
-   "score": 63,
-   "category": "사건사고",
-   "title": "카메룬 프랑스 래퍼 공연서 압사 사고…“21명 사망”",
+   "title": "카메룬서 프랑스 래퍼 공연 시작 전 압사 참사…“최소 21명 사망”",
    "summary": "카메룬에서 프랑스 래퍼의 콘서트장에 관객들이 입장하는 과정에서 압사 사고가 발생해 최소 21명이 숨진 것으로 전해졌다.",
    "viral_point": "3개 매체가 나란히 보도 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 72 (매체 3곳) · 속보성 45 (경과 42분) · 화제성 56",
+   "reason": "확산도 72 (매체 3곳) · 속보성 41 (경과 92분) · 화제성 62",
    "tags": [
     "동시보도",
-    "방금",
+    "3시간",
     "사고",
-    "사망"
+    "사망",
+    "참사"
    ],
    "publisher": "한겨레",
    "outlets": [
-    "연합뉴스",
     "SBS 뉴스",
+    "연합뉴스",
     "한겨레"
    ],
    "link": "https://www.hani.co.kr/arti/international/international_general/1293875.html",
-   "published_at": "2026-12-27T22:31:00+09:00",
-   "published_ts": 1798378260000,
+   "published_at": "2026-12-27T22:41:00+09:00",
+   "published_ts": 1798378860000,
    "is_breaking": false,
    "metrics": {
     "spread": 72,
-    "breaking": 45,
-    "buzz": 56
+    "breaking": 41,
+    "buzz": 62
    },
    "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1227/20261227502070.webp"
   },
   {
-   "rank": 18,
+   "rank": 19,
+   "score": 64,
+   "category": "이슈",
+   "title": "코레일, 28일 출근 시간대 수도권 전철 13회 추가 운행",
+   "summary": "경기 북부에 대설 주의보가 발효된 27일 오후 경기 고양 시내에서 시민들이 바삐 걸어가고 있다. 연합뉴스한국철도공사(코레일)는 수도권에 많은 눈이 내려 오는 28일 출근 시간대 전철 전동열차를 13회 추가…",
+   "viral_point": "5개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 88 (매체 5곳) · 속보성 33 (경과 254분) · 화제성 41",
+   "tags": [
+    "확산",
+    "이슈"
+   ],
+   "publisher": "경향신문",
+   "outlets": [
+    "조선일보",
+    "경향신문",
+    "SBS 뉴스",
+    "연합뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://www.khan.co.kr/article/202612271959001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-27T19:59:00+09:00",
+   "published_ts": 1798369140000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 88,
+    "breaking": 33,
+    "buzz": 41
+   },
+   "image": "https://img.khan.co.kr/news/2026/12/27/news-p.v1.20261227.68cef4146bf141b9aee8bdc6a5c9e7d7_P1.jpg"
+  },
+  {
+   "rank": 20,
    "score": 63,
+   "category": "사건사고",
+   "title": "장흥 주택화재 사망 세남매 부검 1차 소견 '질식사' 추정",
+   "summary": "성탄절인 지난 25일 전남광주 장흥에서 발생한 주택 화재로 숨진 세 남매는 유독가스를 흡입해 질식사한 것으로 .",
+   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 82 (매체 4곳) · 속보성 29 (경과 395분) · 화제성 56",
+   "tags": [
+    "동시보도",
+    "화재",
+    "사망"
+   ],
+   "publisher": "연합뉴스",
+   "outlets": [
+    "머니투데이",
+    "연합뉴스",
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://www.yna.co.kr/view/AKR20261227050100054",
+   "published_at": "2026-12-27T17:38:39+09:00",
+   "published_ts": 1798360719000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 82,
+    "breaking": 29,
+    "buzz": 56
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704250005400_P2.jpg"
+  },
+  {
+   "rank": 21,
+   "score": 62,
    "category": "이슈",
    "title": "휴전 끝나자 공방 재개…젤렌스키 \"러시아 대공습 준비\"",
    "summary": "AP·로이터통신 등에 따르면 볼로디미르 젤렌스키 우크라이나 대통령은 전날 엑스에 국방정보총국을 인용해 러시아의 연말 공습을 경고했습니다. 젤렌스키 대통령은 \"러시아가 새로운 대규모 공격을 준비하고 있다.",
    "viral_point": "4개 매체가 함께 다룬 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 83 (매체 4곳) · 속보성 45 (경과 54분) · 화제성 42",
+   "reason": "확산도 83 (매체 4곳) · 속보성 41 (경과 114분) · 화제성 42",
    "tags": [
     "동시보도",
-    "방금"
+    "3시간"
    ],
    "publisher": "SBS 뉴스",
    "outlets": [
+    "SBS 뉴스",
     "연합뉴스",
     "노컷뉴스",
-    "MBC 뉴스",
-    "SBS 뉴스"
+    "MBC 뉴스"
    ],
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911543",
    "published_at": "2026-12-27T22:19:23+09:00",
@@ -662,199 +753,79 @@
    "is_breaking": false,
    "metrics": {
     "spread": 83,
-    "breaking": 45,
+    "breaking": 41,
     "buzz": 42
    },
    "image": "https://img.sbs.co.kr/newimg/news/20261227/202253871_1280.jpg"
   },
   {
-   "rank": 19,
-   "score": 62,
-   "category": "이슈",
-   "title": "근로자 데리러 갔다가…'인신매매 혐의' 캄보디아 구금",
-   "summary": "외국인 계절근로자를 데리러 캄보디아로 출장 갔던 경주시 공무원 등 2명이 현지에서 구금되는 일이 벌어졌습니다. '캄보디아 국민을 해외로 불법적으로 내보내려 했다'는 겁니다.",
-   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 85 (매체 4곳) · 속보성 37 (경과 174분) · 화제성 42",
-   "tags": [
-    "동시보도",
-    "3시간"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "연합뉴스",
-    "연합뉴스TV",
-    "SBS 뉴스",
-    "한겨레"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911427&plink=PLAY&cooper=RSS&autoplay=Y",
-   "published_at": "2026-12-27T20:19:26+09:00",
-   "published_ts": 1798370366000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 85,
-    "breaking": 37,
-    "buzz": 42
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253811_1280.jpg"
-  },
-  {
-   "rank": 20,
-   "score": 61,
-   "category": "얼탱없음",
-   "title": "'145억 먹튀 될 뻔한 한국인' 스코틀랜드 뒤집었다! 김민수 3경기 연속골→유일한 평점 9점... 英 BBC도 극찬",
-   "summary": "[OSEN=우충원 기자] 145억 원의 이적료는 이유가 있었다. 김민수(20·레인저스)가 스코틀랜드 무대를 뒤흔들며 첫 시즌 두 번째 우승에 도전한다.레인저스는 27일(이하 한국시간) 스코틀랜드 킬마녹 럭비…",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · ‘유일’ 장면에 어이없다는 반응",
-   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 192분) · 화제성 60",
-   "tags": [
-    "동시보도",
-    "먹튀",
-    "유일"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보",
-    "SBS 뉴스",
-    "한겨레"
-   ],
-   "link": "https://www.chosun.com/sports/world-football/2026/12/27/GEZGMOJYGY3GENLGMEZTMYTCMY/",
-   "published_at": "2026-12-27T20:01:00+09:00",
-   "published_ts": 1798369260000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 72,
-    "breaking": 33,
-    "buzz": 60
-   },
-   "image": "https://www.chosun.com/resizer/v2/ME3DGNBZGNQWCNBWMQ4TEMZYGQ.jpg?auth=e8c6da69b3f8fdd9744e3a19122e82e739dda1069c26b3846d91a80c1dc9313c&smart=true&width=650&height=419"
-  },
-  {
-   "rank": 21,
+   "rank": 22,
    "score": 61,
    "category": "사건사고",
-   "title": "용인 아파트 9층서 불…80대 주민 심정지 이송·소방관도 경상",
-   "summary": "27일 낮 12시 5분께 경기도 용인시 수지구 죽전동의 16층짜리 아파트 9층 한 세대에서 불이 났다.",
-   "viral_point": "4개 매체가 함께 다룬 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 84 (매체 4곳) · 속보성 33 (경과 307분) · 화제성 45",
+   "title": "경기 시흥 아파트 6층서 불…10대 여학생 1명 사망",
+   "summary": "어제 오후 7시쯤 경기 시흥시 신천동에 있는 아파트 6층에서 불이 났습니다. 이 불로 10대 여학생 1명이 심정지 상태로 병원으로 옮겨졌지만 숨졌고, 주민 50여 명이 대피했습니다.",
+   "viral_point": "4개 매체가 함께 다룬 화제 · 하루 종일 회자된 사안 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 84 (매체 4곳) · 속보성 25 (경과 1022분) · 화제성 51",
    "tags": [
     "동시보도",
     "불이",
-    "소방"
-   ],
-   "publisher": "연합뉴스",
-   "outlets": [
-    "연합뉴스",
-    "MBC 뉴스",
-    "연합뉴스TV",
-    "SBS 뉴스"
-   ],
-   "link": "https://www.yna.co.kr/view/AKR20261227052900061",
-   "published_at": "2026-12-27T18:06:04+09:00",
-   "published_ts": 1798362364000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 84,
-    "breaking": 33,
-    "buzz": 45
-   },
-   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227052900061_01_i_P2.jpg"
-  },
-  {
-   "rank": 22,
-   "score": 60,
-   "category": "사건사고",
-   "title": "화성 눈길에 상수도 시설 '쾅'…100여 가구 단수 피해",
-   "summary": "경기 화성에서 눈길에 미끄러진 차량이 상수도 시설과 부딪혔습니다. 사고 여파로 일대 100여 가구에 단수 피해가 발생해 당국이 긴급 복구에 나섰습니다.",
-   "viral_point": "3개 매체가 나란히 보도 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 72 (매체 3곳) · 속보성 41 (경과 110분) · 화제성 50",
-   "tags": [
-    "동시보도",
-    "3시간",
-    "사고",
-    "피해"
+    "사망"
    ],
    "publisher": "SBS 뉴스",
    "outlets": [
+    "SBS 뉴스",
     "연합뉴스",
     "MBC 뉴스",
-    "SBS 뉴스"
+    "연합뉴스TV"
    ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911525",
-   "published_at": "2026-12-27T21:23:34+09:00",
-   "published_ts": 1798374214000,
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910764&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T07:11:47+09:00",
+   "published_ts": 1798323107000,
    "is_breaking": false,
    "metrics": {
-    "spread": 72,
-    "breaking": 41,
-    "buzz": 50
+    "spread": 84,
+    "breaking": 25,
+    "buzz": 51
    },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253863_1280.jpg"
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253705_1280.jpg"
   },
   {
    "rank": 23,
    "score": 59,
    "category": "이슈",
-   "title": "[단독] 또 탈의실 불법촬영…프랜차이즈 매장 40대 남성 직원 수사",
-   "summary": "유명 식품기업이 운영하는 외식 프랜차이즈 매장의 직원 탈의실에서 동료들의 신체를 몰래 촬영한 40대 남성 직원이 경찰 수사를 받고 있는 것으로 확인됐다.",
-   "viral_point": "3개 매체가 나란히 보도 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 72 (매체 3곳) · 속보성 48 (경과 15분) · 화제성 41",
+   "title": "국민의힘, ‘탄핵 반대’ 여론전도 주도권 다툼",
+   "summary": "국민의힘, ‘탄핵 반대’ 여론전도 주도권 다툼 — 관련 보도가 이어지고 있다.",
+   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · ‘국민의힘·탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 183분) · 화제성 54",
    "tags": [
     "동시보도",
-    "방금"
+    "국민의힘"
    ],
-   "publisher": "한겨레",
+   "publisher": "KBS 뉴스",
    "outlets": [
-    "조선일보",
-    "연합뉴스",
-    "한겨레"
+    "KBS 뉴스",
+    "한겨레",
+    "KBC광주방송"
    ],
-   "link": "https://www.hani.co.kr/arti/society/society_general/1293867.html",
-   "published_at": "2026-12-27T22:58:00+09:00",
-   "published_ts": 1798379880000,
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749084",
+   "published_at": "2026-12-27T21:10:00+09:00",
+   "published_ts": 1798373400000,
    "is_breaking": false,
    "metrics": {
     "spread": 72,
-    "breaking": 48,
-    "buzz": 41
+    "breaking": 33,
+    "buzz": 54
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/724/483/imgdb/original/2026/1227/20261227501862.webp"
+   "image": ""
   },
   {
    "rank": 24,
    "score": 58,
    "category": "이슈",
-   "title": "[스포츠 영상] 여자배구 SOOP, 리버스 스윕으로 시즌 3승",
-   "summary": "프로배구 여자부 막내팀 SOOP이 현대건설에 대역전승을 거두고 시즌 3번째 승리를 따냈습니다 두 세트를 먼저 내주고도 포기하지 않은 끈기가 빛났는데요. 일요일 밤 스포츠뉴스였습니다.",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 76 (매체 3곳) · 속보성 37 (경과 158분) · 화제성 41",
-   "tags": [
-    "동시보도",
-    "3시간"
-   ],
-   "publisher": "MBC 뉴스",
-   "outlets": [
-    "KBS 뉴스",
-    "연합뉴스",
-    "MBC 뉴스"
-   ],
-   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003448_37004.html",
-   "published_at": "2026-12-27T20:35:01+09:00",
-   "published_ts": 1798371301000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 76,
-    "breaking": 37,
-    "buzz": 41
-   },
-   "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_203406_1_17_Large.jpg"
-  },
-  {
-   "rank": 25,
-   "score": 58,
-   "category": "이슈",
    "title": "’말자쇼’ 김영희, 첫 KBS 연예대상…눈물의 수상소감 ’화제’",
    "summary": "올해 40주년을 맞은 KBS 연예대상의 영광은 ’말자쇼’의 ’말자할매’로 활약 중인 개그우먼 김영희에게 돌아갔습니다.",
    "viral_point": "3개 매체가 나란히 보도 · 하루 종일 회자된 사안 · ‘눈물·화제’ 키워드로 화제성 상승",
-   "reason": "확산도 72 (매체 3곳) · 속보성 25 (경과 814분) · 화제성 58",
+   "reason": "확산도 72 (매체 3곳) · 속보성 25 (경과 874분) · 화제성 58",
    "tags": [
     "동시보도",
     "눈물"
@@ -877,137 +848,138 @@
    "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261227/AKR20261227093919R2m_01_i.jpg"
   },
   {
-   "rank": 26,
-   "score": 57,
+   "rank": 25,
+   "score": 56,
    "category": "이슈",
-   "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
-   "summary": "SK텔레콤[017670]과 KT[030200], 카카오[035720]가 대국민 인공지능(AI) 서비스 '모두의.",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 334분) · 화제성 48",
+   "title": "화성서 눈길에 미끄러진 SUV가 가압장 들이받아…100여가구 단수",
+   "summary": "27일 오후 4시 40분께 경기도 화성시 만세구 송산면 삼존리의 한 도로에서 소형 SUV 차량이 가압장 시설물.",
+   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 72 (매체 3곳) · 속보성 37 (경과 128분) · 화제성 41",
    "tags": [
     "동시보도",
-    "AI"
+    "3시간"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "머니투데이",
+    "SBS 뉴스",
     "연합뉴스",
     "MBC 뉴스"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227046500017",
-   "published_at": "2026-12-27T17:39:45+09:00",
-   "published_ts": 1798360785000,
+   "link": "https://www.yna.co.kr/view/AKR20261227062400061",
+   "published_at": "2026-12-27T22:05:10+09:00",
+   "published_ts": 1798376710000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 72,
+    "breaking": 37,
+    "buzz": 41
+   },
+   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227062400061_01_i_P2.jpg"
+  },
+  {
+   "rank": 26,
+   "score": 56,
+   "category": "사건사고",
+   "title": "강남 레스토랑서 불법 촬영… 40대 남성 직원 경찰 수사",
+   "summary": "강남구 한 레스토랑에서 동료 직원들의 신체를 몰래 촬영한 40대 남성이 경찰 수사를 받고 있다.",
+   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 212분) · 화제성 45",
+   "tags": [
+    "동시보도",
+    "경찰",
+    "수사"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "link": "https://www.chosun.com/national/national_general/2026/12/27/AVLP45TR5ZD5LPMZBORHC3MJ5U/",
+   "published_at": "2026-12-27T20:41:23+09:00",
+   "published_ts": 1798371683000,
    "is_breaking": false,
    "metrics": {
     "spread": 72,
     "breaking": 33,
-    "buzz": 48
+    "buzz": 45
    },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121508480001300_P2.jpg"
+   "image": "https://www.chosun.com/resizer/v2/B6Z4LQZEFVEVXDING5BLB2LY7U.jpg?auth=06a5079ce5fdd8b6a8d950ecfe8e01324a741a669549ae62a167b2d8b795cedd&smart=true&width=5712&height=4284"
   },
   {
    "rank": 27,
-   "score": 57,
-   "category": "이슈",
-   "title": "'曺 탄핵 반대표' 곽상언 \"지금이라도 탄핵소추 취소해야\"",
-   "summary": "더불어민주당 곽상언 의원은 27일 자당이 당론으로 추진해 국회에서 의결된 조희대 대법원장 탄핵소추를 취소할 것.",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · ‘탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 350분) · 화제성 48",
+   "score": 56,
+   "category": "사건사고",
+   "title": "암 환자 10명 중 7명 5년 이상 산다…사망률 선진국 중 최저",
+   "summary": "최근 5년간 국내에서 암을 진단받은 환자 10명 중 7명 이상이 5년 이상 생존하는 것으로 나타났다. 국내 암.",
+   "viral_point": "3개 매체가 나란히 보도 · 하루 종일 회자된 사안 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 73 (매체 3곳) · 속보성 25 (경과 733분) · 화제성 51",
    "tags": [
     "동시보도",
-    "탄핵"
+    "사망"
    ],
    "publisher": "연합뉴스",
    "outlets": [
     "연합뉴스",
-    "연합뉴스TV",
-    "SBS 뉴스"
+    "KBS 뉴스",
+    "한겨레"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227049500001",
-   "published_at": "2026-12-27T17:23:26+09:00",
-   "published_ts": 1798359806000,
+   "link": "https://www.yna.co.kr/view/AKR20261224151000530",
+   "published_at": "2026-12-27T12:00:08+09:00",
+   "published_ts": 1798340408000,
    "is_breaking": false,
    "metrics": {
-    "spread": 72,
-    "breaking": 33,
-    "buzz": 48
+    "spread": 73,
+    "breaking": 25,
+    "buzz": 51
    },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707810001300_P2.jpg"
+   "image": "https://img.yna.co.kr/photo/yna/YH/2025/02/03/PYH2025020306200001300_P2.jpg"
   },
   {
    "rank": 28,
    "score": 55,
    "category": "이슈",
-   "title": "중수청, 법무부·공소청 등 5개 기관 해킹 사건 수사 착수",
-   "summary": "중대범죄수사청이 법무부와 공소청 등을 목표로 한 해킹 사건에 대한 본격적인 수사에 착수했다. 27일 법조계에 따르면 서울지방중수청 첨단수사국(국장 김동율)은 법무부·공소청·한국산업은행·한국예탁결제원·한국거래소 등…",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 338분) · 화제성 41",
+   "title": "중수청, 공소청 등 5개 '국가핵심기반' 해킹 내사·수사 착수",
+   "summary": "중대범죄수사청(중수청)이 국가 핵심 기반들을 겨냥한 해킹 사건과 관련해 증거 수집에 나서며 입건 전 조사(내사.",
+   "viral_point": "3개 매체가 나란히 보도 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 72 (매체 3곳) · 속보성 29 (경과 494분) · 화제성 46",
    "tags": [
     "동시보도",
     "이슈"
    ],
-   "publisher": "머니투데이",
+   "publisher": "연합뉴스",
    "outlets": [
     "머니투데이",
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
-   "link": "https://www.mt.co.kr/society/2026/12/27/2026122717272618779",
-   "published_at": "2026-12-27T17:35:00+09:00",
-   "published_ts": 1798360500000,
+   "link": "https://www.yna.co.kr/view/AKR20261227043300004",
+   "published_at": "2026-12-27T15:59:40+09:00",
+   "published_ts": 1798354780000,
    "is_breaking": false,
    "metrics": {
     "spread": 72,
-    "breaking": 33,
-    "buzz": 41
+    "breaking": 29,
+    "buzz": 46
    },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717272618779_1.jpg"
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/28/PYH2026092812450001300_P2.jpg"
   },
   {
    "rank": 29,
    "score": 54,
    "category": "이슈",
-   "title": "이스라엘, 베이루트 공습…헤즈볼라 군사령관 제거",
-   "summary": "이스라엘군이 레바논 수도 베이루트 인근을 공습해 친이란 무장정파 헤즈볼라의 군사령관을 제거했다. 가디 아이젠코트 총리의 새 정부가 들어선 뒤 레바논에서 벌인 군사작전 가운데 가장 규모가 큰 공격으로 평가된다.",
-   "viral_point": "3개 매체가 나란히 보도 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 72 (매체 3곳) · 속보성 33 (경과 350분) · 화제성 37",
-   "tags": [
-    "동시보도",
-    "이슈"
-   ],
-   "publisher": "노컷뉴스",
-   "outlets": [
-    "연합뉴스",
-    "노컷뉴스",
-    "한겨레"
-   ],
-   "link": "https://www.nocutnews.co.kr/news/6627524",
-   "published_at": "2026-12-27T17:23:01+09:00",
-   "published_ts": 1798359781000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 72,
-    "breaking": 33,
-    "buzz": 37
-   },
-   "image": ""
-  },
-  {
-   "rank": 30,
-   "score": 54,
-   "category": "이슈",
    "title": "LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명",
    "summary": "프로야구 엘지(LG) 트윈스가 두산 베어스로 떠난 포수 박동원의 빈자리를 내·외야를 두루 소화할 수 있는 박지훈(26)으로 채웠다.",
    "viral_point": "3개 매체가 나란히 보도 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 72 (매체 3곳) · 속보성 29 (경과 477분) · 화제성 42",
+   "reason": "확산도 72 (매체 3곳) · 속보성 29 (경과 537분) · 화제성 42",
    "tags": [
     "동시보도",
     "이슈"
    ],
    "publisher": "한겨레",
    "outlets": [
-    "연합뉴스",
     "SBS 뉴스",
+    "연합뉴스",
     "한겨레"
    ],
    "link": "https://www.hani.co.kr/arti/sports/baseball/1293818.html",
@@ -1022,13 +994,42 @@
    "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/870/imgdb/original/2026/1227/20261227501287.webp"
   },
   {
+   "rank": 30,
+   "score": 53,
+   "category": "사건사고",
+   "title": "이스라엘 '반정부 시위' 3주째…폭력 사태 속 100여명 체포",
+   "summary": "이스라엘에서 베냐민 네타냐후 전 총리가 주도하는 새 정부 반대 토요 시위가 3주 연속 진행됐다. 가디 아이젠코트 총리는 시위에서 폭력 사태가 벌어지자 강경 대응 입장을 내놨다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 58 (매체 2곳) · 속보성 47 (경과 29분) · 화제성 50",
+   "tags": [
+    "방금",
+    "폭력",
+    "체포"
+   ],
+   "publisher": "노컷뉴스",
+   "outlets": [
+    "연합뉴스",
+    "노컷뉴스"
+   ],
+   "link": "https://www.nocutnews.co.kr/news/6627569",
+   "published_at": "2026-12-27T23:44:30+09:00",
+   "published_ts": 1798382670000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 47,
+    "buzz": 50
+   },
+   "image": ""
+  },
+  {
    "rank": 31,
    "score": 53,
    "category": "이슈",
    "title": "오세훈 \"대법원장 탄핵에 대통령 침묵은 무책임…국민께 답해야\"",
    "summary": "오세훈 서울시장은 27일 조희대 대법원장 탄핵을 둘러싸고 논란이 지속되는데도 이재명 대통령이 해당 이슈에 침묵.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘논란·대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 574분) · 화제성 68",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 634분) · 화제성 68",
    "tags": [
     "논란",
     "이슈"
@@ -1053,66 +1054,10 @@
    "rank": 32,
    "score": 51,
    "category": "이슈",
-   "title": "국민의힘, ‘탄핵 반대’ 여론전도 주도권 다툼",
-   "summary": "국민의힘, ‘탄핵 반대’ 여론전도 주도권 다툼 — 관련 보도가 이어지고 있다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘국민의힘·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 37 (경과 123분) · 화제성 54",
-   "tags": [
-    "3시간",
-    "국민의힘"
-   ],
-   "publisher": "KBS 뉴스",
-   "outlets": [
-    "KBS 뉴스",
-    "한겨레"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749084",
-   "published_at": "2026-12-27T21:10:00+09:00",
-   "published_ts": 1798373400000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 58,
-    "breaking": 37,
-    "buzz": 54
-   },
-   "image": ""
-  },
-  {
-   "rank": 33,
-   "score": 51,
-   "category": "이슈",
-   "title": "이 대통령 \"해야 할 일은 꼭 한다\"…국힘 \"독재 선언\"",
-   "summary": "이재명 대통령은 대법원장 탄핵소추와 관련해선 별다른 입장을 내놓지 않고 있는 상태입니다. 대신에 \"권한은 의사에 반하여 강제할 수 있는 힘\"이다, \"해야 할 일은 꼭 해내야 한다\", 이런 의미심장한 말을 남겼는데요.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 62 (매체 2곳) · 속보성 37 (경과 176분) · 화제성 48",
-   "tags": [
-    "3시간",
-    "대통령"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "MBC 뉴스",
-    "SBS 뉴스"
-   ],
-   "link": "https://m.news.sbs.co.kr/news/endPage.do?newsId=N1008911426&oaid=N1008901568&plink=ISSUE&cooper=SBSNEWSMOBEND",
-   "published_at": "2026-12-27T20:17:50+09:00",
-   "published_ts": 1798370270000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 62,
-    "breaking": 37,
-    "buzz": 48
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253807_1280.jpg"
-  },
-  {
-   "rank": 34,
-   "score": 51,
-   "category": "이슈",
    "title": "‘사형 선고’ 하시나 전 총리 귀국 시도에 방글라데시 발칵",
    "summary": "반정부 시위대 유혈진압 혐의2년 넘게 인도서 도피 생활 끝지지자들은 귀국 허용 요구집권당 지지파와 충돌 가능성“귀국하면 감옥으로” 국경 지역인 방글라데시 베나폴에서 집권 방글라데시민족주의당(BNP) 지지자들이…",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘발칵·총리’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 198분) · 화제성 56",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 258분) · 화제성 56",
    "tags": [
     "발칵",
     "이슈"
@@ -1134,69 +1079,41 @@
    "image": ""
   },
   {
-   "rank": 35,
+   "rank": 33,
    "score": 50,
-   "category": "이슈",
-   "title": "마오쩌둥 탄생일에 증손자 “시진핑 지시 충실히 이행”···청년들 “주 5일제·관료주의 타도” 구호도",
-   "summary": "지난 9월8일(현지시간) 중국 후난성 사오산시 마오쩌둥 광장에서 열린 추모 행사에서 참석자들이 마오쩌둥의 초상화를 들고 행진하고 있다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 45 (경과 37분) · 화제성 43",
+   "category": "사건사고",
+   "title": "아르헨서 연어 24t 실은 트럭 전복…주민 500여명 몰려 약탈",
+   "summary": "김선정 통신원 = 아르헨티나 남부 파타고니아 지역에서 연어 24t을 실은 트럭이 전복되자 주민 500여명이 몰려와 .",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 58 (매체 2곳) · 속보성 45 (경과 40분) · 화제성 45",
    "tags": [
     "방금",
-    "이슈"
+    "전복"
    ],
-   "publisher": "경향신문",
+   "publisher": "연합뉴스",
    "outlets": [
-    "경향신문",
+    "SBS 뉴스",
     "연합뉴스"
    ],
-   "link": "https://www.khan.co.kr/article/202612272236001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-27T22:36:00+09:00",
-   "published_ts": 1798378560000,
+   "link": "https://www.yna.co.kr/view/AKR20261227062700009",
+   "published_at": "2026-12-27T23:33:15+09:00",
+   "published_ts": 1798381995000,
    "is_breaking": false,
    "metrics": {
     "spread": 58,
     "breaking": 45,
-    "buzz": 43
+    "buzz": 45
    },
-   "image": ""
+   "image": "https://img.yna.co.kr/photo/etc/ta/2026/11/29/PTA20261129007601009_P2.jpg"
   },
   {
-   "rank": 36,
-   "score": 50,
-   "category": "이슈",
-   "title": "미 병력 쿠바 주변 속속 집결…쿠바 대통령 “항복 없다”",
-   "summary": "베네수엘라, 이란에 이어 이번엔 쿠바일까요. 쿠바 주변에 미군 병력이 집결하면서 카리브해 긴장이.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 41 (경과 115분) · 화제성 48",
-   "tags": [
-    "3시간",
-    "대통령"
-   ],
-   "publisher": "KBS 뉴스",
-   "outlets": [
-    "KBS 뉴스",
-    "SBS 뉴스"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749098",
-   "published_at": "2026-12-27T21:18:00+09:00",
-   "published_ts": 1798373880000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 58,
-    "breaking": 41,
-    "buzz": 48
-   },
-   "image": "http://news.kbs.co.kr/data/news/2026/12/27/20261227_blHvIK.png"
-  },
-  {
-   "rank": 37,
+   "rank": 34,
    "score": 50,
    "category": "이슈",
    "title": "'조희대 파면' 주문 미리 낭독한 탄핵소추단… \"결론 확신, 3월 선고도 가능\"",
    "summary": "[the300]첫 변론준비기일 D-2…소추단·대리인단 합동 간담회 \"주 2~3회 집중심리 요청할 것…내년 2월 마칠 수 있어\" 서영교 \"조희대, 재판 미룰 생각 말고 첫날부터 출석하라\" 국회 조희대 대법원장…",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘탄핵·파면’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 413분) · 화제성 58",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 473분) · 화제성 58",
    "tags": [
     "탄핵",
     "이슈"
@@ -1218,21 +1135,21 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122714325130965_1.jpg"
   },
   {
-   "rank": 38,
+   "rank": 35,
    "score": 50,
    "category": "사건사고",
    "title": "경찰, '조석래 사망의혹' 의사 2명 추가 내사…의료진 수사 확대(종합)",
    "summary": "이대희 권준우 한지은 전재훈 기자 = 고(故) 조석래 효성그룹 명예회장의 사망 의혹과 관련해 서울대병원 의사 2명이 사직했으며.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 459분) · 화제성 56",
+   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 519분) · 화제성 56",
    "tags": [
     "사망",
     "경찰"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227011651004",
    "published_at": "2026-12-27T15:34:52+09:00",
@@ -1246,69 +1163,70 @@
    "image": "https://img.yna.co.kr/photo/yna/YH/2024/04/02/PYH2024040206050001300_P2.jpg"
   },
   {
-   "rank": 39,
+   "rank": 36,
    "score": 49,
-   "category": "이슈",
-   "title": "신안 목조주택서 불…1시간 50분 만에 진화",
-   "summary": "오늘 오후 5시 반쯤 전남광주 신안군 암태면에 있는 단층 목조주택에서 화재가 발생했습니다. 불은 주택과 주거용으로 개조한 컨테이너를 모두 태우고 저녁 7시 20분쯤 소방 당국에 의해 꺼졌습니다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 45 (경과 41분) · 화제성 41",
+   "category": "감동",
+   "title": "\"여친아 나 졌어 흑흑!\" 턱 맞고 기절한 제이크 폴, '빙속 여제' 위로받으며 눈물... \"우리 둘 합쳐 우승 7회\" 셀프 디스도",
+   "summary": "유튜버 출신 복서 제이크 폴(29·미국)이 처참한 KO패의 충격을 약혼녀 유타 레이르담(27)과 '셀프 디스'로 털어냈다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘충격·눈물’ 사연이 훈훈하게 공유",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 10분) · 화제성 69",
    "tags": [
     "방금",
-    "이슈"
+    "위로",
+    "눈물",
+    "충격"
    ],
-   "publisher": "SBS 뉴스",
+   "publisher": "머니투데이",
    "outlets": [
-    "MBC 뉴스",
-    "SBS 뉴스"
+    "머니투데이"
    ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911548&plink=RSSLINK&cooper=GSTAND",
-   "published_at": "2026-12-27T22:32:12+09:00",
-   "published_ts": 1798378332000,
+   "link": "https://www.mt.co.kr/sports/2026/12/28/2026122717295553140",
+   "published_at": "2026-12-28T00:03:00+09:00",
+   "published_ts": 1798383780000,
    "is_breaking": false,
    "metrics": {
-    "spread": 58,
-    "breaking": 45,
-    "buzz": 41
+    "spread": 34,
+    "breaking": 48,
+    "buzz": 69
    },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253870_1280.jpg"
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717295553140_1.jpg"
   },
   {
-   "rank": 40,
+   "rank": 37,
    "score": 49,
    "category": "이슈",
-   "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
-   "summary": "이형일 부총리 겸 재정경제부 장관은 27일 경제현안간담회를 열고 양극화 대응 추진 방향과 관련 주요 과제를 논.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · ‘총리’ 키워드로 화제성 상승",
+   "title": "마오쩌둥 탄생일에 증손자 “시진핑 지시 충실히 이행”···청년들 “주 5일제·관료주의 타도” 구호도",
+   "summary": "지난 9월8일(현지시간) 중국 후난성 사오산시 마오쩌둥 광장에서 열린 추모 행사에서 참석자들이 마오쩌둥의 초상화를 들고 행진하고 있다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
    "reason": "확산도 58 (매체 2곳) · 속보성 41 (경과 97분) · 화제성 43",
    "tags": [
     "3시간",
-    "총리"
+    "이슈"
    ],
-   "publisher": "연합뉴스",
+   "publisher": "경향신문",
    "outlets": [
-    "머니투데이",
+    "경향신문",
     "연합뉴스"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227061700002",
-   "published_at": "2026-12-27T21:36:50+09:00",
-   "published_ts": 1798375010000,
+   "link": "https://www.khan.co.kr/article/202612272236001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-27T22:36:00+09:00",
+   "published_ts": 1798378560000,
    "is_breaking": false,
    "metrics": {
     "spread": 58,
     "breaking": 41,
     "buzz": 43
    },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122317880001300_P2.jpg"
+   "image": ""
   },
   {
-   "rank": 41,
+   "rank": 38,
    "score": 49,
    "category": "사건사고",
    "title": "유병언 일가에 참사 수습 비용 ‘구상권’…헌재 “세월호피해지원특별법 조항 합헌”",
    "summary": "세월호 참사를 수습하는 과정에서 정부가 지출한 비용을 참사 책임자에게 다시 청구할 수 있다고 정한 특별법 조항은 헌법에 어긋나지 않는다고 헌법재판소가 판단했다.27일 경향신문 취재 결과 헌재는 지난 23일…",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 188분) · 화제성 52",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 248분) · 화제성 52",
    "tags": [
     "참사",
     "재판"
@@ -1330,21 +1248,21 @@
    "image": ""
   },
   {
-   "rank": 42,
+   "rank": 39,
    "score": 49,
    "category": "사건사고",
    "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원등 4명 사망",
    "summary": "27일(현지시간) 오전 10시 15분께 네팔 북동부 바그마티주의 산악지대인 돌라카 지역에 헬기 1대가 추락.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 191분) · 화제성 51",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 251분) · 화제성 51",
    "tags": [
     "추락",
     "사망"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227059800084",
    "published_at": "2026-12-27T20:02:14+09:00",
@@ -1358,13 +1276,13 @@
    "image": "https://img.yna.co.kr/photo/etc/epa/2026/12/27/PEP20261227054201009_P2.jpg"
   },
   {
-   "rank": 43,
+   "rank": 40,
    "score": 49,
    "category": "이슈",
    "title": "권혁-유한나, 종합탁구선수권서 '세계 1위' 임종훈-신유빈 격파(종합)",
    "summary": "한국 탁구의 '젊은 피' 권혁(한국거래소)-유한나(포스코인터내셔널) 조가 '세계 1위' 임종훈(한국거래소)-신.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘1위’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 269분) · 화제성 51",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 329분) · 화제성 51",
    "tags": [
     "1위",
     "이슈"
@@ -1386,21 +1304,21 @@
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227046851007_04_i_P2.jpg"
   },
   {
-   "rank": 44,
+   "rank": 41,
    "score": 49,
    "category": "사건사고",
    "title": "'왕빈 빠진' 삼성화재 3위 도약…SOOP은 4연패 탈출(종합)",
    "summary": "남자 프로배구 삼성화재가 아시아 쿼터 왕빈의 결장 악재를 딛고 3위로 올라섰다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 59 (매체 2곳) · 속보성 33 (경과 272분) · 화제성 50",
+   "reason": "확산도 59 (매체 2곳) · 속보성 33 (경과 331분) · 화제성 50",
    "tags": [
     "화재",
     "사건사고"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227044652007",
    "published_at": "2026-12-27T18:41:55+09:00",
@@ -1414,41 +1332,13 @@
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227044652007_01_i_P2.jpg"
   },
   {
-   "rank": 45,
-   "score": 49,
-   "category": "사건사고",
-   "title": "\"네가 역장이냐\" 지하철 막차 놓치자 역무원에 화풀이…벌금 400만원",
-   "summary": "지하철 막차를 놓치자 역무원에게 폭력을 휘두르며 행패를 부린 60대 남성이 벌금형을 선고받았다. 27일 뉴스1에 따르면 부산지법 형사13단독 김부성 판사는 최근 철도안전법 위반 혐의로 기소된 A씨에게 벌금…",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 316분) · 화제성 50",
-   "tags": [
-    "폭력",
-    "기소"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이",
-    "연합뉴스TV"
-   ],
-   "link": "https://www.mt.co.kr/society/2026/12/27/2026122717465261122",
-   "published_at": "2026-12-27T17:57:50+09:00",
-   "published_ts": 1798361870000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 58,
-    "breaking": 33,
-    "buzz": 50
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717465261122_1.jpg"
-  },
-  {
-   "rank": 46,
+   "rank": 42,
    "score": 49,
    "category": "이슈",
    "title": "조희대 대법원장 탄핵심판 오는 29일 첫 변론준비기일…쟁점은",
    "summary": "조희대 대법원장 탄핵심판의 첫 변론준비기일이 이번주 열린다. 전·현직 대법관들의 증인 채택 여부를 두고 국회 측과 조 대법원장 측 입장이 치열하게 부딪힐 전망이다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘법원·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 422분) · 화제성 53",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 482분) · 화제성 53",
    "tags": [
     "법원",
     "이슈"
@@ -1470,20 +1360,131 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122715401097803_1.jpg"
   },
   {
+   "rank": 43,
+   "score": 48,
+   "category": "이슈",
+   "title": "젤렌스키 \"우크라산 미사일로 러시아 본토 첫 타격\"",
+   "summary": "젤렌스키 대통령은 오늘 엑스에 \"처음으로 우크라이나 장병들이 오로지 우크라이나 자체 미사일·탄도 능력만으로 러시아 영토의 표적을 성공적으로 타격했다\"고 썼습니다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 41 (경과 60분) · 화제성 42",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스",
+    "KBS 뉴스"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911560&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T23:12:58+09:00",
+   "published_ts": 1798380778000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 41,
+    "buzz": 42
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253873_1280.jpg"
+  },
+  {
+   "rank": 44,
+   "score": 48,
+   "category": "이슈",
+   "title": "신안 목조주택서 불…1시간 50분 만에 진화",
+   "summary": "오늘 오후 5시 반쯤 전남광주 신안군 암태면에 있는 단층 목조주택에서 화재가 발생했습니다. 불은 주택과 주거용으로 개조한 컨테이너를 모두 태우고 저녁 7시 20분쯤 소방 당국에 의해 꺼졌습니다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 41 (경과 101분) · 화제성 41",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911548&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T22:32:12+09:00",
+   "published_ts": 1798378332000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 41,
+    "buzz": 41
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253870_1280.jpg"
+  },
+  {
+   "rank": 45,
+   "score": 48,
+   "category": "이슈",
+   "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+   "summary": "이형일 부총리 겸 재정경제부 장관은 27일 경제현안간담회를 열고 양극화 대응 추진 방향과 관련 주요 과제를 논.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘총리’ 키워드로 화제성 상승",
+   "reason": "확산도 58 (매체 2곳) · 속보성 37 (경과 157분) · 화제성 43",
+   "tags": [
+    "3시간",
+    "총리"
+   ],
+   "publisher": "연합뉴스",
+   "outlets": [
+    "머니투데이",
+    "연합뉴스"
+   ],
+   "link": "https://www.yna.co.kr/view/AKR20261227061700002",
+   "published_at": "2026-12-27T21:36:50+09:00",
+   "published_ts": 1798375010000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 37,
+    "buzz": 43
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122317880001300_P2.jpg"
+  },
+  {
+   "rank": 46,
+   "score": 48,
+   "category": "이슈",
+   "title": "김민수 3경기 연속골…12월 '골폭풍'",
+   "summary": "스코틀랜드에서 뛰는 스무 살 기대주, 김민수 선수가 3경기 연속 골을 터뜨렸습니다. 최근 5경기에서 4골을 몰아치며 뜨거운 12월을 보내고 있습니다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 210분) · 화제성 46",
+   "tags": [
+    "화제"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스",
+    "한겨레"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911439&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T20:43:16+09:00",
+   "published_ts": 1798371796000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 33,
+    "buzz": 46
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253850_1280.jpg"
+  },
+  {
    "rank": 47,
    "score": 48,
    "category": "이슈",
    "title": "\"영국 항공편 2천편, GPS 허위정보 수신 피해…러시아발 의심\"",
    "summary": "올해 영국 민항사의 항공편 최소 2천 편이 러시아가 배후에 있는 것으로 의심되는 위치정보시스템(GPS) 신호.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 180분) · 화제성 46",
+   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 240분) · 화제성 46",
    "tags": [
     "화제"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227060100085",
    "published_at": "2026-12-27T20:13:39+09:00",
@@ -1499,47 +1500,75 @@
   {
    "rank": 48,
    "score": 48,
-   "category": "이슈",
-   "title": "[WKBL 리뷰] '박지수 트리플더블급 활약' KB, 신한은행 꺾고 단독선두 도약…델라로사와 화제의 맞대결 박지수 완승, '사쿠라 역대급 버저비터'에도 신한은행 연패",
-   "summary": "[스포츠조선 최만식 기자] 여자 프로농구 단독 선두가 걸린 빅매치에서 청주 KB스타즈가 먼저 웃었다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘역대급·화제’ 키워드로 화제성 상승",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 205분) · 화제성 47",
+   "category": "사건사고",
+   "title": "\"네가 역장이냐\" 지하철 막차 놓치자 역무원에 화풀이…벌금 400만원",
+   "summary": "지하철 막차를 놓치자 역무원에게 폭력을 휘두르며 행패를 부린 60대 남성이 벌금형을 선고받았다. 27일 뉴스1에 따르면 부산지법 형사13단독 김부성 판사는 최근 철도안전법 위반 혐의로 기소된 A씨에게 벌금…",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 376분) · 화제성 50",
    "tags": [
-    "역대급",
-    "이슈"
+    "폭력",
+    "기소"
    ],
-   "publisher": "조선일보",
+   "publisher": "머니투데이",
    "outlets": [
-    "조선일보",
-    "SBS 뉴스"
+    "머니투데이",
+    "연합뉴스TV"
    ],
-   "link": "https://www.chosun.com/sports/basketball/2026/12/27/GM2GIMZZGEZDGOJZHEZTKNRSHA/",
-   "published_at": "2026-12-27T19:48:28+09:00",
-   "published_ts": 1798368508000,
+   "link": "https://www.mt.co.kr/society/2026/12/27/2026122717465261122",
+   "published_at": "2026-12-27T17:57:50+09:00",
+   "published_ts": 1798361870000,
    "is_breaking": false,
    "metrics": {
     "spread": 58,
-    "breaking": 33,
-    "buzz": 47
+    "breaking": 29,
+    "buzz": 50
    },
-   "image": "https://www.chosun.com/resizer/v2/G4ZGEMJRMRQTEMTCGY4DMMDDHA.jpg?auth=746c34201c6fd9bc4282c3c6c8914ea2072c597ac2b738b58c8e7baa0624aa63&smart=true&width=700&height=1050"
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717465261122_1.jpg"
   },
   {
    "rank": 49,
    "score": 48,
    "category": "이슈",
+   "title": "\"세차장에 차 두고 가라고?\"…과기정통부, 답답했던 '모두의 AI' 개선 나섰다",
+   "summary": "과학기술정보통신부가 이용자 피드백을 반영해 '모두의 AI'(모두아이) 완성도와 사용성을 높이고 있다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘AI’ 키워드로 화제성 상승",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 484분) · 화제성 52",
+   "tags": [
+    "AI",
+    "이슈"
+   ],
+   "publisher": "머니투데이",
+   "outlets": [
+    "머니투데이",
+    "연합뉴스"
+   ],
+   "link": "https://www.mt.co.kr/tech/2026/12/27/2026122715412851964",
+   "published_at": "2026-12-27T16:09:30+09:00",
+   "published_ts": 1798355370000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 29,
+    "buzz": 52
+   },
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122715412851964_1.jpg"
+  },
+  {
+   "rank": 50,
+   "score": 47,
+   "category": "이슈",
    "title": "여자농구 KB, 공동 1위 대결서 신한은행 꺾고 시즌 10승 선착",
    "summary": "여자프로농구 청주 KB가 공동 1위 팀 간의 맞대결에서 인천 신한은행을 제압하고 단독 선두를 탈환했다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · ‘1위’ 키워드로 화제성 상승",
-   "reason": "확산도 59 (매체 2곳) · 속보성 33 (경과 313분) · 화제성 46",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘1위’ 키워드로 화제성 상승",
+   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 373분) · 화제성 46",
    "tags": [
     "1위",
     "이슈"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "연합뉴스",
-    "SBS 뉴스"
+    "SBS 뉴스",
+    "연합뉴스"
    ],
    "link": "https://www.yna.co.kr/view/AKR20261227052700007",
    "published_at": "2026-12-27T18:00:19+09:00",
@@ -1547,47 +1576,47 @@
    "is_breaking": false,
    "metrics": {
     "spread": 59,
-    "breaking": 33,
+    "breaking": 29,
     "buzz": 46
    },
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227052700007_01_i_P2.jpg"
   },
   {
-   "rank": 50,
-   "score": 48,
-   "category": "사건사고",
-   "title": "암 환자 10명 중 7명 5년 이상 산다…사망률 선진국 중 최저",
-   "summary": "최근 5년간 국내에서 암을 진단받은 환자 10명 중 7명 이상이 5년 이상 생존하는 것으로 나타났다. 국내 암.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 673분) · 화제성 51",
+   "rank": 51,
+   "score": 47,
+   "category": "이슈",
+   "title": "'曺 탄핵 반대표' 곽상언 \"지금이라도 탄핵소추 취소해야\"",
+   "summary": "더불어민주당 곽상언 의원은 27일 자당이 당론으로 추진해 국회에서 의결된 조희대 대법원장 탄핵소추를 취소할 것.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 410분) · 화제성 48",
    "tags": [
-    "사망",
-    "사건사고"
+    "탄핵",
+    "이슈"
    ],
    "publisher": "연합뉴스",
    "outlets": [
-    "KBS 뉴스",
+    "SBS 뉴스",
     "연합뉴스"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261224151000530",
-   "published_at": "2026-12-27T12:00:08+09:00",
-   "published_ts": 1798340408000,
+   "link": "https://www.yna.co.kr/view/AKR20261227049500001",
+   "published_at": "2026-12-27T17:23:26+09:00",
+   "published_ts": 1798359806000,
    "is_breaking": false,
    "metrics": {
-    "spread": 59,
+    "spread": 58,
     "breaking": 29,
-    "buzz": 51
+    "buzz": 48
    },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2025/02/03/PYH2025020306200001300_P2.jpg"
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707810001300_P2.jpg"
   },
   {
-   "rank": 51,
+   "rank": 52,
    "score": 47,
    "category": "이슈",
    "title": "한은 \"내년 기준금리, 물가·성장·금융 상황 종합해 결정\"",
    "summary": "한국은행은 내년에도 물가상승률이 상당 기간 목표 수준을 웃돌고 경제 성장세는 견조한 흐름을 이어갈 것으로 내다봤다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · ‘금리’ 키워드로 화제성 상승",
-   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 476분) · 화제성 48",
+   "reason": "확산도 59 (매체 2곳) · 속보성 29 (경과 535분) · 화제성 48",
    "tags": [
     "금리",
     "이슈"
@@ -1609,13 +1638,13 @@
    "image": ""
   },
   {
-   "rank": 52,
+   "rank": 53,
    "score": 47,
    "category": "이슈",
    "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
    "summary": "1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’ — 관련 보도가 이어지고 있다.",
    "viral_point": "단독 보도로 시작된 화제 · 속보로 번지는 중 · 확인·검색 수요가 몰리는 생활 정보",
-   "reason": "확산도 34 (매체 1곳) · 속보성 72 (경과 1572분, 속보) · 화제성 43",
+   "reason": "확산도 34 (매체 1곳) · 속보성 72 (경과 1632분, 속보) · 화제성 43",
    "tags": [
     "속보",
     "이슈"
@@ -1636,67 +1665,13 @@
    "image": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.298f80fc111a4ff89df03a07be445c21_R.jpg"
   },
   {
-   "rank": 53,
-   "score": 46,
-   "category": "이슈",
-   "title": "[현장분석] 마레이없는 LG, 소노는 천적 DNA도 있었다! 이정현+오브라이언트 48점 합작, LG 80-66 완파",
-   "summary": "[창원=스포츠조선 류동혁 기자] 대형 변수가 예고된 경기였다. 창원 LG 시스템의 핵심 아셈 마레이가 결장했다. 지난 21일 부산 KCC전 4쿼터 골밑 몸싸움 과정에서 오른쪽 눈을 다쳤다.",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 211분) · 화제성 41",
-   "tags": [
-    "화제"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보",
-    "연합뉴스"
-   ],
-   "link": "https://www.chosun.com/sports/basketball/2026/12/27/MZSDQYZVGE4WEYJXG4YGKZLCGQ/",
-   "published_at": "2026-12-27T19:42:44+09:00",
-   "published_ts": 1798368164000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 58,
-    "breaking": 33,
-    "buzz": 41
-   },
-   "image": "https://www.chosun.com/resizer/v2/GM4GCYJZGFRWMZLFHBTGIOJRG4.jpg?auth=a60b7db472217b709a5950b715f798901be49316777a56d00655d072a628de48&smart=true&width=700&height=466"
-  },
-  {
    "rank": 54,
-   "score": 46,
-   "category": "이슈",
-   "title": "도보투쟁 나흘 차 장동혁 \"중고생들이 나서…의무는 어른들에 있다\"",
-   "summary": "[the300]\"바뀌지 않는 李대통령·민주당, 국민 손으로 끌어내리는 수밖에\" 도보 투쟁 비판론에 \"한 걸음도 함께 걷지 않는 당신들은 뭘 하고 있나\" 조희대 대법원장 탄핵소추안 기각을 촉구하며 나흘째 도보 투쟁에…",
-   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 33 (경과 338분) · 화제성 42",
-   "tags": [
-    "화제"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이",
-    "SBS 뉴스"
-   ],
-   "link": "https://www.mt.co.kr/politics/2026/12/27/2026122717092534732",
-   "published_at": "2026-12-27T17:35:29+09:00",
-   "published_ts": 1798360529000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 58,
-    "breaking": 33,
-    "buzz": 42
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717092534732_1.jpg"
-  },
-  {
-   "rank": 55,
    "score": 46,
    "category": "이슈",
    "title": "'대설주의보' 인천시 비상근무 1단계…600여명 상황근무",
    "summary": "인천시는 많은 눈이 예보된 27일 비상근무 1단계에 돌입했다고 밝혔다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 372분) · 화제성 46",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 432분) · 화제성 46",
    "tags": [
     "화제"
    ],
@@ -1717,13 +1692,13 @@
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227047400065_01_i_P2.jpg"
   },
   {
-   "rank": 56,
+   "rank": 55,
    "score": 46,
    "category": "사건사고",
    "title": "인천 청천동 사거리서 차량 3대 충돌…4명 부상",
    "summary": "27일 낮 12시 49분께 인천시 부평구 청천동의 효성굴다리 사거리에서 스포츠유틸리티차(SUV) 차량과 승용차.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 530분) · 화제성 45",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 590분) · 화제성 45",
    "tags": [
     "충돌",
     "부상"
@@ -1745,69 +1720,40 @@
    "image": "https://img.yna.co.kr/photo/cms/2026/10/20/03/PCM20261020000003990_P2.jpg"
   },
   {
+   "rank": 56,
+   "score": 45,
+   "category": "이슈",
+   "title": "도보투쟁 나흘 차 장동혁 \"중고생들이 나서…의무는 어른들에 있다\"",
+   "summary": "[the300]\"바뀌지 않는 李대통령·민주당, 국민 손으로 끌어내리는 수밖에\" 도보 투쟁 비판론에 \"한 걸음도 함께 걷지 않는 당신들은 뭘 하고 있나\" 조희대 대법원장 탄핵소추안 기각을 촉구하며 나흘째 도보 투쟁에…",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 398분) · 화제성 42",
+   "tags": [
+    "화제"
+   ],
+   "publisher": "머니투데이",
+   "outlets": [
+    "머니투데이",
+    "SBS 뉴스"
+   ],
+   "link": "https://www.mt.co.kr/politics/2026/12/27/2026122717092534732",
+   "published_at": "2026-12-27T17:35:29+09:00",
+   "published_ts": 1798360529000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 29,
+    "buzz": 42
+   },
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717092534732_1.jpg"
+  },
+  {
    "rank": 57,
-   "score": 45,
-   "category": "얼탱없음",
-   "title": "\"충격\" 발로 얼굴 가격→퉁퉁 부은 '피멍'…국가대표 백승호 아찔 부상 위험, '엄지손가락' 들고 '괜찮다' 안심",
-   "summary": "[스포츠조선 김가을 기자]국가대표 미드필더 백승호(버밍엄 시티)가 아찔한 상황과 마주했다. 크리스 데이비스 감독이 이끄는 버밍엄 시티는 27일(이하 한국시각) 영국 블랙번의 이우드 파크에서 열린 블랙번 로버스와의…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘충격’ 장면에 어이없다는 반응",
-   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 19분) · 화제성 56",
-   "tags": [
-    "방금",
-    "충격",
-    "아찔"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/sports/world-football/2026/12/27/MY3GGNRXMJTGMMJVGRSDQMZWGA/",
-   "published_at": "2026-12-27T22:54:00+09:00",
-   "published_ts": 1798379640000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 48,
-    "buzz": 56
-   },
-   "image": "https://www.chosun.com/resizer/v2/MMZWINJRHA2WKZRRGFRTQMZYMM.jpg?auth=124c9df4723c17bead09dc6ada6177300abdb206e4430b848fb076d6ba9b4993&smart=true&width=430&height=576"
-  },
-  {
-   "rank": 58,
-   "score": 45,
-   "category": "얼탱없음",
-   "title": "주진우, 전광훈 집회서 “여러분이 대학생 깨워” 황당 주장",
-   "summary": "주진우 국민의힘 의원이 전광훈 사랑제일교회 목사의 광화문 집회 참가자들을 “여러분들이 청년과 대학생들을 깨웠다”고 추켜세워 논란이 예상된다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘황당·논란’ 장면에 어이없다는 반응",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 122분) · 화제성 67",
-   "tags": [
-    "3시간",
-    "황당",
-    "논란"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293842.html",
-   "published_at": "2026-12-27T21:11:00+09:00",
-   "published_ts": 1798373460000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 67
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/original/2026/1227/20261227501752.webp"
-  },
-  {
-   "rank": 59,
    "score": 45,
    "category": "이슈",
    "title": "‘르브론 부자’ NBA 첫 맞대결…“말로 표현할 수 없을 정도로 기뻐”",
    "summary": "성탄절에 미국프로농구(NBA) 최초의 부자 맞대결이 펼쳐졌다. 크리스마스 선물 같은 이 장면의 주인공은 르브론 제임스(41·필라델피아 세븐티식서스)와 그의 장남 브로니 제임스(22·LA 레이커스)다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 520분) · 화제성 42",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 580분) · 화제성 42",
    "tags": [
     "화제"
    ],
@@ -1828,42 +1774,151 @@
    "image": "https://flexible.img.hani.co.kr/flexible/normal/750/456/imgdb/original/2026/1227/20261227500826.webp"
   },
   {
-   "rank": 60,
+   "rank": 58,
    "score": 45,
    "category": "이슈",
-   "title": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
-   "summary": "소방관 중 처음으로 희귀암인 혈관육종을 공무상 재해로 인정받은 김영국 씨가 8년간의 투병 끝에 숨졌다.",
+   "title": "서울~홍성 41분, 2035년 서해안 고속철 개통",
+   "summary": "이르면 2035년부터 충남 서해안과 전북 군산 등 그동안 고속철도 교통망에서 소외됐던 지역에도 KTX가 운행될 전망이다.",
    "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 537분) · 화제성 41",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 660분) · 화제성 41",
    "tags": [
     "화제"
    ],
-   "publisher": "연합뉴스",
+   "publisher": "조선일보",
    "outlets": [
-    "연합뉴스",
-    "연합뉴스TV"
+    "조선일보",
+    "SBS 뉴스"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227034600065",
-   "published_at": "2026-12-27T14:16:45+09:00",
-   "published_ts": 1798348605000,
+   "link": "https://www.chosun.com/national/transport-environment/2026/12/27/ICAP43MZU5CXLAW4SP4JOBM7W4/",
+   "published_at": "2026-12-27T13:13:15+09:00",
+   "published_ts": 1798344795000,
    "is_breaking": false,
    "metrics": {
     "spread": 58,
     "breaking": 29,
     "buzz": 41
    },
-   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227034600065_01_i_P2.jpg"
+   "image": "https://www.chosun.com/resizer/v2/ZDNX74T5E5AO5OFO4BCK2YPVIM.png?auth=c2eba000b7e98fcfeef334b1e21360ffe6ae7d269b56e5809afb4eea99ff8dd2&smart=true&width=623&height=858"
+  },
+  {
+   "rank": 59,
+   "score": 44,
+   "category": "얼탱없음",
+   "title": "주진우, 전광훈 집회서 “여러분이 대학생 깨워” 황당 주장",
+   "summary": "주진우 국민의힘 의원이 전광훈 사랑제일교회 목사의 광화문 집회 참가자들을 “여러분들이 청년과 대학생들을 깨웠다”고 추켜세워 논란이 예상된다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘황당·논란’ 장면에 어이없다는 반응",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 182분) · 화제성 67",
+   "tags": [
+    "황당",
+    "논란"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293842.html",
+   "published_at": "2026-12-27T21:11:00+09:00",
+   "published_ts": 1798373460000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 33,
+    "buzz": 67
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/original/2026/1227/20261227501752.webp"
+  },
+  {
+   "rank": 60,
+   "score": 44,
+   "category": "이슈",
+   "title": "中 대학들 고구려·발해 연구소 잇따라 개설",
+   "summary": "중국 지린성 연변대와 랴오닝성 다롄민족대가 이달 잇따라 고구려·발해 전문 연구 기관의 현판식을 열었다고 홍콩 사우스차이나모닝포스트(SCMP)가 26일 보도했다.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 오늘 낮부터 이어진 관심 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 29 (경과 557분) · 화제성 37",
+   "tags": [
+    "화제"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보",
+    "KBS 뉴스"
+   ],
+   "link": "https://www.chosun.com/international/international_general/2026/12/27/HYO7IICCUZFP7DUWLWK6OEGE6Q/",
+   "published_at": "2026-12-27T14:55:55+09:00",
+   "published_ts": 1798350955000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 29,
+    "buzz": 37
+   },
+   "image": "https://www.chosun.com/resizer/v2/A7Y72WNNRBDIFEDA4AM43LGZOY.jpg?auth=21d09df1a04c599c6324b72a6a8c32e56a887ffbd88112ac3035ea0a53c46414&smart=true&width=1024&height=682"
   },
   {
    "rank": 61,
-   "score": 44,
+   "score": 43,
+   "category": "이슈",
+   "title": "허경환 먼저 대시했다!..\"♥예비신부 모임에서 첫 만남\" 러브스토리 '최초공개'",
+   "summary": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 예비신부와의 첫 만남부터 연애 스토리까지 공개하며 사랑꾼 면모를 드러냈다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는 결혼을 앞둔 허경환이…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘최초’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 10분) · 화제성 50",
+   "tags": [
+    "방금",
+    "최초"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GFRWEOBXGAZGKNZZGU2TAMDEHA/",
+   "published_at": "2026-12-28T00:03:00+09:00",
+   "published_ts": 1798383780000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 48,
+    "buzz": 50
+   },
+   "image": "https://www.chosun.com/resizer/v2/GRRGCNZTHA2DCMLDMQZGCOJZMY.png?auth=a5bd712f782686dddcbcc0fc422262227f208d767cdcb88f5a4435216e7b9d16&smart=true&width=650&height=444"
+  },
+  {
+   "rank": 62,
+   "score": 43,
+   "category": "얼탱없음",
+   "title": "\"충격\" 발로 얼굴 가격→퉁퉁 부은 '피멍'…국가대표 백승호 아찔 부상 위험, '엄지손가락' 들고 '괜찮다' 안심",
+   "summary": "[스포츠조선 김가을 기자]국가대표 미드필더 백승호(버밍엄 시티)가 아찔한 상황과 마주했다. 크리스 데이비스 감독이 이끄는 버밍엄 시티는 27일(이하 한국시각) 영국 블랙번의 이우드 파크에서 열린 블랙번 로버스와의…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘충격’ 장면에 어이없다는 반응",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 79분) · 화제성 56",
+   "tags": [
+    "3시간",
+    "충격",
+    "아찔"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/sports/world-football/2026/12/27/MY3GGNRXMJTGMMJVGRSDQMZWGA/",
+   "published_at": "2026-12-27T22:54:00+09:00",
+   "published_ts": 1798379640000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 56
+   },
+   "image": "https://www.chosun.com/resizer/v2/AF4KCB4J5FEELI2UES5LY6VKBY.jpg?auth=e5cf0a8994a5c71319621a7119db65276f354dedb27333eafa092970a380e221&smart=true&width=430&height=242"
+  },
+  {
+   "rank": 63,
+   "score": 43,
    "category": "사건사고",
    "title": "[단독] '둔덕·조류' 다 빠져…참사 2주기 '반쪽' 보고서",
    "summary": "오는 29일은 무안공항 여객기 참사 2주기입니다. 곧 사고조사위원회의 보고서가 나올 예정인데, 여기에 정작 핵심 쟁점들은 빠진 사실이 확인됐습니다.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 41분) · 화제성 56",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 101분) · 화제성 56",
    "tags": [
-    "방금",
+    "3시간",
     "사고",
     "참사"
    ],
@@ -1877,76 +1932,129 @@
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 45,
+    "breaking": 41,
     "buzz": 56
    },
    "image": "https://img.sbs.co.kr/newimg/news/20261227/202253827_1280.jpg"
   },
   {
-   "rank": 62,
+   "rank": 64,
    "score": 43,
-   "category": "감동",
-   "title": "김나영, 유튜브 수익금 '1억 원' 또 기부…\"깜깜한 밤의 터널 지나는 분들께 위로되길\" ('노필터티비')",
-   "summary": "[OSEN=박근희 기자] 방송인 김나영이 유튜브 수익금 1억 원을 기부하며 한부모 여성가장들을 향한 진심 어린 위로를 전했다.27일 유튜브 채널 ‘김나영의 nofilterTV(노필터티비)’에는 ‘먹고 사랑하는…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 훈훈함으로 공유되는 사연",
-   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 13분) · 화제성 50",
+   "category": "이슈",
+   "title": "이라크 친이란 무장조직, 바그다드 미국 대사관 위협…긴장 고조",
+   "summary": "이라크 내 친이란 무장조직 카타이브 헤즈볼라가 바그다드 주재 미국 대사관을 공개 위협하면서 긴장이 고.",
+   "viral_point": "2개 매체가 함께 다룬 사안 · 하루 종일 회자된 사안 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 58 (매체 2곳) · 속보성 25 (경과 1370분) · 화제성 37",
+   "tags": [
+    "화제"
+   ],
+   "publisher": "KBS 뉴스",
+   "outlets": [
+    "KBS 뉴스",
+    "MBC 뉴스"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748941&ref=A",
+   "published_at": "2026-12-27T01:23:00+09:00",
+   "published_ts": 1798302180000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 58,
+    "breaking": 25,
+    "buzz": 37
+   },
+   "image": "http://news.kbs.co.kr/data/news/2026/12/27/20261227_Pl0nMI.jpg"
+  },
+  {
+   "rank": 65,
+   "score": 42,
+   "category": "사건사고",
+   "title": "고은아, 1400만 원 시술 효과였나…잡티 없는 피부에 '동안 미모 폭발'",
+   "summary": "[OSEN=박근희 기자] 배우 고은아가 잡티 없는 깨끗한 피부와 동안 미모를 뽐내며 시선을 사로잡았다.27일 고은아는 자신의 SNS에 “세상세상 사랑받는중”이라는 글과 함께 한 장의 사진을 게재했다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 36분) · 화제성 50",
    "tags": [
     "방금",
-    "기부",
-    "위로"
+    "폭발"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GM3GCMJTMVSTOMRWHFRWCYLCGE/",
-   "published_at": "2026-12-27T23:00:00+09:00",
-   "published_ts": 1798380000000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 48,
-    "buzz": 50
-   },
-   "image": "https://www.chosun.com/resizer/v2/G42TMZJXMIZGCMJVG44TMNDCMY.png?auth=21161a2450f83e5afe69074c5130735ad8740d5b87a8a269cdd59da6809e838e&smart=true&width=650&height=372"
-  },
-  {
-   "rank": 63,
-   "score": 43,
-   "category": "이슈",
-   "title": "HRCap, AI 채용 美 특허 획득…\"서류 검토 97.5% 단축\"",
-   "summary": "매니지 HR 12월호 표지 장식…임원 서치·HR 컨설팅·HR AI 솔루션 등 3개 부문 '톱10' 글로벌 HR 인텔리전스 기업 HRCap이 자체 개발한 HR 인공지능(AI) 엔진이 미국 특허를 따냈다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 34분) · 화제성 52",
-   "tags": [
-    "방금",
-    "AI"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이"
-   ],
-   "link": "https://www.mt.co.kr/world/2026/12/27/2026122722292550094",
-   "published_at": "2026-12-27T22:39:03+09:00",
-   "published_ts": 1798378743000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GQ2TGM3GME4TAZRSMRSGMZRSGQ/",
+   "published_at": "2026-12-27T23:37:00+09:00",
+   "published_ts": 1798382220000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
-    "buzz": 52
+    "buzz": 50
    },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122722292550094_1.jpg"
+   "image": "https://www.chosun.com/resizer/v2/G5QWCN3FMRQTMZDFGY4DSYLGGU.jpg?auth=299c10e3b563c0f497fad20aca1a7f43aa2f70158f2c73dbc1eed1d25d101096&smart=true&width=530&height=942"
   },
   {
-   "rank": 64,
-   "score": 43,
+   "rank": 66,
+   "score": 42,
+   "category": "이슈",
+   "title": "\"애쓰는 모습 안쓰러워\"..김지영, 부부싸움 중 ♥남편 태도 논란 입 열었다[Oh!쎈 이슈]",
+   "summary": "[OSEN=선미경 기자] ‘하트시그널4’ 출신 김지영이 남편 윤수영과 여행 중 부부싸움을 한 에피소드를 공개했다가 의도치 않은 논란에 휩싸인 가운데, 직접 입장을 밝히고 해명에 나섰다.김지영은 지난 21일 자신의…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘논란’ 키워드로 화제성 상승",
+   "reason": "확산도 35 (매체 1곳) · 속보성 45 (경과 37분) · 화제성 50",
+   "tags": [
+    "방금",
+    "논란"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HA4GIZDEGZSGKZLEMQ4TIYTDGU/",
+   "published_at": "2026-12-27T23:36:00+09:00",
+   "published_ts": 1798382160000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 35,
+    "breaking": 45,
+    "buzz": 50
+   },
+   "image": "https://www.chosun.com/resizer/v2/GQYTGZRUGU2WEMZSHBQWEOLFGY.jpg?auth=9f46ae16fa7bc8b4dd8b2afc714214b66015831e78b933f1e5c219e17f97981c&smart=true&width=530&height=709"
+  },
+  {
+   "rank": 67,
+   "score": 42,
+   "category": "이슈",
+   "title": "올해 뭐 했지? 싶었는데 “꽤 열심히 살았네~”…데이터로 만난 나의 1년",
+   "summary": "“별다른 성취 없이 한해를 보냈다고 생각했는데, 유튜브 ‘리캡’을 보니까 나름대로 열심히 살았더라고요.” 올여름까지 취업준비생으로 지낸 김예원(26)씨는 지난 9월에야 직장을 구한 탓에 올해를 남은 추억 없는…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 43분) · 화제성 50",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/society/society_general/1293874.html",
+   "published_at": "2026-12-27T23:30:00+09:00",
+   "published_ts": 1798381800000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 45,
+    "buzz": 50
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/588/1044/imgdb/original/2026/1227/20261227502051.webp"
+  },
+  {
+   "rank": 68,
+   "score": 42,
    "category": "이슈",
    "title": "'와 미쳤다!' 음바페+홀란 조합 가능하다고?' 레알 마드리드, '인종차별 논란' 비니시우스 대체선수로 홀란 영입 검토",
    "summary": "[OSEN=서정환 기자] 맨체스터 시티의 '괴물 공격수' 엘링 홀란(26)이 레알 마드리드 유니폼을 입을까.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 47분) · 화제성 54",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 107분) · 화제성 54",
    "tags": [
-    "방금",
+    "3시간",
     "논란"
    ],
    "publisher": "조선일보",
@@ -1959,154 +2067,19 @@
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 45,
+    "breaking": 41,
     "buzz": 54
    },
    "image": "https://www.chosun.com/resizer/v2/GM4DMYZRGEZWKYJXG44GGOJWGA.jpg?auth=c2173f2d1d7d2f693df6cba70062a66604b41f2689be462a294f747d884d493d&smart=true&width=594&height=431"
   },
   {
-   "rank": 65,
-   "score": 43,
-   "category": "이슈",
-   "title": "최강 아시아쿼터?‥'WKBL은 내가 최고'",
-   "summary": "여자농구에선 KB 박지수 선수가 신한은행 아시아쿼터 델라로사 선수와 골밑 대결에서 압승을 거두면서 팀의 리그 단독 선두 등극을 이끌었습니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고·최고’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 160분) · 화제성 59",
-   "tags": [
-    "3시간",
-    "최고"
-   ],
-   "publisher": "MBC 뉴스",
-   "outlets": [
-    "MBC 뉴스"
-   ],
-   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003447_37004.html",
-   "published_at": "2026-12-27T20:33:11+09:00",
-   "published_ts": 1798371191000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 59
-   },
-   "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_203213_1_16_Large.jpg"
-  },
-  {
-   "rank": 66,
-   "score": 43,
-   "category": "이슈",
-   "title": "‘100일의 거짓말’ 보며 눈물... 일본인들도 “최고 드라마” 극찬",
-   "summary": "일제 강점기 독립 운동 이야기를 다룬 드라마 ‘100일의 거짓말’에 일본인들의 호평이 쏟아지고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘눈물·최고’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 699분) · 화제성 67",
-   "tags": [
-    "눈물",
-    "이슈"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/international/international_general/2026/12/27/JXP27NQXGNCFRMUXKTFUMAKXNY/",
-   "published_at": "2026-12-27T11:34:31+09:00",
-   "published_ts": 1798338871000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 29,
-    "buzz": 67
-   },
-   "image": "https://www.chosun.com/resizer/v2/6ODX3XNUUZBOPMBFPYQQ5ZADFU.jpeg?auth=92ce6dc8e0275d9f0b53bb8aff526452a7d4bd05df60affaa21de1b66f206b51&smart=true&width=1287&height=724"
-  },
-  {
-   "rank": 67,
-   "score": 42,
-   "category": "이슈",
-   "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
-   "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학생들의 대규모 집회 이후 몸을 낮췄던 더불어민주당이 탄핵의 정당성을 부각하는 여론전을 재개하는 양상이다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 35 (매체 1곳) · 속보성 45 (경과 58분) · 화제성 48",
-   "tags": [
-    "방금",
-    "탄핵"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293869.html",
-   "published_at": "2026-12-27T22:15:00+09:00",
-   "published_ts": 1798377300000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 35,
-    "breaking": 45,
-    "buzz": 48
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/900/600/imgdb/original/2026/1227/20261227501896.webp"
-  },
-  {
-   "rank": 68,
-   "score": 42,
-   "category": "이슈",
-   "title": "미용사 된 이지현, '주 1일 근무' 논란 입 열었다..\"몸 부서져라 일해\"[Oh!쎈 이슈]",
-   "summary": "[OSEN=선미경 기자] 미용사가 된 그룹 쥬얼리 출신 이지현이 일주일에 하루만 근무한다는 오해를 직접 해명했다.이지현은 27일 자신의 SNS에 “홈페이지에 내용이 잘못 기재된 거예요”라면서 직접 해명글을…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 75분) · 화제성 54",
-   "tags": [
-    "3시간",
-    "논란"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/ME2DGYJYGNRDMOBSGBRWKZTBGA/",
-   "published_at": "2026-12-27T21:58:00+09:00",
-   "published_ts": 1798376280000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 54
-   },
-   "image": "https://www.chosun.com/resizer/v2/MJTDAMBXGZSWCNZVMRSDON3FMU.jpg?auth=901428779dea6f9d38ac8b44d5f0184efd90dd0d689bbbc3bca5979decf1de74&smart=true&width=530&height=713"
-  },
-  {
    "rank": 69,
-   "score": 42,
-   "category": "이슈",
-   "title": "[단독] '부대장 가면' 쓰고 코스프레…\"자괴감\" 공군 발칵",
-   "summary": "SBS는 최근 공군 핵심 전력인 F-35A 스텔스 전투기를 운용하는 한 공군 부대에서 황당한 행사가 열렸단 제보를 받았습니다. 부대장의 제안으로 '코스프레' 행사가 열렸단 겁니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘황당·발칵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 169분) · 화제성 58",
-   "tags": [
-    "3시간",
-    "황당"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911428&plink=TOPLINE&cooper=SBSNEWSMAIN",
-   "published_at": "2026-12-27T20:24:40+09:00",
-   "published_ts": 1798370680000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 58
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253828_1280.jpg"
-  },
-  {
-   "rank": 70,
    "score": 42,
    "category": "이슈",
    "title": "반도체에만 머무는 ‘온기’…제조업 62%가 “수비 경영”",
    "summary": "2027 제조업 기상도내년 1분기 BSI, 전 분기보다 ↓…반도체 기대감은 역대 최고내년 1분기 반도체 업종의 경기 기대감이 역대 최고치로 올라섰지만 제조업 전반의 체감경기 전망은 다시 나빠졌다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고·반도체’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 204분) · 화제성 60",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 264분) · 화제성 60",
    "tags": [
     "최고",
     "이슈"
@@ -2127,13 +2100,13 @@
    "image": ""
   },
   {
-   "rank": 71,
+   "rank": 70,
    "score": 42,
    "category": "이슈",
    "title": "'8위→2위→9위' 한화의 충격 행보, '최악의 1년 보낸' 김서현-문동주-정우주... 'IF 3요소'가 바꿔놓을 이글스 마운드",
    "summary": "오랜 하위권의 늪에서 벗어나고자 했던 한화 이글스의 2025년은 찬란히 빛났다. 자유계약선수(FA) 시장에서 쓴 돈이 드디어 빛을 발하는 듯 했고 외국인 투수들의 활약에 힘입어 19년 만에 한국시리즈로 향했다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘충격·최악’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 402분) · 화제성 64",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 462분) · 화제성 64",
    "tags": [
     "충격",
     "이슈"
@@ -2154,13 +2127,13 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122715101437444_1.jpg"
   },
   {
-   "rank": 72,
+   "rank": 71,
    "score": 42,
    "category": "이슈",
    "title": "\"최대한 일하고 싶다\" 李대통령, 주말 폭풍 X…曺 탄핵엔 거리두기, 왜?",
    "summary": "[the300] 이재명 대통령이 성탄절 연휴 기간 연이어 SNS(소셜미디어) 활동을 이어가며 민생·개혁 의지를 다졌다. 다만 이번주 개시되는 조희대 대법원장 탄핵소추 심판에는 거리를 둔 채 예의주시하는 모습이다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘대통령·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 457분) · 화제성 63",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 517분) · 화제성 63",
    "tags": [
     "대통령",
     "이슈"
@@ -2181,13 +2154,13 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122715252765054_1.jpg"
   },
   {
-   "rank": 73,
+   "rank": 72,
    "score": 42,
    "category": "이슈",
    "title": "\"올 시즌 최악의 오심 피해자\" 양현준, 시즌 4호골 도둑맞았다... VAR→골 취소에 \"스코틀랜드나 가능한 판정\" 현지 팬들 분노",
    "summary": "양현준(24·셀틱)이 석연치 않은 비디오판독(VAR) 끝에 시즌 4호골을 놓쳤다. 셀틱은 27일(한국시간) 스코틀랜드 글래스고 셀틱 파크에서 열린 2026~2027 스코티시 프리미어십 20라운드 홈 경기에서…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘분노·최악’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 462분) · 화제성 64",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 522분) · 화제성 64",
    "tags": [
     "분노",
     "이슈"
@@ -2208,13 +2181,40 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122714291563577_1.jpg"
   },
   {
+   "rank": 73,
+   "score": 42,
+   "category": "이슈",
+   "title": "‘100일의 거짓말’ 보며 눈물... 일본인들도 “최고 드라마” 극찬",
+   "summary": "일제 강점기 독립 운동 이야기를 다룬 드라마 ‘100일의 거짓말’에 일본인들의 호평이 쏟아지고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 하루 종일 회자된 사안 · ‘눈물·최고’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 25 (경과 759분) · 화제성 67",
+   "tags": [
+    "눈물",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/international/international_general/2026/12/27/JXP27NQXGNCFRMUXKTFUMAKXNY/",
+   "published_at": "2026-12-27T11:34:31+09:00",
+   "published_ts": 1798338871000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 25,
+    "buzz": 67
+   },
+   "image": "https://www.chosun.com/resizer/v2/6ODX3XNUUZBOPMBFPYQQ5ZADFU.jpeg?auth=92ce6dc8e0275d9f0b53bb8aff526452a7d4bd05df60affaa21de1b66f206b51&smart=true&width=1287&height=724"
+  },
+  {
    "rank": 74,
    "score": 41,
    "category": "이슈",
-   "title": "곽튜브, 한파에 9개월 子 반바지 입혔다가 날벼락..밖에서 패딩으로 '완전 무장'[Oh!쎈 이슈]",
-   "summary": "[OSEN=선미경 기자] 유튜버 겸 방송인 곽튜브(곽준빈)가 한파주의보 속 아들에게 반바지를 입혀 우려가 쏟아진 가운데, 사진과 달리 실외에서는 외투까지 잘 챙긴 모습이 포착됐다.곽튜브는 지난 26일 서울 여의도…",
+   "title": "[조용헌 살롱] [1557] ‘조제(調劑) 도사’ 전병훈",
+   "summary": "인사동의 전상직(73)씨 사무실에 들렀다. 건물 12층에 있는 사무실은 7~8평 크기인데 사방 벽에 책들이 빼곡하게 쌓여 있고, 한쪽에는 차(茶)가 몇십 종 비치되어 있다.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 30분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 31분) · 화제성 46",
    "tags": [
     "방금",
     "이슈"
@@ -2223,406 +2223,296 @@
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GE3WKMBYGZTDOOJVGY3TKMJXGI/",
-   "published_at": "2026-12-27T22:43:00+09:00",
-   "published_ts": 1798378980000,
+   "link": "https://www.chosun.com/opinion/specialist_column/2026/12/27/WGSZK3PVFRCINN2KY4LJHQL67I/",
+   "published_at": "2026-12-27T23:42:00+09:00",
+   "published_ts": 1798382520000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 46
    },
-   "image": "https://www.chosun.com/resizer/v2/GU2GMZDCGRRDGYTDG5STGNZYHE.jpg?auth=6837fac50fd246db89007f4da1e3cabd9a96cfff4a41d712b353df81fa4d501f&smart=true&width=530&height=706"
+   "image": "https://www.chosun.com/resizer/v2/B7FJ6EYGEJDANM4AZSIJ2H7WKM.png?auth=6636bf691c88dacb12fa4ad1d7312b92733dee5192a0d28818de135e45d86208&smart=true&width=500&height=500"
   },
   {
    "rank": 75,
    "score": 41,
-   "category": "사건사고",
-   "title": "Lemur Audio 무료 다이내믹 익사이터 'ExciteMe' 공개...저음엔 12AX7, 고음엔 5670 진공관 적용",
-   "summary": "[월간 믹싱] 체코의 플러그인 제작사 Lemur Audio에서 다이내믹 익사이터 'ExciteMe'를 무료 플러그인으로 공개했다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 51분) · 화제성 47",
+   "category": "이슈",
+   "title": "허경환, ♥예비신부에 첫눈에 반했나?..“자리 뜨고 싶은데 못 떠나” (허경환)",
+   "summary": "[OSEN=박하영 기자] 코미디언 허경환이 여자친구와 첫 만남 일화를 공개했다.27일 유튜브 채널 ‘허경환’에는 ‘허경환 결혼 발표, 그 날의 이야기’라는 제목의 영상이 게재됐다.영상에는 허경환이 결혼, 2세…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 33분) · 화제성 46",
    "tags": [
     "방금",
-    "익사"
+    "이슈"
    ],
-   "publisher": "월간 믹싱",
+   "publisher": "조선일보",
    "outlets": [
-    "월간 믹싱"
+    "조선일보"
    ],
-   "link": "https://mixing.co.kr/45533",
-   "published_at": "2026-12-27T22:22:09+09:00",
-   "published_ts": 1798377729000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MRTGKOBUGY3WCM3DHBTGEM3EME/",
+   "published_at": "2026-12-27T23:40:00+09:00",
+   "published_ts": 1798382400000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
-    "buzz": 47
+    "buzz": 46
    },
-   "image": "https://mmagimg.speedgabia.com/2026/12/img-1798373334107-5f238a60881de385.webp"
+   "image": "https://www.chosun.com/resizer/v2/GM2DQNBUMQZGKMLBGUZWMMRQMI.png?auth=84fa2236235aad4b27fe6362818bfbae6dd90b3d813a99c3ef4ebc4d4fd884b7&smart=true&width=650&height=363"
   },
   {
    "rank": 76,
    "score": 41,
    "category": "이슈",
-   "title": "\"허경환♥피앙세, 키165cm 배우 이세희 닮은꼴\"..모친도 인정 ('미우새')",
-   "summary": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 예비신부의 사진을 공개한 가운데, 배우 이세희 닮은꼴이라는 반응이 나와 눈길을 끌었다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는 허경환이 서장훈과…",
+   "title": "더보이즈 영훈 군입대 발표...\"9인 완전체 활동, 당분간 힘들어\"",
+   "summary": "더보이즈 멤버 영훈은 오늘 오후 서울 올림픽공원 KSPO 돔에서 열린 단독 콘서트 '제너레이션 Ⅲ' 무대에서 군 입대를 발표했습니다.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 52분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 34분) · 화제성 46",
    "tags": [
     "방금",
     "이슈"
    ],
-   "publisher": "조선일보",
+   "publisher": "SBS 뉴스",
    "outlets": [
-    "조선일보"
+    "SBS 뉴스"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MUYTKYJVMM2TCN3EMEYTEN3BGU/",
-   "published_at": "2026-12-27T22:21:00+09:00",
-   "published_ts": 1798377660000,
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911569&plink=RSSLINK&cooper=GSTAND",
+   "published_at": "2026-12-27T23:39:30+09:00",
+   "published_ts": 1798382370000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 46
    },
-   "image": "https://www.chosun.com/resizer/v2/GBSWGNTBGBSTGMRQGIZTMNBZHA.jpg?auth=e9ff492b1e5c5e59450c331f329586e707b914082f5f11ed37959c80bcf56761&smart=true&width=600&height=500"
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253875_1280.jpg"
   },
   {
    "rank": 77,
    "score": 41,
-   "category": "이슈",
-   "title": "허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자...\"미인이다\" 인정",
-   "summary": "[OSEN=박근희 기자] 허경환이 예비 신부에 대한 정보를 공개하며 서장훈·김광규로부터 미모 극찬을 받았다.27일 오후 방송된 SBS 예능 프로그램 ‘미운 우리 새끼’(이하 ‘미우새’)에서는 결혼과 2세 소식을…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 58분) · 화제성 46",
+   "category": "감동",
+   "title": "[문태준의 가슴이 따뜻해지는 詩] [153] 아침의 선택",
+   "summary": "이희중 시인의 시를 바탕으로 서로 다른 취향을 가진 두 사람의 아침 일상을 통해 계절의 경계가 모호해진 현대 기후 변화의 현실을 조명함.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 훈훈함으로 공유되는 사연",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 35분) · 화제성 48",
    "tags": [
     "방금",
-    "이슈"
+    "따뜻"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MVSWCNTEGNSDONLDMI3TQYRZGE/",
-   "published_at": "2026-12-27T22:15:00+09:00",
-   "published_ts": 1798377300000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 45,
-    "buzz": 46
-   },
-   "image": "https://www.chosun.com/resizer/v2/GQZDCYJTGQZDQNTCGAYDSNDDHE.png?auth=9f84853c861954bfa3878624864ba8cba8b10ec18b076720a65d0c0c02aca075&smart=true&width=650&height=368"
-  },
-  {
-   "rank": 78,
-   "score": 41,
-   "category": "이슈",
-   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
-   "summary": "조희대 대법원장 탄핵 소추를 규탄하는 대학가 시국선언과 학생총회가 잇따르는 가운데, 홍준표 전 대구시장이 “청년들이 윤석열 전 대통령의 계엄도 반대하고 조희대 대법원장 탄핵도 반대하는 건 헌법 준수 정치를 하라는…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 58분) · 화제성 48",
-   "tags": [
-    "방금",
-    "탄핵"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293785.html",
-   "published_at": "2026-12-27T22:15:00+09:00",
-   "published_ts": 1798377300000,
+   "link": "https://www.chosun.com/opinion/specialist_column/2026/12/27/USSC2XSRGJHPFEWVJWF2F63O6Q/",
+   "published_at": "2026-12-27T23:38:00+09:00",
+   "published_ts": 1798382280000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 48
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/original/2026/1227/20261227500628.webp"
+   "image": "https://www.chosun.com/resizer/v2/JZ2DPK7OZBANLBLB5SS5OH3S6I.png?auth=9fb621a8d43376974dd4c21736aba72e87fd3876911d9303e1df9f5adebb9cb7&smart=true&width=500&height=500"
   },
   {
-   "rank": 79,
+   "rank": 78,
    "score": 41,
    "category": "이슈",
-   "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
-   "summary": "성탄절 연휴에 서해안에 쏟아지던 눈이 오늘 오후부터 수도권 등 중부지방으로 옮겨온다. 연휴 마지막 날 귀경길과 월요일 출근길에 눈이 강해지는 시간이 겹치면서 도로 위 빙판길 사고에 유의해야 한다.",
+   "title": "'46세' 한채영, 원조 바비인형의 위엄…흑백 사진 뚫고 나오는 독보적 미모",
+   "summary": "[OSEN=박근희 기자] 배우 한채영이 흑백 사진 속에서도 변함없는 ‘원조 바비인형’ 비주얼을 뽐내며 시선을 사로잡았다.27일 한채영은 자신의 SNS에 여러 장의 사진을 게재했다.공개된 사진 속 한채영은 흑백…",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 59분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 51분) · 화제성 46",
    "tags": [
     "방금",
     "이슈"
    ],
-   "publisher": "한겨레",
+   "publisher": "조선일보",
    "outlets": [
-    "한겨레"
+    "조선일보"
    ],
-   "link": "https://www.hani.co.kr/arti/science/science_general/1293803.html",
-   "published_at": "2026-12-27T22:14:00+09:00",
-   "published_ts": 1798377240000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GFRDCMDCGE2WMMZYMJRDOOJQMU/",
+   "published_at": "2026-12-27T23:22:00+09:00",
+   "published_ts": 1798381320000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 46
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/680/453/imgdb/original/2026/1227/20261227500899.webp"
+   "image": "https://www.chosun.com/resizer/v2/MZQWENBQMRTGGNBQGJRGCYZXGA.png?auth=665eb48737492eccca1d62e053b4d966bd162fedd21ebdc462a020d8a5c49535&smart=true&width=530&height=707"
+  },
+  {
+   "rank": 79,
+   "score": 41,
+   "category": "이슈",
+   "title": "아르헨 취약·빈곤 청년들, 러-우크라 전쟁터로…인신매매 논란",
+   "summary": "김선정 통신원 = 경제난과 취업난에 내몰린 아르헨티나 청년들이 높은 보수를 미끼로 러시아·우크라이나 전쟁에 모집되고.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘논란·전쟁’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 61분) · 화제성 51",
+   "tags": [
+    "3시간",
+    "논란"
+   ],
+   "publisher": "연합뉴스",
+   "outlets": [
+    "연합뉴스"
+   ],
+   "link": "https://www.yna.co.kr/view/AKR20261227061100009",
+   "published_at": "2026-12-27T23:11:55+09:00",
+   "published_ts": 1798380715000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 51
+   },
+   "image": "https://img.yna.co.kr/photo/ap/2026/01/05/PAP20260105000601009_P2.jpg"
   },
   {
    "rank": 80,
    "score": 41,
-   "category": "이슈",
-   "title": "‘마리오’ ‘나루토’ 분장한 공군… 日 자위대가 아니었다",
-   "summary": "우리 공군 최정예 전력인 스텔스 전투기 F-35 조종사들이 지휘관 제안에 따라 코스프레(분장 놀이)하는 장면이 외부에 노출되면서 논란이 일고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 79분) · 화제성 50",
+   "category": "감동",
+   "title": "김나영, 유튜브 수익금 '1억 원' 또 기부…\"깜깜한 밤의 터널 지나는 분들께 위로되길\" ('노필터티비')",
+   "summary": "[OSEN=박근희 기자] 방송인 김나영이 유튜브 수익금 1억 원을 기부하며 한부모 여성가장들을 향한 진심 어린 위로를 전했다.27일 유튜브 채널 ‘김나영의 nofilterTV(노필터티비)’에는 ‘먹고 사랑하는…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 훈훈함으로 공유되는 사연",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 73분) · 화제성 50",
    "tags": [
     "3시간",
-    "논란"
+    "기부",
+    "위로"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/27/ZRNLGV6FBZAEDNHWRNQCON7AFI/",
-   "published_at": "2026-12-27T21:54:53+09:00",
-   "published_ts": 1798376093000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GM3GCMJTMVSTOMRWHFRWCYLCGE/",
+   "published_at": "2026-12-27T23:00:00+09:00",
+   "published_ts": 1798380000000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 41,
     "buzz": 50
    },
-   "image": "https://www.chosun.com/resizer/v2/YYXDFCCFPRM4TOTVMXUSBKPIQQ.jpg?auth=5ac1babe3a0b236b6283ed1706b30bffe03a41ed7d2a202bbe0d8c69aba76c5d&smart=true&width=2386&height=1591"
+   "image": "https://www.chosun.com/resizer/v2/G42TMZJXMIZGCMJVG44TMNDCMY.png?auth=21161a2450f83e5afe69074c5130735ad8740d5b87a8a269cdd59da6809e838e&smart=true&width=650&height=372"
   },
   {
    "rank": 81,
    "score": 41,
-   "category": "사건사고",
-   "title": "[단독] 은평성모병원 간호사 ‘태움’ 사망…‘직장 괴롭힘’ 인정됐다",
-   "summary": "지난 10월 숨진 가톨릭대학교 은평성모병원 간호사가 이른바 ‘태움’이라 불리는 직장 내 괴롭힘을 당한 사실이 병원 내부 진상조사에서 인정됐다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
+   "category": "이슈",
+   "title": "HRCap, AI 채용 美 특허 획득…\"서류 검토 97.5% 단축\"",
+   "summary": "매니지 HR 12월호 표지 장식…임원 서치·HR 컨설팅·HR AI 솔루션 등 3개 부문 '톱10' 글로벌 HR 인텔리전스 기업 HRCap이 자체 개발한 HR 인공지능(AI) 엔진이 미국 특허를 따냈다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘AI’ 키워드로 화제성 상승",
    "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 94분) · 화제성 52",
    "tags": [
     "3시간",
-    "사망",
-    "숨진"
+    "AI"
    ],
-   "publisher": "한겨레",
+   "publisher": "머니투데이",
    "outlets": [
-    "한겨레"
+    "머니투데이"
    ],
-   "link": "https://www.hani.co.kr/arti/society/society_general/1293868.html",
-   "published_at": "2026-12-27T21:39:00+09:00",
-   "published_ts": 1798375140000,
+   "link": "https://www.mt.co.kr/world/2026/12/27/2026122722292550094",
+   "published_at": "2026-12-27T22:39:03+09:00",
+   "published_ts": 1798378743000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 41,
     "buzz": 52
    },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/640/427/imgdb/original/2026/1227/20261227501878.webp"
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122722292550094_1.jpg"
   },
   {
    "rank": 82,
    "score": 41,
    "category": "이슈",
-   "title": "허경환, 예비 신부♥와 첫 통화 '최초 공개'…AI로 확 달라진 '신혼집'까지 깜짝 공개 [핫피플]",
-   "summary": "[OSEN=박근희 기자] 코미디언 허경환이 예비 신부와의 첫 통화를 최초 공개하며 달달한 면모를 뽐냈다.27일 오후 방송된 SBS 예능 프로그램 ‘미운 우리 새끼’(이하 ‘미우새’)에서는 최근 결혼과 2세 소식을…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘AI·최초’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 96분) · 화제성 50",
+   "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
+   "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학생들의 대규모 집회 이후 몸을 낮췄던 더불어민주당이 탄핵의 정당성을 부각하는 여론전을 재개하는 양상이다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 35 (매체 1곳) · 속보성 41 (경과 118분) · 화제성 48",
    "tags": [
     "3시간",
-    "AI"
+    "탄핵"
    ],
-   "publisher": "조선일보",
+   "publisher": "한겨레",
    "outlets": [
-    "조선일보"
+    "한겨레"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GFSDAMJRMQ3DMYRUGBQWIZBSGI/",
-   "published_at": "2026-12-27T21:37:00+09:00",
-   "published_ts": 1798375020000,
+   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293869.html",
+   "published_at": "2026-12-27T22:15:00+09:00",
+   "published_ts": 1798377300000,
    "is_breaking": false,
    "metrics": {
-    "spread": 34,
+    "spread": 35,
     "breaking": 41,
-    "buzz": 50
+    "buzz": 48
    },
-   "image": "https://www.chosun.com/resizer/v2/GEZDMYZQMI2WGYRUGM2TGMJUGQ.png?auth=e780f5af06e0e2aeac2f0ef4002ac30df2e027ed81e2007da904b583230fb0df&smart=true&width=650&height=364"
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/900/600/imgdb/original/2026/1227/20261227501896.webp"
   },
   {
    "rank": 83,
    "score": 41,
    "category": "이슈",
-   "title": "허경환, 결혼과 2세 겹경사에 '통영 난리'...母 \"휴대폰 엎어놨다\" 왜? ('미우새')",
-   "summary": "[OSEN=박근희 기자] 허경환이 결혼과 2세 소식을 동시에 전하며 겹경사를 맞은 가운데, 어머니가 아들을 향한 뜨거운 축하 열기를 전했다.27일 방송된 SBS 예능 프로그램 '미운 우리 새끼'(이하…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 112분) · 화제성 52",
+   "title": "최강 아시아쿼터?‥'WKBL은 내가 최고'",
+   "summary": "여자농구에선 KB 박지수 선수가 신한은행 아시아쿼터 델라로사 선수와 골밑 대결에서 압승을 거두면서 팀의 리그 단독 선두 등극을 이끌었습니다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고·최고’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 220분) · 화제성 59",
    "tags": [
-    "3시간",
+    "최고",
     "이슈"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GVSGMZTGMZSDQNBUHEYDIYZZGY/",
-   "published_at": "2026-12-27T21:21:00+09:00",
-   "published_ts": 1798374060000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 52
-   },
-   "image": "https://www.chosun.com/resizer/v2/GNSDAMZYG5STKNZQG43TKNJXGY.png?auth=cd29259028882270a661d7b2a21a4ab2388dae55512ddff8317d13608f9db29f&smart=true&width=650&height=364"
-  },
-  {
-   "rank": 84,
-   "score": 41,
-   "category": "이슈",
-   "title": "5년 전 받은 주담대 금리 ‘껑충’…‘영끌족’ 비상",
-   "summary": "5년 전 받은 주담대 금리 ‘껑충’…‘영끌족’ 비상 — 관련 보도가 이어지고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘금리’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 119분) · 화제성 52",
-   "tags": [
-    "3시간",
-    "금리"
-   ],
-   "publisher": "KBS 뉴스",
-   "outlets": [
-    "KBS 뉴스"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749086",
-   "published_at": "2026-12-27T21:14:00+09:00",
-   "published_ts": 1798373640000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 52
-   },
-   "image": ""
-  },
-  {
-   "rank": 85,
-   "score": 41,
-   "category": "이슈",
-   "title": "“커피차 보내라” “왜 침묵하나”... 연예인 향한 선결제 요구 논란",
-   "summary": "고려대를 시작으로 중앙대, 연세대, 서울대 등 조희대 대법원장 탄핵 소추 규탄을 공식 결의하는 대학이 늘어나는 가운데 연예인들에게 ‘선결제’를 요구하는 댓글이 잇따르고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 133분) · 화제성 55",
-   "tags": [
-    "3시간",
-    "논란"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/national/national_general/2026/12/27/ZI7EV3OBONBS7CEZQF7HWON23Y/",
-   "published_at": "2026-12-27T21:00:00+09:00",
-   "published_ts": 1798372800000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 55
-   },
-   "image": "https://www.chosun.com/resizer/v2/NTP4RABOUNDB5GKB43CRWFFOXY.png?auth=56cfd4b69b9d307cbb844db275082f8891f3ed5ba1a89a3cdf5fdcced2fd5e19&smart=true&width=1000&height=563"
-  },
-  {
-   "rank": 86,
-   "score": 41,
-   "category": "이슈",
-   "title": "여당, 조희대 탄핵 ‘단일대오’는커녕 ‘중구난방’",
-   "summary": "김민석 “시대적 책무” 당원 메시지내부선 “철회” “대학생 유감” 혼재김 대표 리더십 불만 누적 “당 혼란”김민석 더불어민주당 대표가 조희대 대법원장 탄핵소추와 관련해 당이 단일대오로 대응하고, 대학생 반대…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘여당·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 163분) · 화제성 54",
-   "tags": [
-    "3시간",
-    "여당"
-   ],
-   "publisher": "경향신문",
-   "outlets": [
-    "경향신문"
-   ],
-   "link": "https://www.khan.co.kr/article/202612272030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-27T20:30:00+09:00",
-   "published_ts": 1798371000000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 54
-   },
-   "image": ""
-  },
-  {
-   "rank": 87,
-   "score": 41,
-   "category": "이슈",
-   "title": "5경기 4골 폭발‥'스코틀랜드는 좁다'",
-   "summary": "스코틀랜드 레인저스 김민수 선수가 오늘도 원더골을 터뜨리면서 팀의 공식전 10연승 행진에 앞장섰습니다. 최근 5경기에서 4골을 기록하면서 스무 살의 나이에 벌써 팀 내 최고 선수로.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 166분) · 화제성 54",
-   "tags": [
-    "3시간",
-    "최고"
    ],
    "publisher": "MBC 뉴스",
    "outlets": [
     "MBC 뉴스"
    ],
-   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003445_37004.html",
-   "published_at": "2026-12-27T20:27:27+09:00",
-   "published_ts": 1798370847000,
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003447_37004.html",
+   "published_at": "2026-12-27T20:33:11+09:00",
+   "published_ts": 1798371191000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 37,
-    "buzz": 54
+    "breaking": 33,
+    "buzz": 59
    },
-   "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_202626_1_14_Large.jpg"
+   "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_203213_1_16_Large.jpg"
   },
   {
-   "rank": 88,
+   "rank": 84,
    "score": 41,
-   "category": "사건사고",
-   "title": "1톤 트럭과 충돌 후 논밭 추락한 승용차…4명 중경상",
-   "summary": "27일 오후 12시 50분쯤 전북 익산시 망성면 신작리의 한 도로를 달리던 1톤(t) 트럭과 승용차가 충돌했다. 사고의 충격으로 승용차가 도로 옆 논밭으로 추락했다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 176분) · 화제성 53",
+   "category": "이슈",
+   "title": "[단독] '부대장 가면' 쓰고 코스프레…\"자괴감\" 공군 발칵",
+   "summary": "SBS는 최근 공군 핵심 전력인 F-35A 스텔스 전투기를 운용하는 한 공군 부대에서 황당한 행사가 열렸단 제보를 받았습니다. 부대장의 제안으로 '코스프레' 행사가 열렸단 겁니다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘황당·발칵’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 229분) · 화제성 58",
    "tags": [
-    "3시간",
-    "사고",
-    "추락",
-    "충격"
+    "황당",
+    "이슈"
    ],
-   "publisher": "노컷뉴스",
+   "publisher": "SBS 뉴스",
    "outlets": [
-    "노컷뉴스"
+    "SBS 뉴스"
    ],
-   "link": "https://www.nocutnews.co.kr/news/6627554",
-   "published_at": "2026-12-27T20:17:56+09:00",
-   "published_ts": 1798370276000,
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911428&plink=TOPLINE&cooper=SBSNEWSMAIN",
+   "published_at": "2026-12-27T20:24:40+09:00",
+   "published_ts": 1798370680000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 37,
-    "buzz": 53
+    "breaking": 33,
+    "buzz": 58
    },
-   "image": ""
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253828_1280.jpg"
   },
   {
-   "rank": 89,
+   "rank": 85,
    "score": 41,
    "category": "사건사고",
    "title": "‘제주항공 참사’ 시민추모대회, 5·18민주광장서 열려",
    "summary": "12·29 무안공항 제주항공 여객기 참사 2주기를 사흘 앞둔 26일 전남광주에서 희생자 179명을 추모하고 진상규명을 촉구하는 행사가 열렸다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 289분) · 화제성 56",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 349분) · 화제성 56",
    "tags": [
     "참사",
     "사건사고"
@@ -2643,40 +2533,13 @@
    "image": "https://flexible.img.hani.co.kr/flexible/normal/1000/666/imgdb/original/2026/1227/20261227501832.webp"
   },
   {
-   "rank": 90,
-   "score": 41,
-   "category": "사건사고",
-   "title": "\"아픔 함께 나눌 것\"…참사 2주기 앞두고 무안공항 추모기도회",
-   "summary": "12·29 제주항공 여객기 참사 2주기를 이틀 앞둔 27일 무안국제공항에서 희생자들의 안식을 기원하고 유가족을.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 330분) · 화제성 56",
-   "tags": [
-    "참사",
-    "사건사고"
-   ],
-   "publisher": "연합뉴스",
-   "outlets": [
-    "연합뉴스"
-   ],
-   "link": "https://www.yna.co.kr/view/AKR20261227050900054",
-   "published_at": "2026-12-27T17:43:37+09:00",
-   "published_ts": 1798361017000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 56
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122708640005400_P2.jpg"
-  },
-  {
-   "rank": 91,
+   "rank": 86,
    "score": 41,
    "category": "사건사고",
    "title": "'사형선고' 방글라 前총리 귀국 임박…폭동 확산에 1명 사망",
    "summary": "해외 도피 중 사형 선고를 받은 셰이크 하시나(79) 전 방글라데시 총리의 귀국이 임박한 가운데 그의 지지.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 371분) · 화제성 62",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 431분) · 화제성 62",
    "tags": [
     "사망",
     "선고",
@@ -2698,13 +2561,13 @@
    "image": "https://img.yna.co.kr/photo/reuters/2026/12/26/PRU20261226092901009_P2.jpg"
   },
   {
-   "rank": 92,
+   "rank": 87,
    "score": 41,
    "category": "감동",
    "title": "크리스마스의 '기적'…16시간을 달려 고양이 주인 품으로",
    "summary": "미국 미주리주 히긴스빌에 사는 에블린 엘모어는 생후 8개월 고양이 '미스 엘비스'를 키우고 있었습니다. 그런데, 크리스마스를 앞두고 갑자기 '엘비스'가 사라졌고, 사흘 뒤, 뜻밖의 전화가 걸려 왔습니다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘기적’ 사연이 훈훈하게 공유",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 593분) · 화제성 61",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 653분) · 화제성 61",
    "tags": [
     "기적",
     "감동"
@@ -2725,40 +2588,13 @@
    "image": "https://img.sbs.co.kr/newimg/news/20261227/202253742_1280.jpg"
   },
   {
-   "rank": 93,
+   "rank": 88,
    "score": 40,
    "category": "이슈",
-   "title": "인천 자동차 부품 수리업체서 불‥40분 만에 진화",
-   "summary": "오늘 밤 9시쯤 인천 남동구 고잔동의 한 자동차 부품 수리업체 건물에서 불이 났습니다. 불은 약 40분 만에 꺼졌으며, 다친 사람은 없는 것으로 파악됐습니다. 소방당국은 정확한 화.",
+   "title": "제주도산지 등 3곳 28일 0시 대설주의보 해제",
+   "summary": "기상청은 제주도산지·서귀포시중산간·제주시중산간에 발령했던 대설주의보를 28일 0시를 기해 해제한다고 밝혔다.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 15분) · 화제성 41",
-   "tags": [
-    "방금",
-    "이슈"
-   ],
-   "publisher": "MBC 뉴스",
-   "outlets": [
-    "MBC 뉴스"
-   ],
-   "link": "https://imnews.imbc.com/news/2026/society/article/10003460_36918.html",
-   "published_at": "2026-12-27T22:58:28+09:00",
-   "published_ts": 1798379908000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 48,
-    "buzz": 41
-   },
-   "image": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/27/tmddk307_20261227_230102_072b87c5.jpg"
-  },
-  {
-   "rank": 94,
-   "score": 40,
-   "category": "이슈",
-   "title": "영국 집권 노동당 지지율 반등…\"지금 총선 하면 과반의석 근접\"",
-   "summary": "한때 우익 영국개혁당에 크게 밀렸던 중도좌파 영국 집권 노동당이 지금 바로 총선을 치른다면 하원 의석 절반에.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 18분) · 화제성 42",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 11분) · 화제성 41",
    "tags": [
     "방금",
     "이슈"
@@ -2767,52 +2603,187 @@
    "outlets": [
     "연합뉴스"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227063500085",
-   "published_at": "2026-12-27T22:55:33+09:00",
-   "published_ts": 1798379733000,
+   "link": "https://www.yna.co.kr/view/AKR20261228000200527",
+   "published_at": "2026-12-28T00:02:10+09:00",
+   "published_ts": 1798383730000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 48,
-    "buzz": 42
+    "buzz": 41
    },
-   "image": "https://img.yna.co.kr/photo/ap/2026/12/22/PAP20261222147001009_P2.jpg"
+   "image": ""
   },
   {
-   "rank": 95,
+   "rank": 89,
    "score": 40,
    "category": "이슈",
-   "title": "국내 모델인 Qwen 3.5 9B와 Gemma 4 12B가 8GB 및 12GB 비디오 카드 부문에서 1위를 차지했습니다.",
-   "summary": "국내 모델인 Qwen 3.5 9B와 Gemma 4 12B가 8GB 및 12GB 비디오 카드 부문에서 1위를 차지했습니다. — 관련 보도가 이어지고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘1위’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 48분) · 화제성 43",
+   "title": "[사설] 文정부 7.6배 공정위의 과잉 과징금, 칭찬받을 일인가",
+   "summary": "공정거래위원회가 올 들어 기업에 부과한 과징금이 4조7853억원에 달했다. 작년의 14배이고, 2018~2025년 8년 치(3조8033억원)보다도 많다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 13분) · 화제성 41",
    "tags": [
     "방금",
-    "1위"
+    "이슈"
    ],
-   "publisher": "GameGPU",
+   "publisher": "조선일보",
    "outlets": [
-    "GameGPU"
+    "조선일보"
    ],
-   "link": "https://ko.gamegpu.com/news/zhelezo/lokalnye-modeli-qwen-3-5-9b-i-gemma-4-12b-vozglavili-rejting-dlya-videokart-na-8-gb-i-12-gb",
-   "published_at": "2026-12-27T22:25:56+09:00",
-   "published_ts": 1798377956000,
+   "link": "https://www.chosun.com/opinion/editorial/2026/12/28/EZR7S4GBBNAKHMG6EWUYEE46PU/",
+   "published_at": "2026-12-28T00:00:00+09:00",
+   "published_ts": 1798383600000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 48,
+    "buzz": 41
+   },
+   "image": "https://www.chosun.com/resizer/v2/ZISR2ZLVRNAMNG5RBAZ4YFFHAQ.jpg?auth=d4bd0b5109e958e87cb4321ffbaca991d79de38655a198cc50e24bee587b7aae&smart=true&width=480&height=175"
+  },
+  {
+   "rank": 90,
+   "score": 40,
+   "category": "이슈",
+   "title": "[특파원 리포트] ‘받아쓰기’론 안 되는 대미 외교",
+   "summary": "한미 정상회담 때면 늘 눈에 띄는 장면이 있다. 미국 측에 배석한 부통령, 장관, 비서실장은 손에 펜 하나 들지 않고 깍지를 낀 채 느긋하게 우리 편을 응시한다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 47 (경과 25분) · 화제성 42",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/opinion/correspondent_column/2026/12/28/EQF4E6BBDREJXIY3M5YCQ7YPEU/",
+   "published_at": "2026-12-27T23:48:00+09:00",
+   "published_ts": 1798382880000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 47,
+    "buzz": 42
+   },
+   "image": "https://www.chosun.com/resizer/v2/VJ46MOBOWRHYTE44BG535JOG5A.png?auth=0d4b2ddc98b867930c7448ea4e5825935a69d85c35713365801581389c732bf1&smart=true&width=500&height=500"
+  },
+  {
+   "rank": 91,
+   "score": 40,
+   "category": "이슈",
+   "title": "약물중독 위험 청소년, 절반이 “자살 생각해봤다”",
+   "summary": "치료 목적이 아닌 약물을 반복적으로 사용한 경험이 있는 청소년 가운데 약물 남용·중독 위험군에 속하는 청소년이 그렇지 않은 청소년보다 불안과 우울감을 더 많이 느낀다는 연구 결과가 나왔다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 47 (경과 26분) · 화제성 42",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/society/schooling/1293876.html",
+   "published_at": "2026-12-27T23:47:00+09:00",
+   "published_ts": 1798382820000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 47,
+    "buzz": 42
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1227/20261227502074.webp"
+  },
+  {
+   "rank": 92,
+   "score": 40,
+   "category": "이슈",
+   "title": "‘헌정 수호’ 靑年 함성, ‘극우’로 매도한 그들이 파시스트",
+   "summary": "사냥개란 뜻의 ‘주구(走狗)’는 중국 공산당이 반대 세력을 응징할 때 즐겨 쓰던 말이다. 베트남 공산당은 ‘응우이(僞)’ 또는 ‘판동(反動)’이라고 했다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 47 (경과 27분) · 화제성 42",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/opinion/2026/12/27/6NQJ7VPHNFHKXA3JXCAR4VZ2N4/",
+   "published_at": "2026-12-27T23:46:00+09:00",
+   "published_ts": 1798382760000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 47,
+    "buzz": 42
+   },
+   "image": "https://www.chosun.com/resizer/v2/6463MRFZANAMBNKXETKPXTR6EQ.jpg?auth=497d4eb2ecd415427db832d83607d8e933cd2b47344d3b5ee5b0392a00c42802&smart=true&width=5098&height=3439"
+  },
+  {
+   "rank": 93,
+   "score": 40,
+   "category": "이슈",
+   "title": "허경환♥과 결혼 결심 이유? 키만 작은 남자\"..예비신부 첫 통화 공개 ('미우새')",
+   "summary": "[OSEN=박근희 기자] 코미디언 허경환의 9살 연하 예비신부가 전화 통화를 통해 허경환과의 첫만남 비하인드와 애정을 드러내며 시선을 사로잡았다.27일 오후 방송된 SBS 예능 프로그램 ‘미운 우리 새끼’(이하…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 47 (경과 28분) · 화제성 43",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GZRGKMZTMEZGCNDBGMYDQMRSMM/",
+   "published_at": "2026-12-27T23:45:00+09:00",
+   "published_ts": 1798382700000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 47,
+    "buzz": 43
+   },
+   "image": "https://www.chosun.com/resizer/v2/MZQWCN3BHE2TQMLGMMYTOMTGGY.png?auth=9e9c8f3fa799be7d7f733bb455a159b565aa1cd27c4b4df0767fcf61d8d9e97c&smart=true&width=650&height=368"
+  },
+  {
+   "rank": 94,
+   "score": 40,
+   "category": "이슈",
+   "title": "'임신 5개월' 가비, 지예은♥바타 결혼식 격렬댄스→시상식 킬힐까지 '아찔' [핫피플]",
+   "summary": "[OSEN=김수형 기자] 댄서 겸 방송인 가비가 결혼과 임신 소식을 깜짝 발표한 가운데, 최근까지 소화한 각종 무대가 재조명되고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 44분) · 화제성 43",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/G5QWMZLGGVRGMM3EMY4DQNLGGI/",
+   "published_at": "2026-12-27T23:29:00+09:00",
+   "published_ts": 1798381740000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 43
    },
-   "image": ""
+   "image": "https://www.chosun.com/resizer/v2/MM3DGZTFGIYDEYLDMYZTQZRSGM.jpg?auth=de6fb36283b03d26adb4c57bb0c7b54f18cc04b8fda05e11e04ce17dd9e5fe4b&smart=true&width=600&height=500"
   },
   {
-   "rank": 96,
+   "rank": 95,
    "score": 40,
    "category": "이슈",
-   "title": "허경환,'♥예비신부' 정체는 피아니스트?..'중단발' 헤어스타일 눈길 ('미우새')",
-   "summary": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 예비신부를 향한 애정을 드러낸 가운데, 예비신부의 정체를 추측하게 하는 힌트들이 공개돼 눈길을 끌었다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는…",
+   "title": "송가인 맞아? 살빠지니 안은진이 보여..인형 같은 미모 '깜짝'",
+   "summary": "[OSEN=김수형 기자] 가수 송가인이 한층 물오른 미모를 뽐내며 근황을 전했다.27일 송가인이 개인 SNS를 통해 “행복하고 감사했던 Merry Gain’s Day”라는 글과 함께 여러 장의 사진을…",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 96분) · 화제성 48",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 60분) · 화제성 46",
    "tags": [
     "3시간",
     "이슈"
@@ -2821,79 +2792,160 @@
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MM2TQYLCHAZTCZTDMY4TSNRRGE/",
-   "published_at": "2026-12-27T21:37:00+09:00",
-   "published_ts": 1798375020000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 48
-   },
-   "image": "https://www.chosun.com/resizer/v2/MQ2TSMBVMZRWEZJQGU3TANZXGI.png?auth=dd9be3e3f25e92297ddb0ae8786a6b34ce9e6e39cb76eb7201fd6ceb92d5c19b&smart=true&width=650&height=404"
-  },
-  {
-   "rank": 97,
-   "score": 40,
-   "category": "이슈",
-   "title": "“작지만, 저희도 열려요”…발로 뛰고 SNS로 연대하는 지역대학 학생총회",
-   "summary": "서울 소재 대학과 지역 거점국립대학(지거국) 학생들이 잇따라 학생총회를 열어 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택하는 가운데, 지역 중소규모 대학 총학생회들은 상대적으로 낮은 관심 등으로 총의를 모으는…",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘역대’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 104분) · 화제성 47",
-   "tags": [
-    "3시간",
-    "역대"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/society/society_general/1293851.html",
-   "published_at": "2026-12-27T21:29:00+09:00",
-   "published_ts": 1798374540000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 47
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/721/927/imgdb/original/2026/1227/20261227501798.webp"
-  },
-  {
-   "rank": 98,
-   "score": 40,
-   "category": "사건사고",
-   "title": "마약 뜯긴 마약상들…범인은 ‘퀵서비스’ 기사 일당",
-   "summary": "마약 뜯긴 마약상들…범인은 ‘퀵서비스’ 기사 일당 — 사고 경위와 피해 상황이 확인되고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 117분) · 화제성 46",
-   "tags": [
-    "3시간",
-    "마약"
-   ],
-   "publisher": "KBS 뉴스",
-   "outlets": [
-    "KBS 뉴스"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749087",
-   "published_at": "2026-12-27T21:16:00+09:00",
-   "published_ts": 1798373760000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GYYDCM3GHFRDMOBRMQ3DINRZMI/",
+   "published_at": "2026-12-27T23:13:00+09:00",
+   "published_ts": 1798380780000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 41,
     "buzz": 46
    },
-   "image": ""
+   "image": "https://www.chosun.com/resizer/v2/MQZWMMJVMJRGKNTCGQ3GEN3GMY.jpg?auth=8f4ee9ef907ea6d066173759fd18b8be0398eb234a8bc374e66d2ed439accbc4&smart=true&width=600&height=500"
+  },
+  {
+   "rank": 96,
+   "score": 40,
+   "category": "이슈",
+   "title": "곽튜브, 한파에 9개월 子 반바지 입혔다가 날벼락..밖에서 패딩으로 '완전 무장'[Oh!쎈 이슈]",
+   "summary": "[OSEN=선미경 기자] 유튜버 겸 방송인 곽튜브(곽준빈)가 한파주의보 속 아들에게 반바지를 입혀 우려가 쏟아진 가운데, 사진과 달리 실외에서는 외투까지 잘 챙긴 모습이 포착됐다.곽튜브는 지난 26일 서울 여의도…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 90분) · 화제성 46",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GE3WKMBYGZTDOOJVGY3TKMJXGI/",
+   "published_at": "2026-12-27T22:43:00+09:00",
+   "published_ts": 1798378980000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 46
+   },
+   "image": "https://www.chosun.com/resizer/v2/GU2GMZDCGRRDGYTDG5STGNZYHE.jpg?auth=6837fac50fd246db89007f4da1e3cabd9a96cfff4a41d712b353df81fa4d501f&smart=true&width=530&height=706"
+  },
+  {
+   "rank": 97,
+   "score": 40,
+   "category": "이슈",
+   "title": "\"허경환♥피앙세, 키165cm 배우 이세희 닮은꼴\"..모친도 인정 ('미우새')",
+   "summary": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 예비신부의 사진을 공개한 가운데, 배우 이세희 닮은꼴이라는 반응이 나와 눈길을 끌었다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는 허경환이 서장훈과…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 112분) · 화제성 46",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MUYTKYJVMM2TCN3EMEYTEN3BGU/",
+   "published_at": "2026-12-27T22:21:00+09:00",
+   "published_ts": 1798377660000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 46
+   },
+   "image": "https://www.chosun.com/resizer/v2/GBSWGNTBGBSTGMRQGIZTMNBZHA.jpg?auth=e9ff492b1e5c5e59450c331f329586e707b914082f5f11ed37959c80bcf56761&smart=true&width=600&height=500"
+  },
+  {
+   "rank": 98,
+   "score": 40,
+   "category": "이슈",
+   "title": "허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자...\"미인이다\" 인정",
+   "summary": "[OSEN=박근희 기자] 허경환이 예비 신부에 대한 정보를 공개하며 서장훈·김광규로부터 미모 극찬을 받았다.27일 오후 방송된 SBS 예능 프로그램 ‘미운 우리 새끼’(이하 ‘미우새’)에서는 결혼과 2세 소식을…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 118분) · 화제성 46",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MVSWCNTEGNSDONLDMI3TQYRZGE/",
+   "published_at": "2026-12-27T22:15:00+09:00",
+   "published_ts": 1798377300000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 46
+   },
+   "image": "https://www.chosun.com/resizer/v2/GQZDCYJTGQZDQNTCGAYDSNDDHE.png?auth=9f84853c861954bfa3878624864ba8cba8b10ec18b076720a65d0c0c02aca075&smart=true&width=650&height=368"
   },
   {
    "rank": 99,
    "score": 40,
    "category": "이슈",
-   "title": "'전역모 논란' 박승수, 뉴캐슬에 자리 없나…구단은 1월 이적시장 임대 추진 가능성",
-   "summary": "[OSEN=서정환 기자] '코리안 음바페' 박승수(19)가 뉴캐슬 유나이티드에서 새로운 위기에 놓였다.",
+   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
+   "summary": "조희대 대법원장 탄핵 소추를 규탄하는 대학가 시국선언과 학생총회가 잇따르는 가운데, 홍준표 전 대구시장이 “청년들이 윤석열 전 대통령의 계엄도 반대하고 조희대 대법원장 탄핵도 반대하는 건 헌법 준수 정치를 하라는…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 118분) · 화제성 48",
+   "tags": [
+    "3시간",
+    "탄핵"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/politics/politics_general/1293785.html",
+   "published_at": "2026-12-27T22:15:00+09:00",
+   "published_ts": 1798377300000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 48
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/original/2026/1227/20261227500628.webp"
+  },
+  {
+   "rank": 100,
+   "score": 40,
+   "category": "이슈",
+   "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
+   "summary": "성탄절 연휴에 서해안에 쏟아지던 눈이 오늘 오후부터 수도권 등 중부지방으로 옮겨온다. 연휴 마지막 날 귀경길과 월요일 출근길에 눈이 강해지는 시간이 겹치면서 도로 위 빙판길 사고에 유의해야 한다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 119분) · 화제성 46",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/science/science_general/1293803.html",
+   "published_at": "2026-12-27T22:14:00+09:00",
+   "published_ts": 1798377240000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 41,
+    "buzz": 46
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/680/453/imgdb/original/2026/1227/20261227500899.webp"
+  },
+  {
+   "rank": 101,
+   "score": 40,
+   "category": "이슈",
+   "title": "‘마리오’ ‘나루토’ 분장한 공군… 日 자위대가 아니었다",
+   "summary": "우리 공군 최정예 전력인 스텔스 전투기 F-35 조종사들이 지휘관 제안에 따라 코스프레(분장 놀이)하는 장면이 외부에 노출되면서 논란이 일고 있다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 135분) · 화제성 51",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 139분) · 화제성 50",
    "tags": [
     "3시간",
     "논란"
@@ -2902,106 +2954,216 @@
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/sports/world-football/2026/12/27/GZRWCNZQGVSTINRUGY3DEMTCGY/",
-   "published_at": "2026-12-27T20:58:00+09:00",
-   "published_ts": 1798372680000,
+   "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/27/ZRNLGV6FBZAEDNHWRNQCON7AFI/",
+   "published_at": "2026-12-27T21:54:53+09:00",
+   "published_ts": 1798376093000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 37,
-    "buzz": 51
+    "buzz": 50
    },
-   "image": "https://www.chosun.com/resizer/v2/GE4GGOBUMRQWCMDGMMYGCMZTME.png?auth=6d1d557b5e7d925eb2227f3215a2c6ece9e73e8d4192c3002440b0ad4aae9273&smart=true&width=421&height=380"
-  },
-  {
-   "rank": 100,
-   "score": 40,
-   "category": "사건사고",
-   "title": "이세영, 한파 뚫고 뽐낸 ‘하의실종’ 패션..겨울 여신 그 자체",
-   "summary": "[OSEN=박하영 기자] 배우 이세영이 하의실종 패션을 선보였다. 27일 이세영은 자신의 계정에 “감기 조심해”라는 글과 함께 여러 장의 사진을 게재했다.사진 속 이세영은 숏팬츠에 허벅지까지 내려오는 니트를 입고…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 144분) · 화제성 52",
-   "tags": [
-    "3시간",
-    "실종"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GY2DGYLFG4YWMZLCHA3TOMTBMU/",
-   "published_at": "2026-12-27T20:49:00+09:00",
-   "published_ts": 1798372140000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 52
-   },
-   "image": "https://www.chosun.com/resizer/v2/GAYTMODCMRSDMZBUGMYDIYRRMM.png?auth=c8fa5cac1734e91b6a3a6d14dc78a9693449c37a902a9fd48170adc125342bc6&smart=true&width=460&height=613"
-  },
-  {
-   "rank": 101,
-   "score": 40,
-   "category": "이슈",
-   "title": "이 대통령 “권한, 강제할 수 있는 힘”…2024년엔 “절제 중요”",
-   "summary": "사라진 ‘소통·협치·통합’26일 하루에만 SNS ‘9건’ 게시“해야 할 일은 꼭 해내야” 의지이전엔 ‘권한 행사의 과정’ 중시대통령 된 현재의 입장과 모순한은 이전 반발 “정책은 본질상 이견과 반대가 내재”…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 163분) · 화제성 52",
-   "tags": [
-    "3시간",
-    "대통령"
-   ],
-   "publisher": "경향신문",
-   "outlets": [
-    "경향신문"
-   ],
-   "link": "https://www.khan.co.kr/article/202612272030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-27T20:30:01+09:00",
-   "published_ts": 1798371001000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 52
-   },
-   "image": ""
+   "image": "https://www.chosun.com/resizer/v2/YYXDFCCFPRM4TOTVMXUSBKPIQQ.jpg?auth=5ac1babe3a0b236b6283ed1706b30bffe03a41ed7d2a202bbe0d8c69aba76c5d&smart=true&width=2386&height=1591"
   },
   {
    "rank": 102,
    "score": 40,
-   "category": "이슈",
-   "title": "교복 청소년 2100여명 운집 “우리가 배운 삼권분립, 국회는 돌아보라”",
-   "summary": "국회 앞 성명서…민주 당사로 행진“우리가 배운 헌법은 장식품이 아니다” 27일 서울 국회 앞에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하는 ‘12·27 청소년 교복행진’ 집회를 하고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘국회’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 178분) · 화제성 52",
+   "category": "사건사고",
+   "title": "[단독] 은평성모병원 간호사 ‘태움’ 사망…‘직장 괴롭힘’ 인정됐다",
+   "summary": "지난 10월 숨진 가톨릭대학교 은평성모병원 간호사가 이른바 ‘태움’이라 불리는 직장 내 괴롭힘을 당한 사실이 병원 내부 진상조사에서 인정됐다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 154분) · 화제성 52",
    "tags": [
     "3시간",
-    "국회"
+    "사망",
+    "숨진"
    ],
-   "publisher": "경향신문",
+   "publisher": "한겨레",
    "outlets": [
-    "경향신문"
+    "한겨레"
    ],
-   "link": "https://www.khan.co.kr/article/202612272015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-27T20:15:00+09:00",
-   "published_ts": 1798370100000,
+   "link": "https://www.hani.co.kr/arti/society/society_general/1293868.html",
+   "published_at": "2026-12-27T21:39:00+09:00",
+   "published_ts": 1798375140000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 37,
     "buzz": 52
    },
-   "image": ""
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/640/427/imgdb/original/2026/1227/20261227501878.webp"
   },
   {
    "rank": 103,
    "score": 40,
    "category": "이슈",
+   "title": "허경환, 예비 신부♥와 첫 통화 '최초 공개'…AI로 확 달라진 '신혼집'까지 깜짝 공개 [핫피플]",
+   "summary": "[OSEN=박근희 기자] 코미디언 허경환이 예비 신부와의 첫 통화를 최초 공개하며 달달한 면모를 뽐냈다.27일 오후 방송된 SBS 예능 프로그램 ‘미운 우리 새끼’(이하 ‘미우새’)에서는 최근 결혼과 2세 소식을…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI·최초’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 156분) · 화제성 50",
+   "tags": [
+    "3시간",
+    "AI"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GFSDAMJRMQ3DMYRUGBQWIZBSGI/",
+   "published_at": "2026-12-27T21:37:00+09:00",
+   "published_ts": 1798375020000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 50
+   },
+   "image": "https://www.chosun.com/resizer/v2/GEZDMYZQMI2WGYRUGM2TGMJUGQ.png?auth=e780f5af06e0e2aeac2f0ef4002ac30df2e027ed81e2007da904b583230fb0df&smart=true&width=650&height=364"
+  },
+  {
+   "rank": 104,
+   "score": 40,
+   "category": "이슈",
+   "title": "허경환, 결혼과 2세 겹경사에 '통영 난리'...母 \"휴대폰 엎어놨다\" 왜? ('미우새')",
+   "summary": "[OSEN=박근희 기자] 허경환이 결혼과 2세 소식을 동시에 전하며 겹경사를 맞은 가운데, 어머니가 아들을 향한 뜨거운 축하 열기를 전했다.27일 방송된 SBS 예능 프로그램 '미운 우리 새끼'(이하…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 172분) · 화제성 52",
+   "tags": [
+    "3시간",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GVSGMZTGMZSDQNBUHEYDIYZZGY/",
+   "published_at": "2026-12-27T21:21:00+09:00",
+   "published_ts": 1798374060000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 52
+   },
+   "image": "https://www.chosun.com/resizer/v2/GNSDAMZYG5STKNZQG43TKNJXGY.png?auth=cd29259028882270a661d7b2a21a4ab2388dae55512ddff8317d13608f9db29f&smart=true&width=650&height=364"
+  },
+  {
+   "rank": 105,
+   "score": 40,
+   "category": "이슈",
+   "title": "5년 전 받은 주담대 금리 ‘껑충’…‘영끌족’ 비상",
+   "summary": "5년 전 받은 주담대 금리 ‘껑충’…‘영끌족’ 비상 — 관련 보도가 이어지고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘금리’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 179분) · 화제성 52",
+   "tags": [
+    "3시간",
+    "금리"
+   ],
+   "publisher": "KBS 뉴스",
+   "outlets": [
+    "KBS 뉴스"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749086",
+   "published_at": "2026-12-27T21:14:00+09:00",
+   "published_ts": 1798373640000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 52
+   },
+   "image": ""
+  },
+  {
+   "rank": 106,
+   "score": 40,
+   "category": "이슈",
+   "title": "“커피차 보내라” “왜 침묵하나”... 연예인 향한 선결제 요구 논란",
+   "summary": "고려대를 시작으로 중앙대, 연세대, 서울대 등 조희대 대법원장 탄핵 소추 규탄을 공식 결의하는 대학이 늘어나는 가운데 연예인들에게 ‘선결제’를 요구하는 댓글이 잇따르고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 193분) · 화제성 55",
+   "tags": [
+    "논란",
+    "이슈"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/national/national_general/2026/12/27/ZI7EV3OBONBS7CEZQF7HWON23Y/",
+   "published_at": "2026-12-27T21:00:00+09:00",
+   "published_ts": 1798372800000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 33,
+    "buzz": 55
+   },
+   "image": "https://www.chosun.com/resizer/v2/NTP4RABOUNDB5GKB43CRWFFOXY.png?auth=56cfd4b69b9d307cbb844db275082f8891f3ed5ba1a89a3cdf5fdcced2fd5e19&smart=true&width=1000&height=563"
+  },
+  {
+   "rank": 107,
+   "score": 40,
+   "category": "이슈",
+   "title": "여당, 조희대 탄핵 ‘단일대오’는커녕 ‘중구난방’",
+   "summary": "김민석 “시대적 책무” 당원 메시지내부선 “철회” “대학생 유감” 혼재김 대표 리더십 불만 누적 “당 혼란”김민석 더불어민주당 대표가 조희대 대법원장 탄핵소추와 관련해 당이 단일대오로 대응하고, 대학생 반대…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘여당·탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 223분) · 화제성 54",
+   "tags": [
+    "여당",
+    "이슈"
+   ],
+   "publisher": "경향신문",
+   "outlets": [
+    "경향신문"
+   ],
+   "link": "https://www.khan.co.kr/article/202612272030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-27T20:30:00+09:00",
+   "published_ts": 1798371000000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 33,
+    "buzz": 54
+   },
+   "image": ""
+  },
+  {
+   "rank": 108,
+   "score": 40,
+   "category": "사건사고",
+   "title": "1톤 트럭과 충돌 후 논밭 추락한 승용차…4명 중경상",
+   "summary": "27일 오후 12시 50분쯤 전북 익산시 망성면 신작리의 한 도로를 달리던 1톤(t) 트럭과 승용차가 충돌했다. 사고의 충격으로 승용차가 도로 옆 논밭으로 추락했다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 235분) · 화제성 53",
+   "tags": [
+    "사고",
+    "추락",
+    "충격"
+   ],
+   "publisher": "노컷뉴스",
+   "outlets": [
+    "노컷뉴스"
+   ],
+   "link": "https://www.nocutnews.co.kr/news/6627554",
+   "published_at": "2026-12-27T20:17:56+09:00",
+   "published_ts": 1798370276000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 33,
+    "buzz": 53
+   },
+   "image": ""
+  },
+  {
+   "rank": 109,
+   "score": 40,
+   "category": "이슈",
    "title": "중고생 2,100명 여의도로…'극우 단체' 논란에 해명",
    "summary": "이렇게 추운 날, 칼바람 속에서도 교복 차림의 학생들이 거리로 나왔습니다. 중고등학생들까지 대법원장 탄핵소추를 규탄하고 나선 겁니다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 181분) · 화제성 54",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 241분) · 화제성 54",
    "tags": [
     "논란",
     "이슈"
@@ -3022,13 +3184,13 @@
    "image": "https://img.sbs.co.kr/newimg/news/20261227/202253802_1280.jpg"
   },
   {
-   "rank": 104,
+   "rank": 110,
    "score": 40,
    "category": "사건사고",
    "title": "수장 거취·최종심 효력…대법, 헌재 ‘바람’에 흔들",
    "summary": "헌재, 29일 조희대 탄핵심판 첫 변론준비기일…결론 내는 시기 촉각대법 전합 선고도 변수…사법농단 사건, 다음 대법원장에 넘길 수도재판소원 2건 첫 인용…양대 최고 사법기관 무게추, 헌재 쪽 기울어조희대…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 188분) · 화제성 54",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 248분) · 화제성 54",
    "tags": [
     "선고",
     "법원",
@@ -3050,40 +3212,13 @@
    "image": ""
   },
   {
-   "rank": 105,
-   "score": 40,
-   "category": "이슈",
-   "title": "'로브♥' 가비, 임신 중 맞아? 킬힐에 초미니 입고 '발차기 격렬 댄스' 깜짝[Oh!쎈 이슈]",
-   "summary": "[OSEN=선미경 기자] 댄서 겸 방송인 가비가 결혼과 임신을 깜짝 발표한 가운데, 임신 공개 전 올랐던 댄스 공연이 화제를 모으고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘화제’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 191분) · 화제성 54",
-   "tags": [
-    "화제",
-    "이슈"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GIZWIOJUMFRTOOBWGY4DANRUMI/",
-   "published_at": "2026-12-27T20:02:00+09:00",
-   "published_ts": 1798369320000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 54
-   },
-   "image": "https://www.chosun.com/resizer/v2/GFRGMMTDGBRDKM3FGE3DAY3BMM.jpg?auth=abb41ddff986852ce3789b090c64898359c348bb131de9d0df621118edf79a62&smart=true&width=530&height=773"
-  },
-  {
-   "rank": 106,
+   "rank": 111,
    "score": 40,
    "category": "이슈",
    "title": "서울에 최고 6㎝ 가까이 눈 쌓여…새벽 한 차례 더 쏟아져",
    "summary": "27일 올겨울 처음 대설주의보가 내려진 서울에 많게는 6㎝에 육박하는 눈이 쌓였다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고·최고’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 232분) · 화제성 54",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 292분) · 화제성 54",
    "tags": [
     "최고",
     "이슈"
@@ -3104,40 +3239,13 @@
    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122709200001300_P2.jpg"
   },
   {
-   "rank": 107,
-   "score": 40,
-   "category": "이슈",
-   "title": "슈퍼스타 클라크가 인종차별 조장? \"장기말로 이용하지 마\" WNBA 전설이 뿔났다",
-   "summary": "미국여자프로농구(WNBA)의 전설 수 버드가 슈퍼스타 케이틀린 클라크(24·인디애나 피버)를 둘러싼 인종차별 논란에 대해 정면 반박했다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 336분) · 화제성 54",
-   "tags": [
-    "논란",
-    "이슈"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이"
-   ],
-   "link": "https://www.mt.co.kr/sports/2026/12/27/2026122716314579355",
-   "published_at": "2026-12-27T17:37:30+09:00",
-   "published_ts": 1798360650000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 54
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122716314579355_1.jpg"
-  },
-  {
-   "rank": 108,
+   "rank": 112,
    "score": 40,
    "category": "감동",
    "title": "[직격인터뷰] '두산→LG' 박지훈 \"눈물이 바로... 진짜 제가 가는 겁니까, 두산이라는 팀을 너무 사랑했다\"",
    "summary": "평소 모범적인 행실과 함께 두산 베어스의 '단종'으로 많은 사랑을 받았던 박지훈(26)이 '이웃집' LG 트윈스로 떠난다. 프리에이전트(FA) 박동원의 보상 선수로 LG의 지명을 받아 이적하게 됐다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘눈물’ 사연이 훈훈하게 공유",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 455분) · 화제성 59",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 515분) · 화제성 59",
    "tags": [
     "사랑",
     "이웃",
@@ -3159,13 +3267,13 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122713301113451_1.jpg"
   },
   {
-   "rank": 109,
+   "rank": 113,
    "score": 40,
    "category": "이슈",
    "title": "체감 영하 20도에도 교복 입고 거리로…중고생들 \"대법원장 탄핵 반대\"",
    "summary": "대학생 총궐기 이어 중·고등학생도 거리로…초등생 동반한 학부모도 눈길 조희대 대법원장 탄핵 반대 집회가 열린 27일 오후 서울 영등포구 국회의사당 앞, 서울 금천구에서 온 중학교 2학년 추모군은 이같이 말했다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘법원·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 471분) · 화제성 58",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 531분) · 화제성 58",
    "tags": [
     "법원",
     "이슈"
@@ -3186,13 +3294,40 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122713094714207_1.jpg"
   },
   {
-   "rank": 110,
+   "rank": 114,
    "score": 39,
    "category": "이슈",
-   "title": "악뮤 이수현, SNS 계정 폭파 선언..“유행 쫓아가는 인생, 건강하지 않다” (이수현)",
-   "summary": "[OSEN=박하영 기자] 악뮤 이수현이 오는 2027년 SNS 계정을 폭파한다고 밝혔다.27일 유튜브 채널 ‘이수현 Official’에는 ‘나는 올해 충분히 엠지였는가 (영크크의 삶 갈무리)’라는 제목의 영상이…",
+   "title": "[알림] 연합뉴스 콘텐츠 저작권 고지",
+   "summary": "연합뉴스가 제공하는 기사, 사진, 그래픽, 영상 등 모든 콘텐츠는 관련 법의 보호를 받습니다. 연합뉴스 콘텐츠를 사전허가 없이 전재·방송하거나 .",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 47 (경과 25분) · 화제성 39",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 13분) · 화제성 37",
+   "tags": [
+    "방금",
+    "이슈"
+   ],
+   "publisher": "연합뉴스",
+   "outlets": [
+    "연합뉴스"
+   ],
+   "link": "https://www.yna.co.kr/view/AKR20261228000100011",
+   "published_at": "2026-12-28T00:00:01+09:00",
+   "published_ts": 1798383601000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 48,
+    "buzz": 37
+   },
+   "image": ""
+  },
+  {
+   "rank": 115,
+   "score": 39,
+   "category": "이슈",
+   "title": "[朝鮮칼럼] 추위도 값진 자원이다",
+   "summary": "겨울 산행이 좋다. 여름 산행도 땀 빼고 마시는 막걸리나 맥주가 좋지만 진이 빠진다. 겨울 산의 찬 공기로 폐부를 채우면 가슴으로 아이스크림을 먹는 느낌이다. 이 추위도 문명을 지탱하는 값비싼 자원이다.",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 48 (경과 18분) · 화제성 37",
    "tags": [
     "방금",
     "이슈"
@@ -3201,297 +3336,106 @@
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GRRGMMJQMM4WIOJUGZTGEMZVMI/",
-   "published_at": "2026-12-27T22:48:00+09:00",
-   "published_ts": 1798379280000,
+   "link": "https://www.chosun.com/opinion/chosun_column/2026/12/27/UXCKBV6LLRA43BW44GQAVUPL74/",
+   "published_at": "2026-12-27T23:55:00+09:00",
+   "published_ts": 1798383300000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 47,
-    "buzz": 39
+    "breaking": 48,
+    "buzz": 37
    },
-   "image": "https://www.chosun.com/resizer/v2/HFSDGOJZGJSWCZBSGUYDGNDGHE.png?auth=4b69b823275d30015d8dc2179253a744df0bbdd905a10131873f46957a6e4c83&smart=true&width=650&height=363"
+   "image": "https://www.chosun.com/resizer/v2/KOQEPCW7TBENDMWHXGTNPFMVYU.png?auth=fcec7c804a037e7ce990f392d615156dfc4f2c06dd59520b40742192e4cf62fb&smart=true&width=500&height=500"
   },
   {
-   "rank": 111,
+   "rank": 116,
    "score": 39,
    "category": "이슈",
-   "title": "젤렌스키 “우크라산 미사일만으로 러시아 본토 첫 타격”",
-   "summary": "우크라이나가 자국산 미사일만으로 처음 러시아 본토의 군수공장을 타격했다고 볼로디미르 젤렌스키 대통령.",
+   "title": "\"명백한 더티 플레이!\" 찰스 바클리의 일침 \"타운스 세 차례나 똑같은 플레이. 웸반야마 슛 블록 목적 아니야!\"",
+   "summary": "[스포츠조선 류동혁 기자] \"명백한 더티 플레이!\" 1990년대 NBA 레전드이자 NBA 대표적 빅 마우스 찰스 바클리는 명백하게 비판했다.",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
    "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 32분) · 화제성 42",
    "tags": [
     "방금",
     "이슈"
    ],
-   "publisher": "KBS 뉴스",
+   "publisher": "조선일보",
    "outlets": [
-    "KBS 뉴스"
+    "조선일보"
    ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749171&ref=A",
-   "published_at": "2026-12-27T22:41:00+09:00",
-   "published_ts": 1798378860000,
+   "link": "https://www.chosun.com/sports/basketball/2026/12/27/MQ3WGNRTHEYTCNTEGJSWMZRWMU/",
+   "published_at": "2026-12-27T23:41:52+09:00",
+   "published_ts": 1798382512000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 45,
     "buzz": 42
    },
-   "image": ""
-  },
-  {
-   "rank": 112,
-   "score": 39,
-   "category": "이슈",
-   "title": "'큼지막한 자막' 낭만극장마저…갈 곳 잃은 어르신들",
-   "summary": "오랜 세월 서울 도심에서 어르신들의 쉼터가 되어준 노인 전용 영화관들이 하나둘 문을 닫고 있습니다. 국내 첫 노인 전용 영화관이 상영을 멈춘 데 이어서, 바로 옆에 낭만극장마저 마지막 상영을 앞두고 있습니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 41분) · 화제성 42",
-   "tags": [
-    "방금",
-    "이슈"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911434",
-   "published_at": "2026-12-27T22:32:36+09:00",
-   "published_ts": 1798378356000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 45,
-    "buzz": 42
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253831_1280.jpg"
-  },
-  {
-   "rank": 113,
-   "score": 39,
-   "category": "이슈",
-   "title": "약물중독 위험 청소년, 절반이 “자살 생각해봤다”",
-   "summary": "치료 목적이 아닌 약물을 반복적으로 사용한 경험이 있는 청소년 가운데 약물 남용·중독 위험군에 속하는 청소년이 그렇지 않은 청소년보다 불안과 우울감을 더 많이 느낀다는 연구 결과가 나왔다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 41분) · 화제성 42",
-   "tags": [
-    "방금",
-    "이슈"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/society/schooling/1293876.html",
-   "published_at": "2026-12-27T22:32:00+09:00",
-   "published_ts": 1798378320000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 45,
-    "buzz": 42
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1227/20261227502074.webp"
-  },
-  {
-   "rank": 114,
-   "score": 39,
-   "category": "이슈",
-   "title": "'제2의 샤라포바' 안드레예바의 롤모델은 따로 있었다... 7살 때부터 페더러 존경 \"앞으로도 변하지 않을 것\" [인천 현장]",
-   "summary": "'제2의 샤라포바'로 불리는 러시아의 19세 테니스 천재 미라 안드레예바가 자신의 롤모델로 '테니스 황제' 로저 페더러(스위스·은퇴)를 꼽았다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 89분) · 화제성 43",
-   "tags": [
-    "3시간",
-    "이슈"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이"
-   ],
-   "link": "https://www.mt.co.kr/sports/2026/12/27/2026122716050573453",
-   "published_at": "2026-12-27T21:44:17+09:00",
-   "published_ts": 1798375457000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 43
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122716050573453_1.jpg"
-  },
-  {
-   "rank": 115,
-   "score": 39,
-   "category": "사건사고",
-   "title": "신안서 목조주택 화재로 전소…거주민 3명 대피",
-   "summary": "27일 오후 5시 29분께 전남광주 신안군 암태면 한 단층 목조주택에서 불이 났다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 98분) · 화제성 45",
-   "tags": [
-    "3시간",
-    "화재",
-    "불이"
-   ],
-   "publisher": "연합뉴스",
-   "outlets": [
-    "연합뉴스"
-   ],
-   "link": "https://www.yna.co.kr/view/AKR20261227062200054",
-   "published_at": "2026-12-27T21:35:15+09:00",
-   "published_ts": 1798374915000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 45
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122709420005400_P2.jpg"
-  },
-  {
-   "rank": 116,
-   "score": 39,
-   "category": "사건사고",
-   "title": "용인 고시텔서 화재…20여 명 긴급 대피",
-   "summary": "크리스마스 연휴 마지막 날 경기 용인의 한 고시텔 건물에서 화재가 발생해 20여 명이 긴급 대피하는 소동이 벌어졌습니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 106분) · 화제성 45",
-   "tags": [
-    "3시간",
-    "화재",
-    "대피"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911527",
-   "published_at": "2026-12-27T21:27:26+09:00",
-   "published_ts": 1798374446000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 41,
-    "buzz": 45
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253864_1280.jpg"
+   "image": "https://www.chosun.com/resizer/v2/MQZGINJRMZSGEYLFMQ3DMMLDGU.jpg?auth=c188e5b3da9d951b4c0f372cd620f5d174aa29f23a585de8a399704e10e9bd66&smart=true&width=700&height=383"
   },
   {
    "rank": 117,
    "score": 39,
    "category": "이슈",
-   "title": "백일섭, 졸혼 11년 만에 극도의 외로움 호소..\"집 두 채도 정리하고 싶어\"[핫피플]",
-   "summary": "[OSEN=선미경 기자] 아내와 졸혼한 82세의 배우 백일섭이 외로움을 호소했다.백일섭은 최근 유튜브 채널 ‘꼬꼬할배 백일섭’을 통해 공개된 새 콘텐츠에서 외로움을 고백했다.",
+   "title": "[임희윤의 一日一板] [10] 어둠을 살라먹고, 해야 떠라",
+   "summary": "“해야 솟아라/ 해야 솟아라/ 말갛게 씻은 얼굴 고운 해야 솟아라/ 산 넘어 산 넘어서 어둠을 살라 먹고….”…",
    "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 106분) · 화제성 43",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 33분) · 화제성 41",
    "tags": [
-    "3시간",
+    "방금",
     "이슈"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GY2TANDBMIZWGY3BHFRWGYJQGM/",
-   "published_at": "2026-12-27T21:27:00+09:00",
-   "published_ts": 1798374420000,
+   "link": "https://www.chosun.com/opinion/specialist_column/2026/12/27/LDOSGQ44IRHUVJ6I4KVQ42GLS4/",
+   "published_at": "2026-12-27T23:40:00+09:00",
+   "published_ts": 1798382400000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 41,
-    "buzz": 43
+    "breaking": 45,
+    "buzz": 41
    },
-   "image": "https://www.chosun.com/resizer/v2/GJTGEZDCHA4WMYJQGQZDMZJZMU.jpg?auth=a4280f1a04d43b359d3996e1d1215a02f27701d386c05244bbd86d9844d75a99&smart=true&width=530&height=853"
+   "image": "https://www.chosun.com/resizer/v2/WOAPRRJWGZG2RBGH6BZSCD3X4U.jpg?auth=83a2693225daf4521f200751c703bb1db542d79f402e6e27ce0c35b7435e0a07&smart=true&width=514&height=514"
   },
   {
    "rank": 118,
    "score": 39,
    "category": "이슈",
-   "title": "전주시, 초등학교 앞 횡단보도에 AI 안전시스템 도입",
-   "summary": "전주시, 초등학교 앞 횡단보도에 AI 안전시스템 도입 — 관련 보도가 이어지고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 41 (경과 108분) · 화제성 43",
+   "title": "설현, ‘발가락 양말’에 빠졌다 “시린 발 아픈데..보온이 잘 돼” (김설현)",
+   "summary": "[OSEN=박하영 기자] 그룹 AOA 출신 배우 설현이 발가락 양말을 극찬했다. 27일 유튜브 채널 ‘김설현’에는 ‘인간 오렌지의 관악산 등산 일기’라는 제목의 영상이 게재됐다.이날 친구들을 따라 관악산 등산에…",
+   "viral_point": "단독 보도로 시작된 화제 · 게시 2시간 이내 신선한 이슈 · 정치·사회 쟁점으로 논의 확대",
+   "reason": "확산도 34 (매체 1곳) · 속보성 45 (경과 55분) · 화제성 42",
    "tags": [
-    "3시간",
-    "AI"
+    "방금",
+    "이슈"
    ],
-   "publisher": "KBS 뉴스",
+   "publisher": "조선일보",
    "outlets": [
-    "KBS 뉴스"
+    "조선일보"
    ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749118&ref=A",
-   "published_at": "2026-12-27T21:25:00+09:00",
-   "published_ts": 1798374300000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HFSGCZJVG43DOMDBHBSDAMTFHE/",
+   "published_at": "2026-12-27T23:18:00+09:00",
+   "published_ts": 1798381080000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 41,
-    "buzz": 43
+    "breaking": 45,
+    "buzz": 42
    },
-   "image": ""
+   "image": "https://www.chosun.com/resizer/v2/GUYDQNTDMZRDCMBYMRSTMYRXGE.png?auth=b232f7da9a59cea359a728b066963c83dce813df56789bdc2b42281e71a535e5&smart=true&width=650&height=363"
   },
   {
    "rank": 119,
    "score": 39,
    "category": "이슈",
-   "title": "유승민 딸 인천대 ‘부정 임용’에 학생 반발 확산…탄원서 1473명 서명",
-   "summary": "유승민 전 국회의원의 딸인 유담 교수의 인천대 부정 임용 정황이 감사원 감사에서 드러나면서 학생사회의 반발이 확산하고 있다.",
+   "title": "허경환,'♥예비신부' 정체는 피아니스트?..'중단발' 헤어스타일 눈길 ('미우새')",
+   "summary": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 예비신부를 향한 애정을 드러낸 가운데, 예비신부의 정체를 추측하게 하는 힌트들이 공개돼 눈길을 끌었다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 121분) · 화제성 46",
-   "tags": [
-    "3시간",
-    "이슈"
-   ],
-   "publisher": "한겨레",
-   "outlets": [
-    "한겨레"
-   ],
-   "link": "https://www.hani.co.kr/arti/area/capital/1293865.html",
-   "published_at": "2026-12-27T21:12:00+09:00",
-   "published_ts": 1798373520000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 46
-   },
-   "image": "https://flexible.img.hani.co.kr/flexible/normal/640/426/imgdb/original/2026/1227/20261227501850.webp"
-  },
-  {
-   "rank": 120,
-   "score": 39,
-   "category": "이슈",
-   "title": "본궤도 오르는 ‘조희대 탄핵심판’…내일 평의·모레 첫 준비기일",
-   "summary": "이런 가운데 탄핵심판은 모레(29일) 첫 변론준비기일을 시작으로 본 궤도에 오릅니다. 국회 측 법률.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 126분) · 화제성 48",
-   "tags": [
-    "3시간",
-    "탄핵"
-   ],
-   "publisher": "KBS 뉴스",
-   "outlets": [
-    "KBS 뉴스"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749082",
-   "published_at": "2026-12-27T21:07:00+09:00",
-   "published_ts": 1798373220000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 48
-   },
-   "image": "http://news.kbs.co.kr/data/news/2026/12/27/20261227_zQh9yM.png"
-  },
-  {
-   "rank": 121,
-   "score": 39,
-   "category": "이슈",
-   "title": "야노시호, 시상식 카메라에 딱 걸렸는데?..'신인상' 품고 함박미소",
-   "summary": "[OSEN=김수형 기자] '2026 KBS 연예대상' 시상식 도중 깜빡 조는 듯한 모습이 포착돼 웃음을 안겼던 야노시호가 신인상 수상의 기쁨을 만끽했다.27일 야노시호는 개인 SNS를 통해 \"We won an…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 130분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 156분) · 화제성 48",
    "tags": [
     "3시간",
     "이슈"
@@ -3500,41 +3444,95 @@
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GJSWINBUMEYTGZDEMRRTAODDGY/",
-   "published_at": "2026-12-27T21:03:00+09:00",
-   "published_ts": 1798372980000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 46
-   },
-   "image": "https://www.chosun.com/resizer/v2/GEZGGZDFGVSDGYTBGA2GIMBRG4.jpg?auth=f4f590038a740ded95db9de7df7c62bb8191b6b5e4dd6d658e3fb001395056d1&smart=true&width=600&height=500"
-  },
-  {
-   "rank": 122,
-   "score": 39,
-   "category": "이슈",
-   "title": "李대통령 \"재경부·금융위도 세종 이전…한은도 이전 동의해야\"",
-   "summary": "이재명 대통령은 27일 한국은행 세종 이전 논쟁을 두고 다른 경제 관련 기관들도 모두 세종으로 이전한다며, \"통화정책 관련 국가기관들과의 신속·원활한 업무협의 조율을 위해서라도 세종으로 이전하는 데 동의하실 것으로…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 144분) · 화제성 48",
-   "tags": [
-    "3시간",
-    "대통령"
-   ],
-   "publisher": "노컷뉴스",
-   "outlets": [
-    "노컷뉴스"
-   ],
-   "link": "https://www.nocutnews.co.kr/news/6627557",
-   "published_at": "2026-12-27T20:49:19+09:00",
-   "published_ts": 1798372159000,
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MM2TQYLCHAZTCZTDMY4TSNRRGE/",
+   "published_at": "2026-12-27T21:37:00+09:00",
+   "published_ts": 1798375020000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
     "breaking": 37,
     "buzz": 48
+   },
+   "image": "https://www.chosun.com/resizer/v2/MQ2TSMBVMZRWEZJQGU3TANZXGI.png?auth=dd9be3e3f25e92297ddb0ae8786a6b34ce9e6e39cb76eb7201fd6ceb92d5c19b&smart=true&width=650&height=404"
+  },
+  {
+   "rank": 120,
+   "score": 39,
+   "category": "이슈",
+   "title": "“작지만, 저희도 열려요”…발로 뛰고 SNS로 연대하는 지역대학 학생총회",
+   "summary": "서울 소재 대학과 지역 거점국립대학(지거국) 학생들이 잇따라 학생총회를 열어 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택하는 가운데, 지역 중소규모 대학 총학생회들은 상대적으로 낮은 관심 등으로 총의를 모으는…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘역대’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 164분) · 화제성 47",
+   "tags": [
+    "3시간",
+    "역대"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/society/society_general/1293851.html",
+   "published_at": "2026-12-27T21:29:00+09:00",
+   "published_ts": 1798374540000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 47
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/721/927/imgdb/original/2026/1227/20261227501798.webp"
+  },
+  {
+   "rank": 121,
+   "score": 39,
+   "category": "이슈",
+   "title": "미 병력 쿠바 주변 속속 집결…쿠바 대통령 “항복 없다”",
+   "summary": "베네수엘라, 이란에 이어 이번엔 쿠바일까요. 쿠바 주변에 미군 병력이 집결하면서 카리브해 긴장이.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘대통령’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 175분) · 화제성 48",
+   "tags": [
+    "3시간",
+    "대통령"
+   ],
+   "publisher": "KBS 뉴스",
+   "outlets": [
+    "KBS 뉴스"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749098",
+   "published_at": "2026-12-27T21:18:00+09:00",
+   "published_ts": 1798373880000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 48
+   },
+   "image": "http://news.kbs.co.kr/data/news/2026/12/27/20261227_blHvIK.png"
+  },
+  {
+   "rank": 122,
+   "score": 39,
+   "category": "사건사고",
+   "title": "마약 뜯긴 마약상들…범인은 ‘퀵서비스’ 기사 일당",
+   "summary": "마약 뜯긴 마약상들…범인은 ‘퀵서비스’ 기사 일당 — 사고 경위와 피해 상황이 확인되고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 177분) · 화제성 46",
+   "tags": [
+    "3시간",
+    "마약"
+   ],
+   "publisher": "KBS 뉴스",
+   "outlets": [
+    "KBS 뉴스"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749087",
+   "published_at": "2026-12-27T21:16:00+09:00",
+   "published_ts": 1798373760000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 46
    },
    "image": ""
   },
@@ -3542,172 +3540,91 @@
    "rank": 123,
    "score": 39,
    "category": "이슈",
-   "title": "안은진, 땀범벅 박보검 챙기더니 깜짝 제안..\"우리 반모하자\" (보검 매직컬2)",
-   "summary": "[OSEN=김수형 기자] '보검 매직컬 시즌2'에서 안은진이 야무진 에이스 아르바이트생으로 활약한 가운데, 박보검과 반말 모드에 돌입하며 한층 가까워졌다.27일 방송된 tvN 예능 '보검 매직컬 시즌2'에서는 첫…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 151분) · 화제성 46",
+   "title": "'전역모 논란' 박승수, 뉴캐슬에 자리 없나…구단은 1월 이적시장 임대 추진 가능성",
+   "summary": "[OSEN=서정환 기자] '코리안 음바페' 박승수(19)가 뉴캐슬 유나이티드에서 새로운 위기에 놓였다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘논란’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 195분) · 화제성 51",
    "tags": [
-    "3시간",
+    "논란",
     "이슈"
    ],
    "publisher": "조선일보",
    "outlets": [
     "조선일보"
    ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MFSWMM3CGA4TKYTCGU4GGMJUHA/",
-   "published_at": "2026-12-27T20:42:00+09:00",
-   "published_ts": 1798371720000,
+   "link": "https://www.chosun.com/sports/world-football/2026/12/27/GZRWCNZQGVSTINRUGY3DEMTCGY/",
+   "published_at": "2026-12-27T20:58:00+09:00",
+   "published_ts": 1798372680000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 37,
-    "buzz": 46
+    "breaking": 33,
+    "buzz": 51
    },
-   "image": "https://www.chosun.com/resizer/v2/HE4DGZRZGM2GEZJRME2TENRXMU.jpg?auth=df8d2f8dc7539c57e7216434d13fef15119fbeb08312c19a81d973ef2088f3c4&smart=true&width=600&height=500"
+   "image": "https://www.chosun.com/resizer/v2/GE4GGOBUMRQWCMDGMMYGCMZTME.png?auth=6d1d557b5e7d925eb2227f3215a2c6ece9e73e8d4192c3002440b0ad4aae9273&smart=true&width=421&height=380"
   },
   {
    "rank": 124,
    "score": 39,
-   "category": "이슈",
-   "title": "청년이 불러낸 ‘86세대 한계론’",
-   "summary": "대학가 탄핵 규탄 시위로 대두야 “86세대 청산…26세대 환영”민주당은 반발 속 자성 목소리총선서 ‘세대교체’ 등 파장 주목세대교체 아닌 정파·계파 확장 수단 ‘악용’ 우려도조희대 대법원장 탄핵소추에 반발하는…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 158분) · 화제성 46",
+   "category": "사건사고",
+   "title": "이세영, 한파 뚫고 뽐낸 ‘하의실종’ 패션..겨울 여신 그 자체",
+   "summary": "[OSEN=박하영 기자] 배우 이세영이 하의실종 패션을 선보였다. 27일 이세영은 자신의 계정에 “감기 조심해”라는 글과 함께 여러 장의 사진을 게재했다.사진 속 이세영은 숏팬츠에 허벅지까지 내려오는 니트를 입고…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 204분) · 화제성 52",
    "tags": [
-    "3시간",
+    "실종",
+    "사건사고"
+   ],
+   "publisher": "조선일보",
+   "outlets": [
+    "조선일보"
+   ],
+   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GY2DGYLFG4YWMZLCHA3TOMTBMU/",
+   "published_at": "2026-12-27T20:49:00+09:00",
+   "published_ts": 1798372140000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 33,
+    "buzz": 52
+   },
+   "image": "https://www.chosun.com/resizer/v2/GAYTMODCMRSDMZBUGMYDIYRRMM.png?auth=c8fa5cac1734e91b6a3a6d14dc78a9693449c37a902a9fd48170adc125342bc6&smart=true&width=460&height=613"
+  },
+  {
+   "rank": 125,
+   "score": 39,
+   "category": "이슈",
+   "title": "교복 청소년 2100여명 운집 “우리가 배운 삼권분립, 국회는 돌아보라”",
+   "summary": "국회 앞 성명서…민주 당사로 행진“우리가 배운 헌법은 장식품이 아니다” 27일 서울 국회 앞에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하는 ‘12·27 청소년 교복행진’ 집회를 하고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘국회’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 238분) · 화제성 52",
+   "tags": [
+    "국회",
     "이슈"
    ],
    "publisher": "경향신문",
    "outlets": [
     "경향신문"
    ],
-   "link": "https://www.khan.co.kr/article/202612272035015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-27T20:35:01+09:00",
-   "published_ts": 1798371301000,
+   "link": "https://www.khan.co.kr/article/202612272015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-27T20:15:00+09:00",
+   "published_ts": 1798370100000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 37,
-    "buzz": 46
+    "breaking": 33,
+    "buzz": 52
    },
    "image": ""
-  },
-  {
-   "rank": 125,
-   "score": 39,
-   "category": "이슈",
-   "title": "\"허리 통증에 갔더니 4기\"…'침묵의 암' 환자 늘었다",
-   "summary": "가장 최근 공식 집계인 '2024년 암 통계'가 공개됐습니다. 전체 암 환자는 줄었는데도, '침묵의 암'으로 불리는 췌장암은 는 걸로 나타났습니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 159분) · 화제성 46",
-   "tags": [
-    "3시간",
-    "이슈"
-   ],
-   "publisher": "SBS 뉴스",
-   "outlets": [
-    "SBS 뉴스"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911433&plink=MAINLIST&cooper=SBSMAIN",
-   "published_at": "2026-12-27T20:34:27+09:00",
-   "published_ts": 1798371267000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 46
-   },
-   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253830_1280.jpg"
   },
   {
    "rank": 126,
    "score": 39,
    "category": "이슈",
-   "title": "기안84, 폭설인데 모자도 안 쓰고 달렸다..눈 맞으며 달리는 '순수함'",
-   "summary": "[OSEN=선미경 기자] 화가 겸 방송인 기안84가 폭설 속 러닝을 멈추지 않았다.기안84는 27일 오후 자신의 SNS에 “눈 옵니다”라는 설명과 함께 짧은 영상을 게재했다.공개된 영상에는 눈 속을 달리는…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 165분) · 화제성 46",
-   "tags": [
-    "3시간",
-    "이슈"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GE4TENBYHA3TAZDEGFSWIMZSGI/",
-   "published_at": "2026-12-27T20:28:00+09:00",
-   "published_ts": 1798370880000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 46
-   },
-   "image": "https://www.chosun.com/resizer/v2/MQ2TQZTEGE3WIZDGMZSTOMDGHA.jpg?auth=667f1fe7034ab97eaedcf7e1d4740d3a2c0a5648607a706ca8bac29cdc03c073&smart=true&width=530&height=712"
-  },
-  {
-   "rank": 127,
-   "score": 39,
-   "category": "이슈",
-   "title": "'이혼·공연 무산' 고지용, 다사다난 2026년 마무리..되찾은 여유",
-   "summary": "[OSEN=김수형 기자] 그룹 젝스키스 출신 고지용이 이혼과 공연 무산 등 다사다난했던 한 해를 뒤로하고 한층 편안해 보이는 연말 근황을 전했다.27일 고지용은 개인 SNS를 통해 \"At the End of…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 174분) · 화제성 46",
-   "tags": [
-    "3시간",
-    "이슈"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI3DSNBQGY3TSNZYMI4TQOJRME/",
-   "published_at": "2026-12-27T20:19:00+09:00",
-   "published_ts": 1798370340000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 46
-   },
-   "image": "https://www.chosun.com/resizer/v2/GMZGENBZG5SDAMZXG42DMYRRGQ.png?auth=dba46f67bd6720143bfc89798d108a505d93765cf788eaa846066c3f69b12fd4&smart=true&width=530&height=621"
-  },
-  {
-   "rank": 128,
-   "score": 39,
-   "category": "이슈",
-   "title": "부자일수록 젊을수록 더 쓰는 'AI'‥양극화 더 키우나",
-   "summary": "챗GPT, 제미나이 등 생성형 인공지능 서비스는 이제 업무뿐 아니라 학업과 놀이 문화에도 빠르게 자리 잡고 있는데요. 하지만 나이와 소득에 따라 AI 이용 격차가 커지면서 기존의 .",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 175분) · 화제성 48",
-   "tags": [
-    "3시간",
-    "AI"
-   ],
-   "publisher": "MBC 뉴스",
-   "outlets": [
-    "MBC 뉴스"
-   ],
-   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003441_37004.html",
-   "published_at": "2026-12-27T20:18:37+09:00",
-   "published_ts": 1798370317000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 37,
-    "buzz": 48
-   },
-   "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_201747_1_11_Large.jpg"
-  },
-  {
-   "rank": 129,
-   "score": 39,
-   "category": "이슈",
    "title": "5300억원대 가상통화 탈취에 ‘미제 AI’ 동원한 북 해커들",
    "summary": "제미나이 등으로 악성코드 제작피해자 성향·인맥 등 정보 분석‘얼굴’ 훔쳐 지인들을 유인하기도북한 해커들이 거액의 가상통화를 탈취하는 데 미국의 인공지능(AI) 서비스가 동원돼온 것으로 드러났다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 180분) · 화제성 52",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 240분) · 화제성 52",
    "tags": [
     "AI",
     "이슈"
@@ -3728,13 +3645,13 @@
    "image": ""
   },
   {
-   "rank": 130,
+   "rank": 127,
    "score": 39,
    "category": "이슈",
    "title": "증시 반등 기대? '빚투' 15거래일 연속 증가",
    "summary": "돈을 빌려 주식을 사는, 이른바 '빚투' 자금이 3주째 늘고 있습니다. 일부 투자자들이 지금이 최저점이라고 보고, 연말연초 변동성을 노려 주식 투자에 나선 걸로 보입니다. 김지성 .",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 181분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 241분) · 화제성 50",
    "tags": [
     "화제"
    ],
@@ -3754,13 +3671,13 @@
    "image": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/27/desk_20261227_201151_1_8_Large.jpg"
   },
   {
-   "rank": 131,
+   "rank": 128,
    "score": 39,
    "category": "이슈",
    "title": "AI가 추천한 경북 ‘새해 일출’ 명소는?",
    "summary": "SNS 게시물 분석, 해넘이·해맞이 명당 선정…포항 호미곶 1위인공지능(AI)이 뽑은 경북의 해넘이·해맞이 명소는 어디일까.경북문화관광공사는 연말연시를 맞아 SNS에 올라온 게시물을 생성형 AI로 분석해 경북지역…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 194분) · 화제성 52",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 254분) · 화제성 52",
    "tags": [
     "AI",
     "이슈"
@@ -3781,13 +3698,13 @@
    "image": ""
   },
   {
-   "rank": 132,
+   "rank": 129,
    "score": 39,
    "category": "이슈",
    "title": "이스라엘 새 정권 출범 후 ‘이란 레드라인’ 최대 공습",
    "summary": "헤즈볼라 최고위 인사 또 사살은신처 베이루트 아파트 타격가자지구선 하마스 간부 살해이란 보복 나서면 중동 재확전이스라엘이 레바논 수도 베이루트 남쪽의 한 아파트를 공습해 친이란 무장정파 헤즈볼라의 최고위 인사를…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘최고’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 198분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 258분) · 화제성 50",
    "tags": [
     "최고",
     "이슈"
@@ -3808,13 +3725,13 @@
    "image": ""
   },
   {
-   "rank": 133,
+   "rank": 130,
    "score": 39,
    "category": "이슈",
    "title": "기업간 AI 홈 솔루션 LG ‘씽큐 프로’ 공급 북미 2500가구 넘어",
    "summary": "LG전자는 기업 간 거래(B2B) 전용 인공지능(AI) 홈 솔루션 ‘LG 씽큐 프로’가 북미 시장에서 누적 공급 규모 2500가구를 넘었다고 27일 밝혔다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 208분) · 화제성 52",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 268분) · 화제성 52",
    "tags": [
     "AI",
     "이슈"
@@ -3835,39 +3752,13 @@
    "image": ""
   },
   {
-   "rank": 134,
-   "score": 39,
-   "category": "이슈",
-   "title": "첫눈에 반했다? 100% 성욕…전문가 \"뇌, 0.2초 만에 반응\"",
-   "summary": "첫눈에 반하는 감정은 대부분 성욕에서 비롯된다는 전문가 분석이 나왔다. 나해란 정신건강의학과 전문의는 지난 22일 유튜브 채널 '14F 일사에프'의 '10분 토론'에 출연해 \"첫눈에 반하는 감정은 거의 100%…",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 정치·사회 쟁점으로 논의 확대",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 230분) · 화제성 50",
-   "tags": [
-    "화제"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이"
-   ],
-   "link": "https://www.mt.co.kr/society/2026/12/27/2026122719194054238",
-   "published_at": "2026-12-27T19:23:19+09:00",
-   "published_ts": 1798366999000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 50
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122719194054238_1.jpg"
-  },
-  {
-   "rank": 135,
+   "rank": 131,
    "score": 39,
    "category": "감동",
    "title": "[단독] 김설현, 5년 만에 밝혀진 父 차 사고 미담..\"따뜻하게 기억해줘 감사해\"",
    "summary": "[OSEN=선미경 기자] 배우 김설현 아버지의 미담이 공개된 가운데, 소속사 측에서도 감사한 마음을 전했다. 오래전의 일이지만 좋은 기억으로 간직하고 있는 것에 고마워했다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 훈훈함으로 공유되는 사연",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 262분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 322분) · 화제성 50",
    "tags": [
     "미담",
     "따뜻"
@@ -3888,94 +3779,67 @@
    "image": "https://www.chosun.com/resizer/v2/WG5I53HBPZDUPGODFTLVHZQXX4.jpeg?auth=ee8d1cd87eae6fc5cf95dcc644755bd19fd08579e61008b66b241ff9d732fd72&smart=true&width=530&height=298"
   },
   {
-   "rank": 136,
+   "rank": 132,
    "score": 39,
-   "category": "이슈",
-   "title": "'사랑이 온다 몇부작' 하석진, 진경·류승수 관계에 충격",
-   "summary": "'사랑이 온다 몇부작' 하석진, 진경·류승수 관계에 충격 — 관련 보도가 이어지고 있다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘충격’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 268분) · 화제성 50",
+   "category": "사건사고",
+   "title": "\"아픔 함께 나눌 것\"…참사 2주기 앞두고 무안공항 추모기도회",
+   "summary": "12·29 제주항공 여객기 참사 2주기를 이틀 앞둔 27일 무안국제공항에서 희생자들의 안식을 기원하고 유가족을.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 390분) · 화제성 56",
    "tags": [
-    "충격",
-    "이슈"
+    "참사",
+    "사건사고"
    ],
-   "publisher": "국제뉴스",
+   "publisher": "연합뉴스",
    "outlets": [
-    "국제뉴스"
+    "연합뉴스"
    ],
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793688",
-   "published_at": "2026-12-27T18:45:00+09:00",
-   "published_ts": 1798364700000,
+   "link": "https://www.yna.co.kr/view/AKR20261227050900054",
+   "published_at": "2026-12-27T17:43:37+09:00",
+   "published_ts": 1798361017000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 33,
-    "buzz": 50
+    "breaking": 29,
+    "buzz": 56
    },
-   "image": "https://cdn.gukjenews.com/news/photo/202612/3793688_3982735_3947.png"
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122708640005400_P2.jpg"
   },
   {
-   "rank": 137,
+   "rank": 133,
    "score": 39,
-   "category": "사건사고",
-   "title": "네이버클라우드, 해킹 공격자 형사 고소…200여개 기관 '영향권'",
-   "summary": "네이버클라우드가 최근 발생한 개인정보 침해 사고 해킹 공격자를 형사고소하기로 했다. 200여개 고객사가 영향권에 든 것으로 추산된다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 336분) · 화제성 50",
+   "category": "이슈",
+   "title": "슈퍼스타 클라크가 인종차별 조장? \"장기말로 이용하지 마\" WNBA 전설이 뿔났다",
+   "summary": "미국여자프로농구(WNBA)의 전설 수 버드가 슈퍼스타 케이틀린 클라크(24·인디애나 피버)를 둘러싼 인종차별 논란에 대해 정면 반박했다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘논란’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 396분) · 화제성 54",
    "tags": [
-    "사고",
-    "고소"
+    "논란",
+    "이슈"
    ],
    "publisher": "머니투데이",
    "outlets": [
     "머니투데이"
    ],
-   "link": "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
-   "published_at": "2026-12-27T17:37:51+09:00",
-   "published_ts": 1798360671000,
+   "link": "https://www.mt.co.kr/sports/2026/12/27/2026122716314579355",
+   "published_at": "2026-12-27T17:37:30+09:00",
+   "published_ts": 1798360650000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 33,
-    "buzz": 50
+    "breaking": 29,
+    "buzz": 54
    },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717253178891_1.jpg"
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122716314579355_1.jpg"
   },
   {
-   "rank": 138,
-   "score": 39,
-   "category": "이슈",
-   "title": "\"10억원대 자금 빼내\"…'AI 활용 해킹' 중국서도 발생",
-   "summary": "중국에서 해커들이 인공지능(AI)을 활용해 기업 내부 전산시스템에 침입한 뒤 자금을 빼내는 사건이 발생했다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 339분) · 화제성 52",
-   "tags": [
-    "AI",
-    "이슈"
-   ],
-   "publisher": "노컷뉴스",
-   "outlets": [
-    "노컷뉴스"
-   ],
-   "link": "https://www.nocutnews.co.kr/news/6627525",
-   "published_at": "2026-12-27T17:34:26+09:00",
-   "published_ts": 1798360466000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 52
-   },
-   "image": ""
-  },
-  {
-   "rank": 139,
+   "rank": 134,
    "score": 39,
    "category": "이슈",
    "title": "李대통령 \"기득권 반발, 힘들어도 해내야\"…曺 탄핵은 언급없어(종합)",
    "summary": "이재명 대통령은 27일 \"더 많은 사람이 더 많은 혜택을 누리는 세상으로 가는 변화에는 늘 낯섦과 기득권의 반.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘대통령·탄핵’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 372분) · 화제성 54",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 432분) · 화제성 54",
    "tags": [
     "대통령",
     "이슈"
@@ -3996,13 +3860,13 @@
    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P2.jpg"
   },
   {
-   "rank": 140,
+   "rank": 135,
    "score": 39,
    "category": "이슈",
    "title": "\"너도 AI 비서 써?\" 연말 투자 열기…피클·달파에만 1450억 몰렸다",
    "summary": "[이주의 투자유치] 12월 4주차 [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] 12월 넷째 주(21~25일) 스타트업 투자시장에서는…",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘AI’ 키워드로 화제성 상승",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 403분) · 화제성 56",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 463분) · 화제성 56",
    "tags": [
     "AI",
     "이슈"
@@ -4023,13 +3887,40 @@
    "image": "https://thumb.mt.co.kr/06/2026/12/2026122714500396435_6.jpg"
   },
   {
-   "rank": 141,
+   "rank": 136,
+   "score": 39,
+   "category": "이슈",
+   "title": "국회 탄핵소추단 \"조희대, 변론기일 첫날부터 직접 출석하라\"",
+   "summary": "국회 조희대 대법원장 탄핵소추단이 조 대법원장을 향해 헌법재판소 탄핵심판 변론에 첫날부터 직접 출석하라고 촉구했습니다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘국회·탄핵’ 키워드로 화제성 상승",
+   "reason": "확산도 35 (매체 1곳) · 속보성 29 (경과 468분) · 화제성 54",
+   "tags": [
+    "국회",
+    "이슈"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스"
+   ],
+   "link": "https://m.news.sbs.co.kr/news/endPage.do?newsId=N1008911343&oaid=N1008891834&plink=ISSUE&cooper=SBSNEWSMOBEND",
+   "published_at": "2026-12-27T16:25:37+09:00",
+   "published_ts": 1798356337000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 35,
+    "breaking": 29,
+    "buzz": 54
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253772_1280.jpg"
+  },
+  {
+   "rank": 137,
    "score": 39,
    "category": "감동",
    "title": "‘200억 기부’ 장나라 또 쾌척…“좋은 집도 없이 베풀어”",
    "summary": "데뷔 이래 200억원 이상을 기부한 배우 장나라가 성탄절을 맞아 유기동물 보호소에 2000만원을 기부했다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 훈훈함으로 공유되는 사연",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 486분) · 화제성 53",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 546분) · 화제성 53",
    "tags": [
     "기부",
     "감동"
@@ -4050,13 +3941,150 @@
    "image": "https://img.hani.co.kr/imgdb/original/2023/0227/3716774589571649.jpg"
   },
   {
+   "rank": 138,
+   "score": 39,
+   "category": "이슈",
+   "title": "머스크 \"스페이스X 2주씩\"…'트럼프 계좌' 하루 100만개 활성화",
+   "summary": "일론 머스크 스페이스X 최고경영자(CEO)가 미국 아동·청소년을 위한 투자계좌인 '트럼프 계좌'에 자사 주식을 기부하자 하루 만에 100만개의 계좌가 활성화됐다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘최고’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 556분) · 화제성 54",
+   "tags": [
+    "최고",
+    "이슈"
+   ],
+   "publisher": "노컷뉴스",
+   "outlets": [
+    "노컷뉴스"
+   ],
+   "link": "https://www.nocutnews.co.kr/news/6627460",
+   "published_at": "2026-12-27T14:57:48+09:00",
+   "published_ts": 1798351068000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 29,
+    "buzz": 54
+   },
+   "image": ""
+  },
+  {
+   "rank": 139,
+   "score": 39,
+   "category": "이슈",
+   "title": "한준호, 5·18 비하 ‘지만원 옹호’ 현수막 논란에 “유권해석 전수점검”",
+   "summary": "행정안전부가 정당 현수막의 혐오·비방 여부를 두고 그동안 지방정부에 내린 유권해석을 전수 점검하기로 했다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘논란’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 566분) · 화제성 54",
+   "tags": [
+    "논란",
+    "이슈"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/society/society_general/1293782.html",
+   "published_at": "2026-12-27T14:47:00+09:00",
+   "published_ts": 1798350420000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 29,
+    "buzz": 54
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/950/547/imgdb/original/2026/1227/20261227500508.webp"
+  },
+  {
+   "rank": 140,
+   "score": 39,
+   "category": "이슈",
+   "title": "반도체·로봇공학까지 흔드는 AI…“잠이나 자면서, 다음 AI 기다리자”",
+   "summary": "최첨단 인공지능(AI) 모델들의 급속한 발전이 소프트웨어 개발을 넘어 반도체 설계·기계공학·로봇공학 등 전통적인 공학 분야까지 뒤흔들고 있다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · ‘반도체·AI’ 키워드로 화제성 상승",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 606분) · 화제성 54",
+   "tags": [
+    "반도체",
+    "이슈"
+   ],
+   "publisher": "한겨레",
+   "outlets": [
+    "한겨레"
+   ],
+   "link": "https://www.hani.co.kr/arti/international/america/1293808.html",
+   "published_at": "2026-12-27T14:07:00+09:00",
+   "published_ts": 1798348020000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 29,
+    "buzz": 54
+   },
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/800/imgdb/original/2026/1227/20261227501034.webp"
+  },
+  {
+   "rank": 141,
+   "score": 38,
+   "category": "사건사고",
+   "title": "신안서 목조주택 화재로 전소…거주민 3명 대피",
+   "summary": "27일 오후 5시 29분께 전남광주 신안군 암태면 한 단층 목조주택에서 불이 났다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 158분) · 화제성 45",
+   "tags": [
+    "3시간",
+    "화재",
+    "불이"
+   ],
+   "publisher": "연합뉴스",
+   "outlets": [
+    "연합뉴스"
+   ],
+   "link": "https://www.yna.co.kr/view/AKR20261227062200054",
+   "published_at": "2026-12-27T21:35:15+09:00",
+   "published_ts": 1798374915000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 45
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122709420005400_P2.jpg"
+  },
+  {
    "rank": 142,
+   "score": 38,
+   "category": "사건사고",
+   "title": "용인 고시텔서 화재…20여 명 긴급 대피",
+   "summary": "크리스마스 연휴 마지막 날 경기 용인의 한 고시텔 건물에서 화재가 발생해 20여 명이 긴급 대피하는 소동이 벌어졌습니다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 37 (경과 166분) · 화제성 45",
+   "tags": [
+    "3시간",
+    "화재",
+    "대피"
+   ],
+   "publisher": "SBS 뉴스",
+   "outlets": [
+    "SBS 뉴스"
+   ],
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911527",
+   "published_at": "2026-12-27T21:27:26+09:00",
+   "published_ts": 1798374446000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 37,
+    "buzz": 45
+   },
+   "image": "https://img.sbs.co.kr/newimg/news/20261227/202253864_1280.jpg"
+  },
+  {
+   "rank": 143,
    "score": 38,
    "category": "사건사고",
    "title": "성탄 연휴 전남광주 폭설…축사 붕괴 등 피해 잇따라(종합 2보)",
    "summary": "성탄절 연휴 사흘간 전남광주에 최대 31㎝의 눈이 쌓이면서 축사가 무너지고 눈길 교통사고가 잇따르는 등 피.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 36 (매체 1곳) · 속보성 33 (경과 246분) · 화제성 45",
+   "reason": "확산도 35 (매체 1곳) · 속보성 33 (경과 306분) · 화제성 45",
    "tags": [
     "사고",
     "붕괴"
@@ -4070,20 +4098,47 @@
    "published_ts": 1798366069000,
    "is_breaking": false,
    "metrics": {
-    "spread": 36,
+    "spread": 35,
     "breaking": 33,
     "buzz": 45
    },
    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703340005400_P2.jpg"
   },
   {
-   "rank": 143,
+   "rank": 144,
+   "score": 38,
+   "category": "사건사고",
+   "title": "네이버클라우드, 해킹 공격자 형사 고소…200여개 기관 '영향권'",
+   "summary": "네이버클라우드가 최근 발생한 개인정보 침해 사고 해킹 공격자를 형사고소하기로 했다. 200여개 고객사가 영향권에 든 것으로 추산된다.",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 396분) · 화제성 50",
+   "tags": [
+    "사고",
+    "고소"
+   ],
+   "publisher": "머니투데이",
+   "outlets": [
+    "머니투데이"
+   ],
+   "link": "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
+   "published_at": "2026-12-27T17:37:51+09:00",
+   "published_ts": 1798360671000,
+   "is_breaking": false,
+   "metrics": {
+    "spread": 34,
+    "breaking": 29,
+    "buzz": 50
+   },
+   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717253178891_1.jpg"
+  },
+  {
+   "rank": 145,
    "score": 38,
    "category": "사건사고",
    "title": "기상청 \"울산 동구 동쪽 바다서 규모 2.1 지진…피해 없을 듯\"",
    "summary": "27일 오후 4시 46분 38초 울산 동구 동쪽 83km 해역에서 규모 2.1의 지진이 발생했다고 기상청이 밝혔다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 373분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 433분) · 화제성 50",
    "tags": [
     "피해",
     "지진"
@@ -4104,13 +4159,13 @@
    "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227047000530_01_i_P2.jpg"
   },
   {
-   "rank": 144,
+   "rank": 146,
    "score": 38,
    "category": "사건사고",
    "title": "‘성탄절 참변’ 나이지리아…구호식량 받으려다 이틀간 39명 압사",
    "summary": "아프리카 나이지리아에서 성탄절 구호식량을 받으려는 인파가 몰리면서 압사 사고가 이틀 연속 발생해 총 39명이 숨졌다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 457분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 517분) · 화제성 50",
    "tags": [
     "사고",
     "압사"
@@ -4131,13 +4186,13 @@
    "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/1600/imgdb/original/2026/1227/20261227501291.webp"
   },
   {
-   "rank": 145,
+   "rank": 147,
    "score": 38,
    "category": "사건사고",
    "title": "눈놀이 중 행방 묘연해진 3살 끝내 사망…日 폭설 피해 속출",
    "summary": "일본 열도의 서쪽 해안을 중심으로 강한 한기가 유입되며 26일부터 이틀에 걸쳐 홋카이도에서 규슈에 이르는 광범위한 지역에 많은 눈이 내렸다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 503분) · 화제성 51",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 563분) · 화제성 51",
    "tags": [
     "사망",
     "피해"
@@ -4158,40 +4213,13 @@
    "image": ""
   },
   {
-   "rank": 146,
-   "score": 38,
-   "category": "사건사고",
-   "title": "고교생 72% \"정치인, 선거 때만 관심\"…67%는 \"돈·권력 있으면 처벌 피해\"",
-   "summary": "한국청소년정책연구원이 고교생 1000명을 대상으로 조사한 결과, 정치권과 사법부, 정부 정책 전반에 대한 청소년들의 깊은 불신이 확인되었습니다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 561분) · 화제성 50",
-   "tags": [
-    "피해",
-    "처벌"
-   ],
-   "publisher": "조선일보",
-   "outlets": [
-    "조선일보"
-   ],
-   "link": "https://www.chosun.com/national/education/2026/12/27/2C3R3HFOUVDS5GHMNIZQV6ZTUY/",
-   "published_at": "2026-12-27T13:52:07+09:00",
-   "published_ts": 1798347127000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 29,
-    "buzz": 50
-   },
-   "image": "https://www.chosun.com/resizer/v2/57V7J7CHWVLCXFFL5HUAXDHWKQ.jpg?auth=8129ab0d5a4649ce8cd7ac066401dd1734441c4c7b6de38a511f551bf7dcb5e4&amp;width=1200&amp;height=630&amp;smart=true"
-  },
-  {
-   "rank": 147,
+   "rank": 148,
    "score": 38,
    "category": "사건사고",
    "title": "심리불속행 사건 헌재로 몰리나…변호사들 '4심 시장' 기대",
    "summary": "헌법재판소가 첫 재판소원 인용으로 대법원 심리불속행에 제동을 걸자 변호사업계 관심이 쏠리고 있다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 566분) · 화제성 50",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 626분) · 화제성 50",
    "tags": [
     "법원",
     "재판"
@@ -4212,40 +4240,13 @@
    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501600001300_P2.jpg"
   },
   {
-   "rank": 148,
-   "score": 38,
-   "category": "사건사고",
-   "title": "국내 사고 영상 22만 장 제공…정부, AI 위험 탐지모델 공개",
-   "summary": "행정안전부는 실제 폐쇄회로 텔레비전(CCTV) 영상으로 제작한 학습데이터와 인공지능(AI) 위험 탐지모델 2종을 개방하는 'AICCTV포털'(aicctv.go.kr)을 28일 개통한다고 밝혔다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 673분) · 화제성 51",
-   "tags": [
-    "사고",
-    "AI"
-   ],
-   "publisher": "노컷뉴스",
-   "outlets": [
-    "노컷뉴스"
-   ],
-   "link": "https://www.nocutnews.co.kr/news/6627183",
-   "published_at": "2026-12-27T12:00:00+09:00",
-   "published_ts": 1798340400000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 29,
-    "buzz": 51
-   },
-   "image": ""
-  },
-  {
    "rank": 149,
    "score": 37,
    "category": "사건사고",
    "title": "진도 동거차도 해안서 기름 덩어리 4개 수거…유조선 충돌 여파",
    "summary": "유조선 충돌로 기름 유출 사고가 난 진도 해상 인근 동거차도 해안에서 기름 덩어리가 발견돼 해경이 해상과 해안가 방제를 강화하고 있다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 189분) · 화제성 45",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 248분) · 화제성 45",
    "tags": [
     "사고",
     "충돌"
@@ -4272,7 +4273,7 @@
    "title": "‘마을의 웃음꽃들’이 한꺼번에 영정으로",
    "summary": "성탄절 화마에 숨진 장흥읍 삼남매…주민들 십시일반 빈소 차려부검 결과 유독가스 질식사 추정…장흥군, 부모에게 임시 거처도27일 오전 전남광주시 장흥군 장흥읍 월평마을.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 192분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 252분) · 화제성 46",
    "tags": [
     "숨진",
     "질식"
@@ -4299,7 +4300,7 @@
    "title": "\"한동훈 꼭 XX\" 외침에…\"테러 조장하냐\" 발끈",
    "summary": "장동혁 국민의힘 대표가 어제(26일) 사흘 차 도보행진에 나선 가운데 한 강성 지지자가 \"한동훈 꼭 XX\"라며 한 의원을 향한 과격한 발언을 내.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 296분) · 화제성 46",
+   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 356분) · 화제성 46",
    "tags": [
     "테러",
     "사건사고"
@@ -4323,64 +4324,37 @@
    "rank": 152,
    "score": 37,
    "category": "사건사고",
-   "title": "제주 성탄절부터 강풍·폭설…17명 병원행·시설물 피해(종합)",
-   "summary": "제주에서 지난 성탄절부터 시작된 강풍과 폭설로 교통사고와 낙상 사고 등이 잇따라 17명이 병원으로 옮겨졌다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 337분) · 화제성 45",
+   "title": "2026년 메디게이트뉴스 2290만 클릭…의대 증원·전공의 노조·소아응급 압수수색 이슈 중심",
+   "summary": "2026년 메디게이트뉴스 결산 ①2026년 2290만 클릭…의대증원·전공의 임금·아주대병원 압수수색 이슈 중심 ②2026년 댓글 8400개, 좋아요 3만개·싫어요 3만개…독자들은 어디에 반응했나 [메디게이트뉴스…",
+   "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 389분) · 화제성 48",
    "tags": [
-    "사고",
-    "피해"
+    "압수수색",
+    "의대"
    ],
-   "publisher": "연합뉴스",
+   "publisher": "MEDI:GATE NEWS",
    "outlets": [
-    "연합뉴스"
+    "MEDI:GATE NEWS"
    ],
-   "link": "https://www.yna.co.kr/view/AKR20261227019451056",
-   "published_at": "2026-12-27T17:36:24+09:00",
-   "published_ts": 1798360584000,
+   "link": "https://www.medigatenews.com/news/2598934968",
+   "published_at": "2026-12-27T17:44:00+09:00",
+   "published_ts": 1798361040000,
    "is_breaking": false,
    "metrics": {
     "spread": 34,
-    "breaking": 33,
-    "buzz": 45
+    "breaking": 29,
+    "buzz": 48
    },
-   "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227019451056_01_i_P2.jpg"
+   "image": "https://www.medigatenews.com/file/news/554311"
   },
   {
    "rank": 153,
    "score": 37,
    "category": "사건사고",
-   "title": "토스 임직원 4507명 정보 유출…보안솔루션 해킹에 2차 피해",
-   "summary": "토스 계열사와 제휴업체 임직원 4507명의 개인정보가 유출된 것으로 확인됐다. 토스가 이용하는 보안솔루션 업체가 해킹을 당하면서 2차 침해 피해가 발생했다.",
-   "viral_point": "단독 보도로 시작된 화제 · 오늘 오후부터 회자된 이야기 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 33 (경과 357분) · 화제성 45",
-   "tags": [
-    "피해",
-    "유출"
-   ],
-   "publisher": "머니투데이",
-   "outlets": [
-    "머니투데이"
-   ],
-   "link": "https://www.mt.co.kr/finance/2026/12/27/2026122717092310376",
-   "published_at": "2026-12-27T17:16:49+09:00",
-   "published_ts": 1798359409000,
-   "is_breaking": false,
-   "metrics": {
-    "spread": 34,
-    "breaking": 33,
-    "buzz": 45
-   },
-   "image": "https://thumb.mt.co.kr/06/2026/12/2026122717092310376_1.jpg"
-  },
-  {
-   "rank": 154,
-   "score": 37,
-   "category": "사건사고",
    "title": "[영상] 어라! 마약을 배달시켜?…인질강도로 돌변한 퀵서비스 기사",
    "summary": "마약 판매상을 인질로 잡고 마약을 강탈한 '간 큰' 퀵서비스 기사 일당이 경찰에 붙잡혔습니다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 382분) · 화제성 48",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 442분) · 화제성 48",
    "tags": [
     "마약",
     "강도"
@@ -4401,13 +4375,13 @@
    "image": ""
   },
   {
-   "rank": 155,
+   "rank": 154,
    "score": 37,
    "category": "사건사고",
    "title": "[AI그래픽] 27일 KOVO 삼성화재-우리카드전 기록, 삼성화재 블로킹 득점 6개 우위",
    "summary": "[서울=뉴스핌] 남정훈 기자 = 삼성화재가 27일 대전충무체육관에서 열린 2026-2027 V리그 남자부 3라운드 경기에서 우리카드를 3-1로 제압했다.",
    "viral_point": "단독 보도로 시작된 화제 · 오늘 낮부터 이어진 관심 · 피해·수사 진행 상황에 관심 집중",
-   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 398분) · 화제성 48",
+   "reason": "확산도 34 (매체 1곳) · 속보성 29 (경과 458분) · 화제성 48",
    "tags": [
     "화재",
     "AI"
@@ -4428,13 +4402,13 @@
    "image": "https://img.newspim.com/news/2026/12/27/2612271634141060_535_tc.jpg"
   },
   {
-   "rank": 156,
+   "rank": 155,
    "score": 37,
    "category": "감동",
    "title": "거제 흥남철수작전 기념 ‘크리스마스의 기적’ 행사",
    "summary": "거제시가 어제(25일) 저녁 흥남철수기념공원 일원에서 흥남철수작전 76주년을 기념한 '크리스마스의 기적'.",
    "viral_point": "단독 보도로 시작된 화제 · 하루 종일 회자된 사안 · ‘기적’ 사연이 훈훈하게 공유",
-   "reason": "확산도 34 (매체 1곳) · 속보성 20 (경과 1520분) · 화제성 57",
+   "reason": "확산도 34 (매체 1곳) · 속보성 20 (경과 1580분) · 화제성 57",
    "tags": [
     "기적",
     "감동"
@@ -4455,13 +4429,13 @@
    "image": "http://news.kbs.co.kr/data/news/title_image/newsmp4/changwon/news9/2026/12/26/50_8748927.jpg"
   },
   {
-   "rank": 157,
+   "rank": 156,
    "score": 35,
    "category": "얼탱없음",
    "title": "전화받는 척 '먹튀'‥무전취식에 소상공인 '속앓이'",
    "summary": "음식점에서 술과 음식을 시켜 먹은 뒤, 전화받는 척 자연스럽게 빠져나가는 수법으로 무전취식을 일삼은 30대가 경찰에 붙잡혔습니다. 안 그래도 불황인데, 최근 4년 사이 이런 비양심.",
    "viral_point": "단독 보도로 시작된 화제 · 하루 종일 회자된 사안 · 어이없음 반응을 부르는 장면",
-   "reason": "확산도 34 (매체 1곳) · 속보성 20 (경과 1614분) · 화제성 51",
+   "reason": "확산도 34 (매체 1곳) · 속보성 20 (경과 1674분) · 화제성 51",
    "tags": [
     "먹튀",
     "얼탱없음"
